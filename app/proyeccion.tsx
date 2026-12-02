@@ -105,7 +105,6 @@ const levelWithYear = (level: string) => {
   return year ? `${level} · ${year}${year === '7.º' ? '' : ' año'}` : level;
 };
 
-const coursePath = (id: string) => `#/curso/${id}`;
 const viewById = (id: string) => courseViews.find((view) => view.id === id);
 const courseLoaders = import.meta.glob('../data/cursos/*.json');
 const unitsFor = (view: CourseView, source: SourceCourse) => source.units.filter((unit) => !view.stageNames || view.stageNames.includes(unit.sourceCourse || ''));
@@ -113,11 +112,6 @@ const groupFor = (unit: Unit, source: SourceCourse) =>
   unit.sourceCourse && unit.sourceCourse !== source.name
     ? unit.sourceCourse
     : unit.sourceModule || unit.sourceCourse || 'Clases';
-
-function CourseLink({ id }: { id: string }) {
-  const view = viewById(id)!;
-  return <a className="projection-course-link" href={coursePath(id)}><BookOpen size={16} /><span>{view.label}</span><ArrowRight size={15} /></a>;
-}
 
 function TrajectoryLink({ id }: { id: string }) {
   const view = trajectoryViews.find(item => item.id === id)!;
@@ -156,21 +150,32 @@ export function TrajectoryDetail({ id }: { id: string }) {
   }, [id]);
   if (!view) return null;
   return <main className="teacher-site course-teacher-site"><header className="teacher-header no-print"><a className="teacher-brand" href="#proyeccion"><div className="pai-brand"><img src="./digital-house-logo.svg" alt="Digital House"/><img className="pai-scms" src="./scms-logo.svg" alt="SCMS"/></div></a><div className="teacher-header-actions"><span>ST. Catherine's Moorlands</span><a className="pai-back" href="#proyeccion"><ArrowLeft size={16}/> Volver a la proyección</a></div></header>
-    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del trayecto</p><h1>{view.label}</h1><p>{levelWithYear(view.level)}</p><div className="teacher-roadmap-note"><BookOpen/><strong>Composición del trayecto</strong><p>Explorá los cursos, módulos y clases de este recorrido.</p></div></aside>
-      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · {levelWithYear(view.level)}</span><h1>{view.label}</h1><p>Cursos y módulos que componen el trayecto.</p></div><div className="teacher-duration"><BookOpen/><strong>{view.courses.length}</strong><span>{view.courses.length === 1 ? 'curso' : 'cursos'}</span></div></section>
-        <section className="teacher-section"><div className="teacher-section-title"><Layers3/><div><span>{levelWithYear(view.level)}</span><h2>Composición del trayecto</h2></div></div><div className="trajectory-course-list">{view.courses.map(courseId => {
-          const course = viewById(courseId)!;
-          const source = sources[courseId];
-          const modules = course.stageNames || source?.stages || [];
-          const classCount = source ? unitsFor(course, source).length : null;
-          return <section className="trajectory-course-card" key={courseId}><div><h3>{course.label}</h3><p>{course.description}</p>{classCount !== null && <small>{classCount} clases</small>}</div>{modules.length > 0 && <ul>{modules.map(module => <li key={module}>{module}</li>)}</ul>}<CourseLink id={courseId}/></section>;
-        })}</div></section>
+    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del trayecto</p><h1>{view.label}</h1><p>{levelWithYear(view.level)}</p><div className="teacher-roadmap-note"><BookOpen/><strong>Recorrido del trayecto</strong><p>Los cursos, módulos y clases se consultan en esta página.</p></div></aside>
+      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · {levelWithYear(view.level)}</span><h1>{view.label}</h1><p>Cursos, módulos y clases del trayecto.</p></div><div className="teacher-duration"><BookOpen/><strong>{view.courses.length}</strong><span>{view.courses.length === 1 ? 'curso' : 'cursos'}</span></div></section>
+        <section className="teacher-section"><div className="teacher-section-title"><Layers3/><div><span>{levelWithYear(view.level)}</span><h2>Detalle de cada clase</h2></div></div><div className="trajectory-course-list">{view.courses.map(courseId => <TrajectoryCourseContent key={courseId} id={courseId} source={sources[courseId]} showCourseTitle={view.courses.length > 1}/>)}</div></section>
       </article></div></main>;
 }
 
 function List({ items, title }: { items?: string[]; title: string }) {
   if (!items?.length) return null;
   return <div className="course-unit-list"><h5>{title}</h5><ul>{items.map((item, index) => <li key={index}>{item}</li>)}</ul></div>;
+}
+
+function TrajectoryCourseContent({ id, source, showCourseTitle }: { id: string; source?: SourceCourse; showCourseTitle: boolean }) {
+  const view = viewById(id)!;
+  if (!source) return <section className="trajectory-course-card">{showCourseTitle && <h3>{view.label}</h3>}<p>Cargando clases…</p></section>;
+  const units = unitsFor(view, source);
+  const groups = Array.from(new Set(units.map(unit => groupFor(unit, source))));
+  const mandatory = units.filter(unit => unit.condition?.toLowerCase().startsWith('obligatoria')).length;
+  const optional = units.filter(unit => unit.condition?.toLowerCase().startsWith('opcional')).length;
+  const unspecified = units.length - mandatory - optional;
+  const purpose = view.stageNames ? view.description : source.purpose;
+  const outcome = view.stageNames ? units.at(-1)?.finalProduct || source.outcome : source.outcome;
+  return <section className="trajectory-course-card"><header>{showCourseTitle && <h3>{view.label}</h3>}<p>{view.description}</p><small>{units.length} clases · {groups.length} módulos</small></header>
+    <div className="teacher-purpose-grid"><div className="teacher-purpose-card why"><Target/><span>Propósito</span><p>{purpose}</p></div><div className="teacher-purpose-card result"><Check/><span>Resultado esperado</span><p>{outcome}</p></div></div>
+    <p className="course-scope">{mandatory} clases obligatorias · {optional} opcionales{unspecified > 0 ? ` · ${unspecified} sin condición indicada` : ''}.</p>
+    {groups.map(group => <div className="course-module" key={group}><h3>{group}</h3><div className="pai-levels">{units.filter(unit => groupFor(unit, source) === group).map(unit => <details key={unit.classNumber} className="course-content-group"><summary className="course-theory-unit-heading"><span className="course-class-number">{units.indexOf(unit) + 1}</span><h4>{unit.classTitle}</h4><span className="course-condition">{unit.condition || 'Clase'}</span><ChevronDown/></summary><div className="course-theory-unit-content"><List title="Objetivos" items={unit.learningGoals}/><List title="Contenidos" items={unit.sourceContents}/><List title="Habilidades" items={unit.skills}/>{unit.finalProduct && <p><strong>Producto o evidencia:</strong> {unit.finalProduct}</p>}{unit.studentActivity && <p><strong>Actividad:</strong> {unit.studentActivity}</p>}<List title="Evidencias de evaluación" items={unit.evidence}/><List title="Materiales" items={unit.materials}/><List title="Preparación docente" items={unit.teacherPrep}/><List title="Preguntas para acompañar" items={unit.guidingQuestions}/><List title="Distintos ritmos" items={unit.differentiation}/>{unit.theory?.length ? <div className="course-unit-list"><h5>Fundamentos y ejemplos</h5>{unit.theory.map((item,index)=><div className="course-theory-detail" key={index}><strong>{item.title}</strong><p>{item.explanation}</p>{item.example&&<small>{item.example}</small>}</div>)}</div> : null}{unit.commonDifficulties?.length ? <div className="course-unit-list"><h5>Dificultades frecuentes</h5>{unit.commonDifficulties.map((item,index)=><p key={index}><strong>{item.problem}</strong> {item.intervention}</p>)}</div> : null}{unit.vocabulary?.length ? <div className="course-unit-list"><h5>Vocabulario</h5>{unit.vocabulary.map((item,index)=><p key={index}><strong>{item.term}:</strong> {item.meaning}</p>)}</div> : null}{unit.extension&&<p><strong>Profundización:</strong> {unit.extension}</p>}{(unit.safetyNote||unit.careNote)&&<p><strong>Cuidados:</strong> {unit.safetyNote||unit.careNote}</p>}</div></details>)}</div></div>)}
+  </section>;
 }
 
 export function CourseDetail({ id }: { id: string }) {
