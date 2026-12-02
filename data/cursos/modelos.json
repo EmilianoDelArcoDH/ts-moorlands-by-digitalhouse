@@ -1,0 +1,2061 @@
+{
+  "id": "modelos",
+  "name": "MoDHelos",
+  "theme": "model-teacher-site",
+  "purpose": "Desarrollar razonamiento espacial y diseño funcional, desde formas y medidas hasta sistemas de piezas. Cada proyecto aporta una herramienta que se recupera en el diseño integrado del cierre.",
+  "outcome": "Un portafolio de diez diseños 3D con medidas, pruebas funcionales y argumentos sobre forma, estructura y uso, culminando en una estación lunar modular.",
+  "stages": [
+    "Formas y medidas",
+    "Estructuras y movimiento",
+    "Sistemas funcionales",
+    "Diseño integrado"
+  ],
+  "boundaries": [
+    0,
+    3,
+    6,
+    8,
+    10
+  ],
+  "stageLabel": "Módulo",
+  "summary": "10 clases obligatorias de 40 minutos, organizadas en 4 módulos. El certificado requiere completar al 100% los recursos obligatorios del curso en la plataforma.",
+  "units": [
+    {
+      "projectId": "llavero-identidad",
+      "classNumber": 1,
+      "whyThisProject": "El llavero permite empezar con un objeto cercano y posible de fabricar. Presenta las tres operaciones básicas del modelado: agregar material, quitar material y ubicar formas con medidas.",
+      "finalProduct": "Un llavero personalizado con base de aproximadamente 60 × 25 × 4 mm, un agujero funcional y una inicial visible.",
+      "optionalDemoMaterials": [
+        "Un llavero real para observar espesor, borde y agujero.",
+        "Bloques de masa o plastilina para mostrar sólido y vacío.",
+        "Una regla milimetrada."
+      ],
+      "learningGoals": [
+        "Reconocer X, Y y Z como ancho, profundidad y altura",
+        "Diferenciar una forma sólida de una forma vacía",
+        "Usar medidas y posición para construir un objeto reconocible",
+        "Explicar por qué el cilindro debe agruparse como vacío"
+      ],
+      "theory": [
+        {
+          "title": "Tres dimensiones",
+          "explanation": "Todo objeto ocupa ancho, profundidad y altura. En MoDHelos se expresan con X, Y y Z.",
+          "example": "60 × 25 × 4 mm produce una base larga, estrecha y baja."
+        },
+        {
+          "title": "Sólido y vacío",
+          "explanation": "Una forma sólida agrega material. Una forma vacía quita el volumen que ocupa cuando se agrupa.",
+          "example": "Un cilindro vacío atravesando la base crea el agujero de la argolla."
+        },
+        {
+          "title": "Función antes que adorno",
+          "explanation": "Cada forma debe cumplir un trabajo además de verse bien.",
+          "example": "La letra identifica; el agujero permite usar el llavero."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Eje",
+          "meaning": "Dirección usada para medir o mover: X, Y o Z."
+        },
+        {
+          "term": "Dimensión",
+          "meaning": "Medida del tamaño de una forma."
+        },
+        {
+          "term": "Sólido",
+          "meaning": "Forma que agrega material al modelo."
+        },
+        {
+          "term": "Vacío",
+          "meaning": "Forma que quita material al agrupar."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir el proyecto 1 y comprobar los controles de medidas, modo y agrupado.",
+        "Preparar un boceto frontal de un llavero sin colocar las medidas.",
+        "Decidir si cada pareja compartirá mouse: una persona modela y otra verifica.",
+        "Tener presente que el siguiente nivel solo se abre con 70/100."
+      ],
+      "guidingQuestions": [
+        "¿Cómo podemos unir formas simples para crear un objeto que se pueda usar?",
+        "¿Cuál de las tres medidas debe ser la más pequeña?",
+        "¿Cómo sabes que el cilindro atraviesa la base?",
+        "¿Qué diferencia hay entre cambiar el tamaño y cambiar la posición?",
+        "¿Qué parte hace que el objeto sea realmente utilizable?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden tamaño con posición.",
+          "intervention": "Pide que cambien un solo campo y describan si la forma creció o se desplazó."
+        },
+        {
+          "problem": "El cilindro queda sólido.",
+          "intervention": "Usa dos palabras: agregar o quitar. Que el estudiante elija cuál necesita."
+        },
+        {
+          "problem": "La letra queda escondida dentro de la base.",
+          "intervention": "Revisen la altura Z desde la vista lateral."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Evidencias: base dentro del rango de medidas, cilindro configurado como vacío cerca de un borde, texto visible sobre la cara superior y explicación de sólido, vacío y agrupación",
+        "Base dentro del rango de medidas.",
+        "Cilindro configurado como vacío y ubicado cerca de un borde.",
+        "Texto visible sobre la cara superior.",
+        "Explicación correcta de sólido, vacío y agrupación."
+      ],
+      "differentiation": [
+        "Apoyo: entregar un dibujo con X, Y y Z señalados.",
+        "Parejas: una persona lee la consigna y la otra ejecuta cada acción.",
+        "Profundización: pedir un segundo agujero sin debilitar el borde."
+      ],
+      "extension": "Diseñar una versión para una mochila: aumentar las medidas necesarias y justificar qué partes conservarían igual.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre una forma sólida y una vacía?",
+        "¿Por qué el agujero no debe quedar pegado al borde?",
+        "Nombra una decisión que tomaste usando milímetros."
+      ],
+      "worksheet": {
+        "prediction": "Creo que un cilindro sólido / vacío hará el agujero porque…",
+        "tableHeaders": [
+          "Parte",
+          "Forma",
+          "Medidas o posición",
+          "Función"
+        ],
+        "tableRows": [
+          [
+            "Base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Agujero",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Inicial",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi llavero funciona porque agregué __________ y quité __________."
+      },
+      "launch": "Observan un llavero y señalan qué partes son decorativas y cuáles permiten usarlo.",
+      "build": "Crean la base, ajustan sus medidas, agregan el cilindro vacío, ubican la inicial y agrupan.",
+      "buildSupport": "Hace pausas después de la base y del agujero. Pregunta qué cambió antes de habilitar una pista.",
+      "test": "Ejecutan Probar modelo, giran la vista y corrigen agujero, letra o medidas.",
+      "testSupport": "Pide mirar desde arriba y desde un lateral para comprobar que el hueco atraviesa y el texto sobresale.",
+      "classTitle": "Diseña un llavero personalizado",
+      "drivingQuestion": "¿Cómo podemos unir formas simples para crear un objeto que se pueda usar?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Observan un llavero y señalan qué partes son decorativas y cuáles permiten usarlo.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Crean la base, ajustan sus medidas, agregan el cilindro vacío, ubican la inicial y agrupan.",
+          "teacher": "Hace pausas después de la base y del agujero. Pregunta qué cambió antes de habilitar una pista."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Ejecutan Probar modelo, giran la vista y corrigen agujero, letra o medidas.",
+          "teacher": "Pide mirar desde arriba y desde un lateral para comprobar que el hueco atraviesa y el texto sobresale."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Formas y medidas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Ejes X, Y y Z",
+        "Dimensiones y posición",
+        "Formas sólidas y vacías",
+        "Agrupación de formas"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Medición y precisión"
+      ],
+      "studentActivity": "Bocetan y modelan un llavero con base, cilindro vacío e inicial; agrupan las formas, verifican medidas y justifican su diseño."
+    },
+    {
+      "projectId": "organizador-modular",
+      "classNumber": 2,
+      "whyThisProject": "Un organizador muestra que un producto puede construirse a partir de módulos repetidos. Introduce copia, alineación y tolerancia como herramientas para trabajar con orden y ahorrar tiempo.",
+      "finalProduct": "Un organizador con base de aproximadamente 85 × 55 × 6 mm, dos módulos iguales y un espacio cilíndrico para lápices.",
+      "optionalDemoMaterials": [
+        "Un organizador de escritorio o fotografías de varios modelos.",
+        "Dos cajas pequeñas iguales para mostrar repetición.",
+        "Una pieza y dos huecos de tamaños apenas diferentes."
+      ],
+      "learningGoals": [
+        "Diseñar un módulo con compartimentos usando formas vacías",
+        "Repetir y alinear módulos con medidas consistentes para que encajen entre sí"
+      ],
+      "theory": [
+        {
+          "title": "Diseño modular",
+          "explanation": "Un módulo es una parte que puede repetirse y combinarse con otras.",
+          "example": "Dos cajas iguales crean compartimentos con una regla común."
+        },
+        {
+          "title": "Duplicar conserva",
+          "explanation": "Copiar una forma mantiene tamaño y propiedades; después solo hace falta cambiar su posición.",
+          "example": "Las dos cajas pueden medir igual aunque ocupen lugares diferentes."
+        },
+        {
+          "title": "Tolerancia",
+          "explanation": "Una pequeña diferencia entre pieza y hueco permite que las partes entren aunque la fabricación no sea perfecta.",
+          "example": "Una pieza de 20 mm puede necesitar un hueco de 20,5 mm."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Módulo",
+          "meaning": "Parte repetible de un sistema."
+        },
+        {
+          "term": "Duplicar",
+          "meaning": "Crear una copia con las mismas propiedades."
+        },
+        {
+          "term": "Alinear",
+          "meaning": "Ubicar varias formas sobre una misma referencia."
+        },
+        {
+          "term": "Tolerancia",
+          "meaning": "Pequeño espacio previsto entre piezas que deben encajar."
+        }
+      ],
+      "teacherPrep": [
+        "Revisar la herramienta Duplicar y cómo se registra la acción Alinear.",
+        "Preparar dos ejemplos: piezas ordenadas y piezas superpuestas.",
+        "Definir una tolerancia simple de referencia, por ejemplo 0,5 mm.",
+        "Recordar las ideas de sólido, vacío y ejes del proyecto anterior."
+      ],
+      "guidingQuestions": [
+        "¿Cómo hacemos para que varias piezas trabajen juntas y se vean ordenadas?",
+        "¿Qué información conserva una copia?",
+        "¿Qué medida común hace que los módulos parezcan parte del mismo sistema?",
+        "¿Cómo detectarías una superposición mirando desde arriba?",
+        "¿Por qué un encastre exacto puede fallar al fabricarse?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Crean una caja nueva en lugar de duplicar.",
+          "intervention": "Comparen las medidas de ambas y pregunten qué acción garantiza que sean iguales."
+        },
+        {
+          "problem": "Las piezas se tapan entre sí.",
+          "intervention": "Cambien a vista superior y separen posiciones X e Y."
+        },
+        {
+          "problem": "Interpretan tolerancia como error.",
+          "intervention": "Muestra que el espacio pequeño se decide a propósito para que algo funcione."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Base con proporciones adecuadas.",
+        "Dos cajas del mismo tamaño creadas por duplicación.",
+        "Cilindro ubicado como sector para lápices.",
+        "Justificación sencilla del espacio de tolerancia."
+      ],
+      "differentiation": [
+        "Apoyo: dar una cuadrícula dibujada para planificar la ubicación.",
+        "Parejas: una persona controla medidas y otra controla posiciones.",
+        "Profundización: crear un tercer módulo compatible sin cambiar la base."
+      ],
+      "extension": "Agregar un módulo para notas adhesivas y explicar qué medida debe relacionarse con el objeto real.",
+      "exitTicket": [
+        "¿Para qué sirve duplicar?",
+        "¿Qué problema resuelve la tolerancia?",
+        "¿Qué regla se repite en tu organizador?"
+      ],
+      "worksheet": {
+        "prediction": "Si una pieza y su hueco miden exactamente lo mismo, creo que…",
+        "tableHeaders": [
+          "Módulo",
+          "Ancho X",
+          "Prof. Y",
+          "Posición",
+          "Uso"
+        ],
+        "tableRows": [
+          [
+            "Base",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Caja 1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Caja 2",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Cilindro",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi sistema se ve ordenado porque repetí __________ y alineé __________."
+      },
+      "launch": "Comparan dos escritorios, uno organizado y otro desordenado, y proponen una regla para distribuir objetos.",
+      "build": "Dimensionan la base, duplican un módulo, agregan el cilindro y distribuyen las piezas sin taparlas.",
+      "buildSupport": "Pide verificar igualdad con números y orden con la vista superior; evita indicar posiciones exactas.",
+      "test": "Prueban el conjunto, buscan superposiciones y explican dónde dejarían tolerancia.",
+      "testSupport": "Solicita una evidencia numérica de repetición y una evidencia visual de orden.",
+      "classTitle": "Construye un organizador modular",
+      "drivingQuestion": "¿Cómo hacemos para que varias piezas trabajen juntas y se vean ordenadas?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Comparan dos escritorios, uno organizado y otro desordenado, y proponen una regla para distribuir objetos.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Dimensionan la base, duplican un módulo, agregan el cilindro y distribuyen las piezas sin taparlas.",
+          "teacher": "Pide verificar igualdad con números y orden con la vista superior; evita indicar posiciones exactas."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Prueban el conjunto, buscan superposiciones y explican dónde dejarían tolerancia.",
+          "teacher": "Solicita una evidencia numérica de repetición y una evidencia visual de orden."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Formas y medidas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Compartimentos con formas vacías",
+        "Módulos y repetición",
+        "Alineación y medidas consistentes"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Medición y precisión"
+      ],
+      "studentActivity": "Definen compartimentos, modelan un módulo de organizador y duplican y alinean copias, comprobando encastres y espesores desde distintas vistas."
+    },
+    {
+      "projectId": "soporte-celular",
+      "classNumber": 3,
+      "whyThisProject": "El soporte conecta geometría con una necesidad cotidiana. Permite comprobar que una medida o un ángulo no se eligen por gusto: modifican la estabilidad y el uso.",
+      "finalProduct": "Un soporte con cuña de aproximadamente 70 × 70 × 50 mm, inclinación entre 10° y 35° y un tope delantero.",
+      "optionalDemoMaterials": [
+        "Un soporte de celular real.",
+        "Un celular sin uso o bloque de madera del mismo tamaño.",
+        "Cartón doblado para comparar distintos ángulos."
+      ],
+      "learningGoals": [
+        "Modelar un soporte que sostenga un celular en un ángulo de visión cómodo",
+        "Usar la rotación para inclinar piezas y verificar la estabilidad del objeto"
+      ],
+      "theory": [
+        {
+          "title": "Base de apoyo",
+          "explanation": "Un objeto es más estable cuando el peso queda sobre una zona de apoyo suficiente.",
+          "example": "Una base estrecha facilita que un soporte alto se vuelque."
+        },
+        {
+          "title": "Ángulo útil",
+          "explanation": "La inclinación mejora la lectura, pero un ángulo extremo puede desplazar demasiado el peso.",
+          "example": "Entre 10° y 35° se busca equilibrar visión y estabilidad."
+        },
+        {
+          "title": "Diseñar contra fallas",
+          "explanation": "Pensar cómo puede fallar un objeto ayuda a decidir qué parte agregar.",
+          "example": "El tope delantero evita que el celular resbale."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Estabilidad",
+          "meaning": "Capacidad de mantenerse apoyado sin caer."
+        },
+        {
+          "term": "Ángulo",
+          "meaning": "Cantidad de giro de una forma."
+        },
+        {
+          "term": "Base de apoyo",
+          "meaning": "Zona sobre la que descansa el objeto."
+        },
+        {
+          "term": "Tope",
+          "meaning": "Parte que limita un movimiento."
+        }
+      ],
+      "teacherPrep": [
+        "Probar los controles de rotación del proyecto 3.",
+        "Preparar dos bocetos laterales con bases de distinto tamaño.",
+        "Definir con qué objeto cotidiano se representará el celular.",
+        "Recordar que la prueba digital evalúa relaciones geométricas, no fuerzas reales."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesita un soporte para sostener un celular sin caerse?",
+        "¿Hacia dónde podría caer el soporte?",
+        "¿Qué cambia si aumentas el ángulo?",
+        "¿Dónde debería quedar el peso del celular?",
+        "¿Qué parte responde al riesgo de deslizamiento?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Miran solo desde arriba.",
+          "intervention": "Pide vista lateral para comparar altura, ángulo y tope."
+        },
+        {
+          "problem": "Rotan la cámara en vez de la pieza.",
+          "intervention": "Diferencien: la vista cambia cómo miramos; Rotación cambia el objeto."
+        },
+        {
+          "problem": "El tope no toca la zona de apoyo.",
+          "intervention": "Revisen posición y altura desde Frente y Lateral."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Cuña dentro del rango de tamaño.",
+        "Rotación entre 10° y 35°.",
+        "Tope delantero claramente ubicado.",
+        "Explicación que relaciona base, ángulo y estabilidad."
+      ],
+      "differentiation": [
+        "Apoyo: usar un dibujo lateral con flechas para base, peso y tope.",
+        "Parejas: una persona propone una falla y la otra busca una mejora.",
+        "Profundización: comparar dos ángulos y recomendar uno para videollamada."
+      ],
+      "extension": "Adaptar el soporte para usar el celular en posición horizontal y justificar qué medida debe cambiar.",
+      "exitTicket": [
+        "¿Por qué una base ancha ayuda?",
+        "¿Qué función cumple el tope?",
+        "¿Qué diferencia hay entre girar la vista y girar la pieza?"
+      ],
+      "worksheet": {
+        "prediction": "Un soporte alto y estrecho será estable / inestable porque…",
+        "tableHeaders": [
+          "Versión",
+          "Ángulo",
+          "Base",
+          "¿Se sostiene?",
+          "Mejora"
+        ],
+        "tableRows": [
+          [
+            "Inicial",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Corregida",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La estabilidad mejoró cuando cambié __________ porque __________."
+      },
+      "launch": "Observan distintas posiciones posibles de un celular y describen por qué algunas necesitan apoyo adicional.",
+      "build": "Dimensionan la cuña, aplican la rotación, agregan el tope y revisan la silueta lateral.",
+      "buildSupport": "Pregunta primero por la falla posible y después por la forma que podría evitarla.",
+      "test": "Ejecutan la prueba, comparan vista lateral y superior y corrigen proporciones.",
+      "testSupport": "Pide que cada corrección esté asociada a estabilidad, visión o deslizamiento.",
+      "classTitle": "Modela un soporte para celular",
+      "drivingQuestion": "¿Qué necesita un soporte para sostener un celular sin caerse?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Observan distintas posiciones posibles de un celular y describen por qué algunas necesitan apoyo adicional.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Dimensionan la cuña, aplican la rotación, agregan el tope y revisan la silueta lateral.",
+          "teacher": "Pregunta primero por la falla posible y después por la forma que podría evitarla."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Ejecutan la prueba, comparan vista lateral y superior y corrigen proporciones.",
+          "teacher": "Pide que cada corrección esté asociada a estabilidad, visión o deslizamiento."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Formas y medidas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Rotación de formas",
+        "Ángulo e inclinación",
+        "Estabilidad y apoyo"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Diseño de soluciones"
+      ],
+      "studentActivity": "Modelan un soporte según las medidas del celular, ajustan inclinación y tope y prueban si la base mantiene el conjunto estable."
+    },
+    {
+      "projectId": "lampara-orientable",
+      "classNumber": 4,
+      "whyThisProject": "La lámpara introduce el diseño por funciones y la inspección libre. Cada forma representa una parte distinta y la vista 3D ayuda a descubrir uniones o desequilibrios invisibles desde un solo lado.",
+      "finalProduct": "Una lámpara con base estable, brazo vertical, articulación esférica y pantalla cónica inclinada.",
+      "optionalDemoMaterials": [
+        "Una lámpara articulada o fotografías de sus partes.",
+        "Una linterna y un soporte para mostrar dirección de la luz.",
+        "Broches o encastres móviles como ejemplo de articulación."
+      ],
+      "learningGoals": [
+        "Diseñar una lámpara con piezas unidas que permitan cambiar su orientación",
+        "Construir uniones que funcionen como articulaciones"
+      ],
+      "theory": [
+        {
+          "title": "Diseño por funciones",
+          "explanation": "Un objeto complejo se entiende mejor al dividirlo en partes y trabajos.",
+          "example": "La base sostiene, el brazo eleva, la esfera articula y el cono dirige."
+        },
+        {
+          "title": "Articulación",
+          "explanation": "Una unión móvil permite orientar una parte respecto de otra.",
+          "example": "La esfera representa el punto desde el que puede girar la pantalla."
+        },
+        {
+          "title": "Inspección 3D",
+          "explanation": "Girar la cámara no modifica el modelo; permite revisar caras y uniones ocultas.",
+          "example": "Desde atrás puede verse si la pantalla realmente toca la articulación."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Función",
+          "meaning": "Trabajo que cumple una parte."
+        },
+        {
+          "term": "Articulación",
+          "meaning": "Unión que permite movimiento."
+        },
+        {
+          "term": "Orientación",
+          "meaning": "Dirección hacia la que apunta una pieza."
+        },
+        {
+          "term": "Órbita",
+          "meaning": "Movimiento de la cámara alrededor del modelo."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la vista 3D libre y practicar el arrastre de cámara.",
+        "Preparar un esquema con cuatro bloques funcionales.",
+        "Comprobar los rangos de base, brazo y pantalla.",
+        "Elegir un punto imaginario hacia el que deberían orientar la luz."
+      ],
+      "guidingQuestions": [
+        "¿Cómo hacemos para que un objeto se mantenga estable y pueda apuntar hacia otro lugar?",
+        "¿Qué trabajo cumple cada forma?",
+        "¿Qué parte debe permanecer estable cuando la pantalla gira?",
+        "¿Cómo compruebas una unión que no se ve de frente?",
+        "¿Qué cambia al mover la cámara y qué cambia al rotar el cono?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Giran la cámara esperando modificar la pantalla.",
+          "intervention": "Pide describir si cambió un valor de rotación; si no cambió, solo cambiaron la vista."
+        },
+        {
+          "problem": "La pantalla queda flotando.",
+          "intervention": "Inspeccionen la unión desde dos ángulos opuestos."
+        },
+        {
+          "problem": "La base es menor que la parte superior.",
+          "intervention": "Comparen la huella de apoyo con el alcance del brazo."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Cuatro partes con funciones identificables.",
+        "Pantalla rotada dentro del rango solicitado.",
+        "Registro de una revisión usando órbita.",
+        "Justificación del equilibrio entre base y parte orientable."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tarjetas con las funciones sostener, elevar, articular y dirigir.",
+        "Parejas: una persona gira la vista y la otra busca una unión problemática.",
+        "Profundización: proponer un segundo grado de movimiento."
+      ],
+      "extension": "Agregar una segunda articulación y explicar qué nueva dirección permitiría alcanzar.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre órbita y rotación?",
+        "¿Por qué cada parte necesita una función?",
+        "¿Qué problema encontraste al mirar desde otro ángulo?"
+      ],
+      "worksheet": {
+        "prediction": "Si la pantalla queda lejos de la base, pienso que la lámpara…",
+        "tableHeaders": [
+          "Parte",
+          "Forma",
+          "Función",
+          "Dato revisado"
+        ],
+        "tableRows": [
+          [
+            "Base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Brazo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Articulación",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pantalla",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La vista libre me ayudó a descubrir __________ y lo corregí mediante __________."
+      },
+      "launch": "Desarman mentalmente una lámpara en partes y asignan un verbo a cada una.",
+      "build": "Construyen base, brazo, articulación y pantalla; luego inclinan la pantalla y recorren el modelo con la cámara.",
+      "buildSupport": "Detiene el trabajo en cuatro puntos para preguntar qué función acaba de agregarse.",
+      "test": "Prueban estabilidad, unión y orientación desde frente, lateral y vista libre.",
+      "testSupport": "Solicita una corrección nacida de algo observado al girar la cámara.",
+      "classTitle": "Diseña una lámpara orientable",
+      "drivingQuestion": "¿Cómo hacemos para que un objeto se mantenga estable y pueda apuntar hacia otro lugar?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Desarman mentalmente una lámpara en partes y asignan un verbo a cada una.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Construyen base, brazo, articulación y pantalla; luego inclinan la pantalla y recorren el modelo con la cámara.",
+          "teacher": "Detiene el trabajo en cuatro puntos para preguntar qué función acaba de agregarse."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Prueban estabilidad, unión y orientación desde frente, lateral y vista libre.",
+          "teacher": "Solicita una corrección nacida de algo observado al girar la cámara."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Estructuras y movimiento",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Uniones y articulaciones",
+        "Ejes de giro",
+        "Relaciones entre piezas"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Diseño de soluciones"
+      ],
+      "studentActivity": "Modelan base, brazo y pantalla de una lámpara, ubican articulaciones y prueban orientaciones para revisar el equilibrio."
+    },
+    {
+      "projectId": "maceta-reserva",
+      "classNumber": 5,
+      "whyThisProject": "Una maceta obliga a diseñar tanto el material como el espacio interior. El proyecto hace visible el concepto de pared y prepara para crear carcasas y recipientes funcionales.",
+      "finalProduct": "Una maceta hueca con cuerpo cilíndrico, pared controlada, borde superior e indicador de reserva de agua.",
+      "optionalDemoMaterials": [
+        "Una maceta de pared fina y otra de pared gruesa.",
+        "Dos vasos encastrados para representar exterior e interior.",
+        "Una sección de tubo o aro."
+      ],
+      "learningGoals": [
+        "Diseñar una maceta con un depósito de agua usando formas vacías anidadas",
+        "Planificar el espacio interior según la función de cada parte"
+      ],
+      "theory": [
+        {
+          "title": "El vacío también se modela",
+          "explanation": "En un recipiente, el espacio interior es parte esencial del diseño.",
+          "example": "El cilindro vacío quita el centro y deja material alrededor."
+        },
+        {
+          "title": "Espesor de pared",
+          "explanation": "Si exterior e interior están centrados, la pared es la mitad de la diferencia entre sus anchos.",
+          "example": "62 mm afuera y 54 mm adentro dejan cerca de 4 mm por lado."
+        },
+        {
+          "title": "Alinear para repetir",
+          "explanation": "Centrar dos volúmenes ayuda a que el espesor se mantenga parecido alrededor.",
+          "example": "Si el vacío se desplaza, un lado puede quedar demasiado fino."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Volumen",
+          "meaning": "Espacio que ocupa una forma tridimensional."
+        },
+        {
+          "term": "Espesor",
+          "meaning": "Cantidad de material entre dos superficies."
+        },
+        {
+          "term": "Pared",
+          "meaning": "Material que separa interior y exterior."
+        },
+        {
+          "term": "Centrar",
+          "meaning": "Hacer coincidir referencias medias de dos formas."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar el cálculo (62 − 54) ÷ 2.",
+        "Practicar una vista que permita observar el interior.",
+        "Acordar qué representa la esfera indicadora.",
+        "Revisar cómo se comportan dos cilindros alineados."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos una forma maciza en un recipiente que pueda contener algo?",
+        "¿Qué forma define el espacio para la tierra?",
+        "¿Por qué dividimos por dos al calcular la pared?",
+        "¿Qué pasa si el vacío no está centrado?",
+        "¿Cómo comprobarías que la maceta no quedó maciza?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Solo agregan un cilindro sólido.",
+          "intervention": "Pregunta dónde estaría la tierra y qué volumen debería quitarse."
+        },
+        {
+          "problem": "Restan diámetros pero no dividen por dos.",
+          "intervention": "Dibujen una sección y marquen pared izquierda y derecha."
+        },
+        {
+          "problem": "El vacío atraviesa también la base.",
+          "intervention": "Revisen altura y posición Z desde el lateral."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Exterior sólido e interior vacío con tamaños diferentes.",
+        "Espesor estimado correctamente.",
+        "Borde e indicador ubicados en altura.",
+        "Revisión desde al menos tres ángulos."
+      ],
+      "differentiation": [
+        "Apoyo: usar un corte dibujado con exterior, interior y dos paredes.",
+        "Parejas: una persona calcula y otra verifica los campos.",
+        "Profundización: modificar medidas para obtener exactamente 3 mm de pared."
+      ],
+      "extension": "Diseñar una salida de exceso de agua sin debilitar la base y explicar dónde la ubicarían.",
+      "exitTicket": [
+        "¿Qué forma crea el interior?",
+        "¿Cómo calculaste el espesor?",
+        "¿Por qué importa centrar los volúmenes?"
+      ],
+      "worksheet": {
+        "prediction": "Si el interior se desplaza hacia un lado, la pared…",
+        "tableHeaders": [
+          "Medida",
+          "Exterior",
+          "Interior",
+          "Diferencia",
+          "Pared aproximada"
+        ],
+        "tableRows": [
+          [
+            "Ancho X",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prof. Y",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Altura Z",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La maceta quedó hueca porque __________; su pared mide aproximadamente __________ mm."
+      },
+      "launch": "Comparan un bloque macizo y un recipiente e identifican cuál de los dos espacios también debe diseñarse.",
+      "build": "Crean exterior e interior, calculan la pared, alinean, agregan borde e indicador y agrupan.",
+      "buildSupport": "Usa un dibujo en corte cuando aparezca una duda; no entrega directamente la medida interior.",
+      "test": "Giran el modelo, comprueban abertura, base y espesor, y corrigen el volumen interior.",
+      "testSupport": "Pide una evidencia numérica del espesor y una evidencia visual del hueco.",
+      "classTitle": "Crea una maceta con reserva",
+      "drivingQuestion": "¿Cómo convertimos una forma maciza en un recipiente que pueda contener algo?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Comparan un bloque macizo y un recipiente e identifican cuál de los dos espacios también debe diseñarse.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Crean exterior e interior, calculan la pared, alinean, agregan borde e indicador y agrupan.",
+          "teacher": "Usa un dibujo en corte cuando aparezca una duda; no entrega directamente la medida interior."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Giran el modelo, comprueban abertura, base y espesor, y corrigen el volumen interior.",
+          "teacher": "Pide una evidencia numérica del espesor y una evidencia visual del hueco."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Estructuras y movimiento",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Formas vacías anidadas",
+        "Espesor de pared",
+        "Espacio interior y función"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Diseño de soluciones",
+        "Medición y precisión"
+      ],
+      "studentActivity": "Bocetan un corte de maceta y reserva de agua, modelan paredes y vacíos y explican cómo el diseño permite abastecer la planta."
+    },
+    {
+      "projectId": "rover-explorador",
+      "classNumber": 6,
+      "whyThisProject": "El rover es el primer sistema con muchas piezas. Enseña a reducir la complejidad mediante subsistemas, repetición, simetría y reglas de orientación.",
+      "finalProduct": "Un rover con chasis, cuatro ruedas iguales, protección frontal, sensor, antena y aro protector.",
+      "optionalDemoMaterials": [
+        "Un vehículo de juguete para identificar subsistemas.",
+        "Cuatro tapas iguales como ruedas.",
+        "Una fotografía de un rover de exploración."
+      ],
+      "learningGoals": [
+        "Modelar un vehículo con chasis, ruedas y ejes alineados",
+        "Organizar un modelo con muchas piezas mediante agrupaciones parciales"
+      ],
+      "theory": [
+        {
+          "title": "Pensar por sistemas",
+          "explanation": "Separar un producto en grupos funcionales hace posible organizar muchas piezas.",
+          "example": "Chasis, ruedas, frente y sensores pueden revisarse por separado."
+        },
+        {
+          "title": "Simetría",
+          "explanation": "Piezas equivalentes ubicadas a ambos lados ayudan al equilibrio y a la lectura del diseño.",
+          "example": "Las cuatro ruedas comparten tamaño y altura."
+        },
+        {
+          "title": "Rotación en tres ejes",
+          "explanation": "Elegir X, Y o Z determina alrededor de qué dirección gira la pieza.",
+          "example": "Una rueda cilíndrica debe orientarse para que su eje atraviese el chasis."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Sistema",
+          "meaning": "Conjunto de partes relacionadas que cumplen una meta."
+        },
+        {
+          "term": "Subsistema",
+          "meaning": "Grupo de piezas con una función específica."
+        },
+        {
+          "term": "Simetría",
+          "meaning": "Correspondencia de partes respecto de una referencia."
+        },
+        {
+          "term": "Chasis",
+          "meaning": "Estructura base de un vehículo."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar una tabla con cuatro subsistemas.",
+        "Verificar el control Rotación X.",
+        "Definir una pausa obligatoria luego de completar las ruedas.",
+        "Recordar que no todas las piezas decorativas cuentan como sensor."
+      ],
+      "guidingQuestions": [
+        "¿Cómo organizamos muchas piezas para que formen un solo sistema claro y equilibrado?",
+        "¿A qué subsistema pertenece cada forma?",
+        "¿Qué dato demuestra que las ruedas son iguales?",
+        "¿Sobre qué eje debe girar el cilindro?",
+        "¿Qué revisarías antes de agrupar todo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Agregan todas las formas sin plan.",
+          "intervention": "Detener y clasificar lo construido en cuatro subsistemas."
+        },
+        {
+          "problem": "Las ruedas tienen distintos tamaños.",
+          "intervention": "Elegir una rueda patrón y crear las demás con Duplicar."
+        },
+        {
+          "problem": "Confunden simetría con juntar piezas.",
+          "intervention": "Usar la vista superior y comparar lados opuestos del chasis."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Chasis dentro del rango indicado.",
+        "Cuatro ruedas del mismo tamaño y orientación útil.",
+        "Tres piezas superiores con funciones explicadas.",
+        "Presentación breve organizada por subsistemas."
+      ],
+      "differentiation": [
+        "Apoyo: entregar una lista para marcar cada subsistema.",
+        "Parejas: una persona construye el lado izquierdo y la otra verifica el derecho.",
+        "Profundización: proponer un sensor redundante y justificarlo."
+      ],
+      "extension": "Adaptar el rover para un terreno con obstáculos y explicar dos cambios geométricos necesarios.",
+      "exitTicket": [
+        "¿Cómo te ayudó dividir el rover en sistemas?",
+        "¿Qué ventaja tuvo duplicar ruedas?",
+        "¿Qué eje usaste y cómo comprobaste la orientación?"
+      ],
+      "worksheet": {
+        "prediction": "Si una rueda queda más alta que las demás, el rover…",
+        "tableHeaders": [
+          "Subsistema",
+          "Formas usadas",
+          "Regla común",
+          "Prueba"
+        ],
+        "tableRows": [
+          [
+            "Estructura",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Movimiento",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Protección",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sensores",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Controlé la complejidad del rover mediante las reglas __________ y __________."
+      },
+      "launch": "Observan un vehículo y clasifican sus partes según sostener, mover, proteger o detectar.",
+      "build": "Modelan primero chasis y ruedas, verifican simetría y después agregan protección y sensores.",
+      "buildSupport": "Exige una revisión por subsistema antes de permitir que el grupo avance al siguiente.",
+      "test": "Recorren el rover en vista libre, prueban el conjunto y corrigen rueda, posición o equilibrio.",
+      "testSupport": "Pide comprobar desde frente, atrás, arriba y abajo; una sola vista no alcanza.",
+      "classTitle": "Construye un rover explorador",
+      "drivingQuestion": "¿Cómo organizamos muchas piezas para que formen un solo sistema claro y equilibrado?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Observan un vehículo y clasifican sus partes según sostener, mover, proteger o detectar.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Modelan primero chasis y ruedas, verifican simetría y después agregan protección y sensores.",
+          "teacher": "Exige una revisión por subsistema antes de permitir que el grupo avance al siguiente."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Recorren el rover en vista libre, prueban el conjunto y corrigen rueda, posición o equilibrio.",
+          "teacher": "Pide comprobar desde frente, atrás, arriba y abajo; una sola vista no alcanza."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Estructuras y movimiento",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Chasis y ruedas",
+        "Alineación de ejes",
+        "Simetría",
+        "Agrupaciones parciales"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Definen la misión del rover y modelan chasis, ruedas y ejes simétricos, agrupando piezas y comprobando que las ruedas apoyen en un mismo plano."
+    },
+    {
+      "projectId": "puente-reticulado",
+      "classNumber": 7,
+      "whyThisProject": "El puente muestra que la geometría puede guiar fuerzas. Los apoyos y diagonales no son adornos: crean un camino para que la carga llegue al suelo.",
+      "finalProduct": "Un puente con plataforma larga, dos apoyos hexagonales y dos refuerzos diagonales simétricos.",
+      "optionalDemoMaterials": [
+        "Tiras de cartón y broches para formar cuadrados y triángulos.",
+        "Dos libros como apoyos y una regla como tablero.",
+        "Fotografías de puentes reticulados."
+      ],
+      "learningGoals": [
+        "Diseñar un puente que cubra una distancia dada usando refuerzos",
+        "Reconocer cómo los triángulos y las vigas aportan rigidez a una estructura"
+      ],
+      "theory": [
+        {
+          "title": "Triangular",
+          "explanation": "Un triángulo mantiene su forma con más facilidad que un cuadrado sin refuerzo diagonal.",
+          "example": "Una cuña inclinada completa un recorrido triangular."
+        },
+        {
+          "title": "Camino de carga",
+          "explanation": "El peso debe pasar de la plataforma a los apoyos y de allí al suelo.",
+          "example": "Una diagonal separada de los apoyos no ayuda a conducir la carga."
+        },
+        {
+          "title": "Simetría estructural",
+          "explanation": "Repetir apoyos y refuerzos a ambos lados distribuye mejor las funciones.",
+          "example": "Dos columnas iguales sostienen extremos diferentes de la plataforma."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Carga",
+          "meaning": "Fuerza o peso que recibe una estructura."
+        },
+        {
+          "term": "Apoyo",
+          "meaning": "Parte que transmite la carga al suelo."
+        },
+        {
+          "term": "Diagonal",
+          "meaning": "Elemento inclinado que forma triángulos."
+        },
+        {
+          "term": "Retícula",
+          "meaning": "Red de elementos conectados que refuerza una estructura."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar una demostración de cuadrado deformable y triángulo estable.",
+        "Practicar una vista inferior del modelo.",
+        "Marcar en un dibujo el recorrido carga–plataforma–apoyo–suelo.",
+        "Comprobar rangos de rotación de las cuñas."
+      ],
+      "guidingQuestions": [
+        "¿Por qué algunas formas resisten mejor cuando reciben peso?",
+        "¿Por dónde viaja el peso?",
+        "¿Qué cambia al agregar una diagonal?",
+        "¿Por qué los apoyos deben relacionarse con los extremos?",
+        "¿Qué información aparece al mirar desde abajo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Los refuerzos flotan.",
+          "intervention": "Seguir con el dedo el camino desde plataforma hasta apoyo."
+        },
+        {
+          "problem": "Las diagonales no forman una regla simétrica.",
+          "intervention": "Comparar ángulos y posiciones desde Frente."
+        },
+        {
+          "problem": "Agregan muchas piezas sin justificar.",
+          "intervention": "Pedir que cada forma tenga un trabajo dentro del camino de carga."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Plataforma y apoyos dentro de sus rangos.",
+        "Dos diagonales inclinadas y conectadas.",
+        "Inspección registrada desde abajo.",
+        "Explicación del camino de carga."
+      ],
+      "differentiation": [
+        "Apoyo: entregar un esquema con flechas del peso.",
+        "Parejas: una persona modela y otra verifica continuidad estructural.",
+        "Profundización: comparar el diseño con uno sin diagonales."
+      ],
+      "extension": "Agregar un tercer tipo de refuerzo usando la menor cantidad de material posible y justificarlo.",
+      "exitTicket": [
+        "¿Por qué usamos diagonales?",
+        "¿Qué recorrido hace la carga?",
+        "¿Qué viste desde abajo que no se veía desde arriba?"
+      ],
+      "worksheet": {
+        "prediction": "Entre un rectángulo y un triángulo, creo que mantendrá mejor su forma…",
+        "tableHeaders": [
+          "Parte",
+          "Cantidad",
+          "Función",
+          "Conexión revisada"
+        ],
+        "tableRows": [
+          [
+            "Plataforma",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Apoyos",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Diagonales",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El puente conduce la carga desde __________ hacia __________ mediante __________."
+      },
+      "launch": "Deforman un cuadrado de cartón y comparan qué ocurre al convertirlo en dos triángulos.",
+      "build": "Crean plataforma y apoyos, duplican elementos, agregan diagonales y ajustan sus conexiones.",
+      "buildSupport": "Repite la pregunta “¿con qué se conecta?” antes de aceptar un refuerzo.",
+      "test": "Inspeccionan arriba, abajo y laterales; prueban y corrigen el camino de carga.",
+      "testSupport": "Solicita que señalen en pantalla un recorrido continuo hasta el suelo.",
+      "classTitle": "Construye un puente con refuerzos",
+      "drivingQuestion": "¿Por qué algunas formas resisten mejor cuando reciben peso?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Deforman un cuadrado de cartón y comparan qué ocurre al convertirlo en dos triángulos.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Crean plataforma y apoyos, duplican elementos, agregan diagonales y ajustan sus conexiones.",
+          "teacher": "Repite la pregunta “¿con qué se conecta?” antes de aceptar un refuerzo."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Inspeccionan arriba, abajo y laterales; prueban y corrigen el camino de carga.",
+          "teacher": "Solicita que señalen en pantalla un recorrido continuo hasta el suelo."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Sistemas funcionales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Estructuras y refuerzos",
+        "Triangulación",
+        "Restricciones de distancia y altura"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Diseño de soluciones",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Modelan un puente con vigas y triangulaciones, verifican distancia y altura y comparan sus refuerzos con los de otro equipo."
+    },
+    {
+      "projectId": "carcasa-control",
+      "classNumber": 8,
+      "whyThisProject": "Una carcasa reúne protección, comodidad y acceso. El estudiante debe controlar la pared y las perforaciones, tomando decisiones que relacionan exterior e interior.",
+      "finalProduct": "Una carcasa de forma cápsula, hueca, con paredes de 3 a 5 mm, dos aberturas para botones y una etiqueta.",
+      "optionalDemoMaterials": [
+        "Un control remoto o carcasa desmontable.",
+        "Dos recipientes encastrables para visualizar la pared.",
+        "Calibre o regla para observar espesores."
+      ],
+      "learningGoals": [
+        "Diseñar una carcasa que se ajuste a las medidas de un dispositivo, con aberturas para sus botones",
+        "Considerar tolerancias para que las piezas encajen"
+      ],
+      "theory": [
+        {
+          "title": "Envolvente",
+          "explanation": "Una carcasa rodea y protege componentes dejando libre el espacio necesario para usarlos.",
+          "example": "El interior vacío aloja el circuito; el exterior recibe golpes."
+        },
+        {
+          "title": "Pared controlada",
+          "explanation": "La diferencia entre exterior e interior define cuánto material queda.",
+          "example": "86 mm afuera y 78 mm adentro dejan cerca de 4 mm por lado."
+        },
+        {
+          "title": "Accesibilidad",
+          "explanation": "Proteger no significa cerrar todo: botones y conexiones necesitan aberturas.",
+          "example": "Un hueco demasiado cerca del borde puede debilitar la carcasa."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Carcasa",
+          "meaning": "Cubierta que protege y contiene."
+        },
+        {
+          "term": "Ergonomía",
+          "meaning": "Adaptación del objeto al cuerpo y a su uso."
+        },
+        {
+          "term": "Abertura",
+          "meaning": "Espacio previsto para acceder a una función."
+        },
+        {
+          "term": "Pared útil",
+          "meaning": "Espesor suficiente para proteger sin ocupar de más."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar una vista en corte de una carcasa.",
+        "Resolver el cálculo de pared lateral antes de la clase.",
+        "Identificar zonas de agarre y de botones en un control real.",
+        "Practicar alineación de las dos cápsulas."
+      ],
+      "guidingQuestions": [
+        "¿Cómo protegemos un objeto sin bloquear las partes que necesitamos usar?",
+        "¿Qué debe quedar protegido?",
+        "¿A qué partes necesita llegar la mano?",
+        "¿Cómo sabes que la pared mide entre 3 y 5 mm?",
+        "¿Qué riesgo aparece si el botón queda junto al borde?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El interior vacío queda descentrado.",
+          "intervention": "Revisar alineación y comparar paredes opuestas."
+        },
+        {
+          "problem": "Calculan toda la diferencia como una sola pared.",
+          "intervention": "Dibujar las dos paredes laterales y repartir la diferencia."
+        },
+        {
+          "problem": "Las perforaciones no atraviesan.",
+          "intervention": "Comparar altura y posición Z desde Lateral."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Exterior e interior con medidas compatibles.",
+        "Pared calculada entre 3 y 5 mm.",
+        "Dos aberturas separadas de los bordes.",
+        "Explicación del equilibrio entre protección y acceso."
+      ],
+      "differentiation": [
+        "Apoyo: usar una tabla con exterior, interior, diferencia y pared.",
+        "Parejas: una persona revisa ergonomía y otra fabricación.",
+        "Profundización: agregar una abertura lateral para un conector."
+      ],
+      "extension": "Diseñar una variante para una mano más pequeña sin cambiar el espacio interior y justificar los cambios exteriores.",
+      "exitTicket": [
+        "¿Cómo se forma la pared?",
+        "¿Por qué una abertura necesita distancia al borde?",
+        "¿Qué decisión mejora la ergonomía?"
+      ],
+      "worksheet": {
+        "prediction": "Si el exterior mide 86 mm y el interior 78 mm, cada pared lateral medirá…",
+        "tableHeaders": [
+          "Zona",
+          "Exterior",
+          "Interior o hueco",
+          "Pared / distancia",
+          "Función"
+        ],
+        "tableRows": [
+          [
+            "Lateral",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Botón 1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Botón 2",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La carcasa protege __________ y permite usar __________ gracias a __________."
+      },
+      "launch": "Observan un control y separan zonas que deben protegerse de zonas que deben permanecer accesibles.",
+      "build": "Modelan la cápsula exterior, duplican y vacían el interior, alinean, perforan botones y agregan texto.",
+      "buildSupport": "Pide calcular antes de cambiar medidas y revisar una zona por vez.",
+      "test": "Giran la carcasa como si estuviera en una mano, prueban paredes y accesos y corrigen.",
+      "testSupport": "Organiza la revisión con tres criterios: protege, deja usar y puede fabricarse.",
+      "classTitle": "Diseña una carcasa para un control",
+      "drivingQuestion": "¿Cómo protegemos un objeto sin bloquear las partes que necesitamos usar?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Observan un control y separan zonas que deben protegerse de zonas que deben permanecer accesibles.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Modelan la cápsula exterior, duplican y vacían el interior, alinean, perforan botones y agregan texto.",
+          "teacher": "Pide calcular antes de cambiar medidas y revisar una zona por vez."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Giran la carcasa como si estuviera en una mano, prueban paredes y accesos y corrigen.",
+          "teacher": "Organiza la revisión con tres criterios: protege, deja usar y puede fabricarse."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Sistemas funcionales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Carcasas y encastres",
+        "Tolerancias",
+        "Aberturas funcionales"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Medición y precisión",
+        "Diseño para la fabricación"
+      ],
+      "studentActivity": "Modelan una carcasa a medida, vacían su interior y crean aberturas para botones, dejando tolerancia para introducir el control."
+    },
+    {
+      "projectId": "brazo-robotico",
+      "classNumber": 9,
+      "whyThisProject": "El brazo robótico permite pensar el movimiento como una cadena. La posición final depende de la base, la longitud de los segmentos, los ejes y las articulaciones anteriores.",
+      "finalProduct": "Un brazo con base estable, dos segmentos cilíndricos, dos articulaciones esféricas y una herramienta piramidal.",
+      "optionalDemoMaterials": [
+        "Un brazo articulado de juguete o lámpara de escritorio.",
+        "Tiras de cartón unidas con broches mariposa.",
+        "Una pinza o herramienta final simple."
+      ],
+      "learningGoals": [
+        "Modelar un brazo robótico con segmentos y articulaciones que le permitan alcanzar distintos puntos",
+        "Integrar uniones, rotaciones y agrupaciones en un mecanismo completo"
+      ],
+      "theory": [
+        {
+          "title": "Cadena articulada",
+          "explanation": "Cada segmento se conecta con el siguiente mediante una articulación.",
+          "example": "Mover el hombro cambia también la posición del codo y la herramienta."
+        },
+        {
+          "title": "Alcance",
+          "explanation": "La distancia posible depende de longitudes y ángulos, no solo de la cantidad de piezas.",
+          "example": "Un brazo más largo llega más lejos pero exige una base más estable."
+        },
+        {
+          "title": "Ejes de movimiento",
+          "explanation": "Rotar sobre X, Y o Z produce movimientos diferentes.",
+          "example": "La Rotación Y inclina un segmento sin mover la cámara."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Articulación",
+          "meaning": "Unión que permite movimiento relativo."
+        },
+        {
+          "term": "Segmento",
+          "meaning": "Parte rígida entre dos articulaciones."
+        },
+        {
+          "term": "Alcance",
+          "meaning": "Zona a la que puede llegar la herramienta."
+        },
+        {
+          "term": "Cadena",
+          "meaning": "Secuencia de partes donde cada una afecta a las siguientes."
+        }
+      ],
+      "teacherPrep": [
+        "Construir una cadena de cartón de dos segmentos.",
+        "Practicar Rotación Y y órbita para explicarlas por contraste.",
+        "Elegir un punto objetivo imaginario en el espacio.",
+        "Recordar la relación entre alcance y estabilidad."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se combinan varias articulaciones para alcanzar un lugar?",
+        "¿Qué partes se mueven si cambia el hombro?",
+        "¿Qué eje produce la inclinación buscada?",
+        "¿Cómo cambia el alcance si alargas un segmento?",
+        "¿Qué debería cambiar en la base si la parte superior crece?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Los segmentos no se conectan con las articulaciones.",
+          "intervention": "Recorrer la cadena en orden: base, hombro, brazo, codo, antebrazo, herramienta."
+        },
+        {
+          "problem": "Rotan la cámara en lugar del cilindro.",
+          "intervention": "Comprobar si cambió el valor Rotación Y."
+        },
+        {
+          "problem": "Aumentan alcance sin revisar estabilidad.",
+          "intervention": "Comparar la proyección de la herramienta con la base de apoyo."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Cadena completa y ordenada.",
+        "Dos articulaciones y dos segmentos conectados.",
+        "Al menos un segmento rotado sobre Y.",
+        "Justificación de una mejora segura."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tarjetas ordenables con las partes de la cadena.",
+        "Parejas: una persona nombra el siguiente eslabón y otra lo modela.",
+        "Profundización: dibujar dos configuraciones con distinto alcance."
+      ],
+      "extension": "Agregar un tercer grado de movimiento y explicar qué nueva zona podría alcanzar la herramienta.",
+      "exitTicket": [
+        "¿Por qué mover una articulación afecta lo que sigue?",
+        "¿Qué diferencia hay entre alcance y longitud?",
+        "¿Cómo mantendrías estable un brazo más largo?"
+      ],
+      "worksheet": {
+        "prediction": "Si el primer segmento gira, también cambiará la posición de…",
+        "tableHeaders": [
+          "Eslabón",
+          "Forma",
+          "Eje / posición",
+          "Efecto sobre lo siguiente"
+        ],
+        "tableRows": [
+          [
+            "Base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Hombro",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Brazo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Codo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Herramienta",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La herramienta llegó a su posición porque la cadena __________."
+      },
+      "launch": "Mueven una cadena de cartón y observan cuántas piezas cambian cuando gira la primera unión.",
+      "build": "Construyen la cadena desde la base hacia la herramienta, ajustando uniones, longitudes y Rotación Y.",
+      "buildSupport": "Hace que nombren la cadena completa antes de agregar cada nuevo eslabón.",
+      "test": "Prueban alcance y estabilidad desde varios ángulos y corrigen conexiones.",
+      "testSupport": "Pide una mejora que aumente alcance sin volver inestable el conjunto.",
+      "classTitle": "Modela un brazo robótico",
+      "drivingQuestion": "¿Cómo se combinan varias articulaciones para alcanzar un lugar?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Mueven una cadena de cartón y observan cuántas piezas cambian cuando gira la primera unión.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Construyen la cadena desde la base hacia la herramienta, ajustando uniones, longitudes y Rotación Y.",
+          "teacher": "Hace que nombren la cadena completa antes de agregar cada nuevo eslabón."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Prueban alcance y estabilidad desde varios ángulos y corrigen conexiones.",
+          "teacher": "Pide una mejora que aumente alcance sin volver inestable el conjunto."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Diseño integrado",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Segmentos y articulaciones",
+        "Rango de movimiento",
+        "Integración de piezas"
+      ],
+      "skills": [
+        "Modelado 3D",
+        "Pensamiento espacial",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Modelan base, segmentos y pinza de un brazo robótico, ubican articulaciones y prueban posiciones para ajustar su alcance."
+    },
+    {
+      "projectId": "estacion-lunar",
+      "classNumber": 10,
+      "whyThisProject": "El proyecto final integra el trayecto completo. Ya no se diseña un objeto aislado, sino una arquitectura con zonas, conexiones, repetición, funciones y posibilidades de crecimiento.",
+      "finalProduct": "Una estación con cúpula central, tres laboratorios, acceso, antena, tanque, tres apoyos e identificación; al menos diez formas organizadas.",
+      "optionalDemoMaterials": [
+        "Plano simple de una estación científica.",
+        "Bloques de construcción para organizar módulos.",
+        "Fotografías de bases antárticas o hábitats modulares."
+      ],
+      "learningGoals": [
+        "Diseñar una estación lunar con módulos que respondan a necesidades concretas",
+        "Tomar y justificar decisiones de forma, uso y fabricación en un proyecto completo"
+      ],
+      "theory": [
+        {
+          "title": "Arquitectura modular",
+          "explanation": "Los módulos repetidos permiten construir, reparar y ampliar por partes.",
+          "example": "Tres laboratorios iguales pueden conectarse a un centro común."
+        },
+        {
+          "title": "Interfaz",
+          "explanation": "Una conexión define cómo dos módulos se relacionan.",
+          "example": "El tubo de acceso debe tocar las zonas que comunica."
+        },
+        {
+          "title": "Redundancia y crecimiento",
+          "explanation": "Repetir apoyos o dejar conexiones previstas mejora estabilidad y permite cambios futuros.",
+          "example": "Tres apoyos forman una regla estable y un módulo libre puede añadirse después."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Arquitectura",
+          "meaning": "Organización general de un sistema y sus relaciones."
+        },
+        {
+          "term": "Módulo",
+          "meaning": "Unidad repetible con una función."
+        },
+        {
+          "term": "Interfaz",
+          "meaning": "Zona donde se conectan dos partes."
+        },
+        {
+          "term": "Redundancia",
+          "meaning": "Repetición intencional que ayuda ante una falla."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar un mapa con seis funciones: habitar, trabajar, acceder, comunicar, almacenar y sostener.",
+        "Definir una pausa de planificación antes de abrir las formas.",
+        "Comprobar que el proyecto final requiere diez o más formas.",
+        "Preparar una rúbrica breve de sistema, relaciones y explicación."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos muchas piezas en un sistema que se pueda entender, usar y ampliar?",
+        "¿Qué zona funciona como centro y por qué?",
+        "¿Qué regla comparten los laboratorios?",
+        "¿Cómo se conectan las personas y los recursos?",
+        "¿Qué parte podría ampliarse sin rehacer todo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Acumulan formas sin organización.",
+          "intervention": "Volver al mapa de funciones y asignar una zona a cada pieza."
+        },
+        {
+          "problem": "Los módulos repetidos no comparten escala.",
+          "intervention": "Elegir un módulo patrón y duplicarlo."
+        },
+        {
+          "problem": "Las conexiones no llegan a ninguna zona.",
+          "intervention": "Seguir cada recorrido desde origen hasta destino."
+        },
+        {
+          "problem": "No reservan tiempo para probar.",
+          "intervention": "Detener el modelado en el minuto 29 y comenzar la inspección final."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Diez o más formas organizadas por funciones.",
+        "Tres laboratorios y tres apoyos repetidos con una regla.",
+        "Acceso, comunicación y reserva reconocibles.",
+        "Presentación que explica cuatro zonas, una regla y una mejora futura."
+      ],
+      "differentiation": [
+        "Apoyo: entregar una lista de sistemas para marcar antes de agrupar.",
+        "Parejas: dividir responsabilidades entre arquitectura y verificación.",
+        "Profundización: diseñar una ampliación y explicar su interfaz."
+      ],
+      "extension": "Agregar un módulo de emergencia que pueda aislarse y justificar dónde se conecta.",
+      "exitTicket": [
+        "¿Qué regla común organiza la estación?",
+        "¿Qué conexión revisarías primero ante una falla?",
+        "¿Qué habilidad del trayecto usaste con mayor autonomía?"
+      ],
+      "worksheet": {
+        "prediction": "La mejor organización para poder ampliar la estación será… porque…",
+        "tableHeaders": [
+          "Zona o sistema",
+          "Formas",
+          "Conexión",
+          "Regla",
+          "Posible mejora"
+        ],
+        "tableRows": [
+          [
+            "Vivienda central",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Laboratorios",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Acceso",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Comunicación",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Apoyos y reserva",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La estación puede crecer porque sus módulos __________ y sus conexiones __________."
+      },
+      "launch": "Clasifican necesidades de una estación remota y eligen cuáles deben estar conectadas.",
+      "build": "Planifican zonas, crean el centro, repiten laboratorios y apoyos, agregan acceso, comunicación, reserva e identidad.",
+      "buildSupport": "Controla los tiempos y pide una regla escrita antes de permitir nuevas formas.",
+      "test": "Realizan la inspección final de funciones, conexiones, escala y crecimiento desde todas las vistas.",
+      "testSupport": "Usa la rúbrica como conversación: primero sistema, luego relaciones y por último explicación.",
+      "classTitle": "Diseña una estación lunar",
+      "drivingQuestion": "¿Cómo convertimos muchas piezas en un sistema que se pueda entender, usar y ampliar?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoDHelos por cada estudiante o pareja.",
+        "Mouse o trackpad para mover piezas y girar la vista 3D.",
+        "Cuaderno o espacio digital para registrar decisiones, medidas y conclusiones.",
+        "Lápiz y regla para realizar un boceto rápido antes de modelar."
+      ],
+      "safetyNote": "No hace falta imprimir el objeto para completar la clase. Si se fabrica una versión física, el docente debe supervisar la impresora 3D, las superficies calientes y cualquier herramienta de corte.",
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el desafío",
+          "students": "Clasifican necesidades de una estación remota y eligen cuáles deben estar conectadas.",
+          "teacher": "Muestra el problema y pide una primera idea sin abrir todavía las herramientas de modelado."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Idea breve y boceto",
+          "students": "Revisan la teoría de la actividad, dibujan una vista simple y anotan dos medidas importantes.",
+          "teacher": "Explica solamente las ideas necesarias para empezar y relaciona X, Y y Z con el boceto."
+        },
+        {
+          "time": "11–27 min",
+          "minutes": 16,
+          "title": "Modelar por etapas",
+          "students": "Planifican zonas, crean el centro, repiten laboratorios y apoyos, agregan acceso, comunicación, reserva e identidad.",
+          "teacher": "Controla los tiempos y pide una regla escrita antes de permitir nuevas formas."
+        },
+        {
+          "time": "27–34 min",
+          "minutes": 7,
+          "title": "Probar y mejorar",
+          "students": "Realizan la inspección final de funciones, conexiones, escala y crecimiento desde todas las vistas.",
+          "teacher": "Usa la rúbrica como conversación: primero sistema, luego relaciones y por último explicación."
+        },
+        {
+          "time": "34–37 min",
+          "minutes": 3,
+          "title": "Explicar una decisión",
+          "students": "Comparan modelos en parejas y justifican una medida, una forma o una ubicación.",
+          "teacher": "Pide explicaciones con la estructura: elige…, porque…, y lo comprobé con…"
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la moraleja del proyecto.",
+          "teacher": "Recupera una estrategia transferible al siguiente nivel."
+        }
+      ],
+      "sourceCourse": "MoDHelos",
+      "sourceModule": "Diseño integrado",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Diseño de sistemas por módulos",
+        "Decisiones de forma, uso y fabricación",
+        "Presentación de un proyecto"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Diseño para la fabricación",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Diseñan una estación lunar con módulos para vivir, trabajar y comunicarse, revisan el modelo integrado y presentan decisiones de diseño."
+    }
+  ]
+}

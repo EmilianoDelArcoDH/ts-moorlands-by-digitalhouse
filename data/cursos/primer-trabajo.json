@@ -1,0 +1,958 @@
+{
+  "id": "primer-trabajo",
+  "name": "Primer trabajo",
+  "theme": "career-teacher-site",
+  "purpose": "Acompañar la construcción de un perfil y una presentación profesional honesta sin exigir experiencia laboral previa. El curso articula autoconocimiento, CV, búsqueda segura, contactos, entrevistas y postulación.",
+  "outcome": "Un portafolio de presentación profesional con perfil, CV con evidencia, estrategia de búsqueda y una postulación completa a una oportunidad ficticia.",
+  "stages": [
+    "Conocerme",
+    "Presentarme",
+    "Hacerme visible",
+    "Buscar y conectar",
+    "Entrevistarme",
+    "Integrar"
+  ],
+  "boundaries": [],
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "Descubre lo que ya sabes hacer",
+      "finalProduct": "Transformaste una experiencia cotidiana en evidencia profesional.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Reconocer habilidades transferibles y explicarlas con ejemplos verificables."
+      ],
+      "theory": [
+        {
+          "title": "Mis habilidades",
+          "explanation": "Una habilidad transferible puede aparecer fuera de un empleo. Lo importante es explicar qué hiciste, en qué situación y qué resultado produjo.",
+          "example": "“Organicé los turnos de ocho personas para una feria y logramos entregar cada puesto a tiempo” muestra organización mejor que “soy organizado”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo demuestro una habilidad si todavía no tuve un empleo formal?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Nombra una habilidad concreta",
+        "Incluye una situación realista",
+        "Describe una acción propia",
+        "Explica un resultado"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "Elige un primer rumbo posible",
+      "finalProduct": "Definiste un rumbo inicial sin convertirlo en una decisión permanente.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Formular un objetivo laboral específico, flexible y alcanzable."
+      ],
+      "theory": [
+        {
+          "title": "Objetivo laboral",
+          "explanation": "Un objetivo inicial no es una decisión para siempre. Sirve para enfocar la búsqueda, aprender del mercado y ajustar con nueva información.",
+          "example": "“Busco una primera experiencia en atención o soporte donde pueda resolver consultas y aprender herramientas digitales”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo elijo qué buscar sin tener resuelto todo mi futuro?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Nombra un tipo de rol",
+        "Explica qué puede aportar",
+        "Incluye algo que quiere aprender",
+        "Evita promesas absolutas"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "Lee el mercado sin adivinar",
+      "finalProduct": "Convertiste un título laboral en información para decidir.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Investigar roles a partir de tareas reales y no solamente de títulos."
+      ],
+      "theory": [
+        {
+          "title": "Mercado laboral",
+          "explanation": "El título de un puesto no alcanza. Hay que leer tareas, herramientas, horarios, modalidad y requisitos para entender el trabajo real.",
+          "example": "“Asistente de operaciones” puede incluir cargar datos, revisar pedidos y coordinar entregas."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué información necesito antes de decidir si un área me interesa?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Incluye tareas concretas",
+        "Nombra herramientas posibles",
+        "Separa requisito de preferencia",
+        "Formula una pregunta útil"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "Busca oportunidades sin exponerte",
+      "finalProduct": "Construiste una rutina para frenar y verificar.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Detectar señales de alerta y proteger datos personales durante la búsqueda."
+      ],
+      "theory": [
+        {
+          "title": "Búsqueda segura",
+          "explanation": "Una búsqueda segura verifica empresa, persona, dominio, tareas y canal. Nunca se paga para postularse ni se comparten claves, códigos o datos bancarios.",
+          "example": "Se puede buscar la web oficial por separado y consultar si la vacante existe."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo reconozco una oportunidad seria antes de compartir información?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Verifica identidad y canal",
+        "No comparte datos sensibles",
+        "Reconoce presión o pagos",
+        "Incluye pedido de ayuda"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "Construye un CV que se entienda",
+      "finalProduct": "Creaste una estructura de CV fácil de recorrer.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Construir una estructura clara, breve y relevante para una primera postulación."
+      ],
+      "theory": [
+        {
+          "title": "Estructura del CV",
+          "explanation": "Un CV inicial puede incluir perfil, educación, proyectos, experiencias, habilidades y contacto. Debe ser legible y evitar datos sensibles innecesarios.",
+          "example": "Nombre y contacto → perfil breve → educación → proyectos o experiencia → habilidades relevantes."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesita ver primero una persona que recibe muchos CV?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Tiene secciones claras",
+        "Prioriza información relevante",
+        "Usa lenguaje breve",
+        "Evita datos sensibles"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "Cuenta experiencia sin inventar",
+      "finalProduct": "Redactaste experiencia valiosa sin fingir trayectoria.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Presentar experiencias no formales de manera honesta y profesional."
+      ],
+      "theory": [
+        {
+          "title": "Experiencia",
+          "explanation": "Proyecto, voluntariado, práctica, cuidado u organización pueden mostrar capacidades. Hay que nombrarlos con honestidad, sin hacerlos pasar por un empleo.",
+          "example": "“Proyecto escolar de ventas: registré 45 pedidos y organicé entregas con una hoja de cálculo compartida”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué puedo escribir en experiencia si todavía no trabajé?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Nombra el contexto",
+        "Usa verbos de acción",
+        "Incluye escala o resultado",
+        "No inventa un cargo"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Haz que tu CV pueda ser leído",
+      "finalProduct": "Adaptaste un CV para que sea claro sin engañar.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Adaptar un CV a un aviso manteniendo claridad y veracidad."
+      ],
+      "theory": [
+        {
+          "title": "CV y filtros",
+          "explanation": "Algunos sistemas buscan texto y palabras del aviso. Conviene usar términos verdaderos y simples, sin columnas complejas ni información oculta.",
+          "example": "Si hiciste seguimiento de consultas, puedes usar esa expresión; no agregues una herramienta que nunca utilizaste."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo preparo un CV claro para personas y sistemas de lectura?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Usa palabras pertinentes",
+        "Mantiene formato simple",
+        "Diferencia evidencia de aprendizaje pendiente",
+        "No copia todo el aviso"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "Audita antes de enviar",
+      "finalProduct": "Creaste una rutina de revisión repetible.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Usar una lista de control antes de enviar un CV."
+      ],
+      "theory": [
+        {
+          "title": "Revisión del CV",
+          "explanation": "Una revisión final comprueba lectura rápida, consistencia, contacto, nombre del archivo y datos que no hace falta compartir.",
+          "example": "Nombre_Apellido_CV.pdf es más claro que cvnuevofinal.pdf."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué errores pueden arruinar un buen contenido?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Incluye contacto",
+        "Revisa ortografía",
+        "Controla privacidad",
+        "Nombra bien el archivo"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "Diseña una presencia profesional",
+      "finalProduct": "Diseñaste un perfil profesional con límites claros.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Comunicar identidad profesional manteniendo límites y privacidad."
+      ],
+      "theory": [
+        {
+          "title": "Perfil digital",
+          "explanation": "Una presencia profesional puede tener nombre, objetivo, habilidades, proyectos y un canal de contacto. No necesita exponer la vida privada.",
+          "example": "“Estudiante orientado a soporte y operaciones. Me interesa resolver problemas y aprender herramientas de gestión”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo me presento online sin convertir mi vida en una vidriera?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Define un rumbo",
+        "Menciona habilidades",
+        "Incluye evidencia o interés",
+        "Protege datos personales"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "Preséntate en 40 segundos",
+      "finalProduct": "Construiste una presentación breve y defendible.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Comunicar una propuesta personal breve y adaptable."
+      ],
+      "theory": [
+        {
+          "title": "Mi presentación",
+          "explanation": "Una buena presentación incluye quién eres hoy, qué sabes hacer, qué buscas y una pregunta o próximo paso.",
+          "example": "“Estoy terminando la escuela y desarrollé proyectos de organización de datos. Busco una primera experiencia en operaciones. ¿Qué habilidades valoran en roles iniciales?”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo cuento quién soy sin recitar todo mi CV?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Dura menos de un minuto",
+        "Tiene foco",
+        "Incluye evidencia",
+        "Cierra con un próximo paso"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Traduce un aviso a tareas reales",
+      "finalProduct": "Convertiste un aviso largo en una decisión informada.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Interpretar avisos sin autoexcluirse ni ignorar riesgos."
+      ],
+      "theory": [
+        {
+          "title": "Leer avisos",
+          "explanation": "No todos los requisitos pesan igual. Conviene distinguir excluyente, deseable y aprendible, y formular preguntas sobre condiciones poco claras.",
+          "example": "“Deseable” no significa obligatorio; “horarios rotativos” merece una pregunta concreta."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo sé si un aviso vale la pena y si puedo postularme?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Distingue categorías",
+        "Detecta ambigüedades",
+        "Formula preguntas",
+        "Evita autoexclusión automática"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Adapta tu postulación",
+      "finalProduct": "Creaste una postulación que conecta perfil y oportunidad.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Construir una postulación específica, honesta y breve."
+      ],
+      "theory": [
+        {
+          "title": "Postulación",
+          "explanation": "Una postulación útil nombra el rol, conecta dos evidencias y deja claro el próximo paso. No repite el CV completo.",
+          "example": "“Me interesa el rol de soporte. En un proyecto escolar registré y resolví consultas. Adjunto mi CV y quedo disponible para conversar”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo conecto mi perfil con una oportunidad concreta?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Nombra el puesto",
+        "Relaciona evidencias",
+        "Es breve",
+        "Propone próximo paso"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Pide orientación sin pedir favores mágicos",
+      "finalProduct": "Iniciaste una conversación profesional respetuosa.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Construir vínculos profesionales a partir de curiosidad y reciprocidad."
+      ],
+      "theory": [
+        {
+          "title": "Networking",
+          "explanation": "Networking no es acumular contactos ni pedir empleo de entrada. Es aprender, compartir intereses y cuidar el tiempo de la otra persona.",
+          "example": "“Vi que trabajas en soporte. Estoy explorando esa área. ¿Podría hacerte dos preguntas breves sobre cómo empezaste?”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo inicio una conversación profesional sin sentir que molesto?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Explica el motivo",
+        "Hace un pedido pequeño",
+        "Cuida el tiempo",
+        "No exige empleo"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "Escribe a una persona reclutadora",
+      "finalProduct": "Escribiste un contacto profesional fácil de responder.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Comunicarse con claridad, contexto y respeto por los tiempos."
+      ],
+      "theory": [
+        {
+          "title": "Contacto profesional",
+          "explanation": "El mensaje debe dar contexto, identificar el puesto, mostrar una coincidencia real y evitar insistencias repetidas.",
+          "example": "“Hola, vi la búsqueda de asistente. Tengo experiencia en proyectos con hojas de cálculo y atención de consultas. ¿Consideran perfiles sin experiencia formal?”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué información necesita una persona reclutadora para responder?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Aporta contexto",
+        "Menciona evidencia",
+        "Formula una consulta concreta",
+        "Evita presionar"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "Entiende el proceso de selección",
+      "finalProduct": "Construiste un mapa para no atravesar el proceso a ciegas.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Reconocer etapas, participantes y derechos durante una selección."
+      ],
+      "theory": [
+        {
+          "title": "Etapas de selección",
+          "explanation": "Un proceso puede incluir filtro, llamada, entrevista, prueba, referencias, preocupacional y oferta. Las etapas varían y deben comunicarse con claridad.",
+          "example": "Antes de una prueba extensa se puede preguntar objetivo, duración, uso y devolución."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué puede ocurrir desde la postulación hasta una oferta?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Ordena etapas posibles",
+        "Formula preguntas",
+        "Reconoce que pueden variar",
+        "Cuida datos y tiempo"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Prepara una entrevista con método",
+      "finalProduct": "Organizaste tu preparación sin depender de la memorización.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Llegar a una entrevista con información, ejemplos y preguntas."
+      ],
+      "theory": [
+        {
+          "title": "Preparación",
+          "explanation": "Prepararse no es adivinar preguntas. Es entender el rol, seleccionar ejemplos, revisar logística y pensar qué necesitas saber.",
+          "example": "Prepara tres historias: resolver un problema, aprender algo y colaborar con otras personas."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué puedo preparar si no sé exactamente qué me preguntarán?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Investiga el rol",
+        "Prepara evidencias",
+        "Incluye preguntas propias",
+        "Revisa logística"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "Cuenta una experiencia con STAR",
+      "finalProduct": "Contaste una experiencia con principio, acción y resultado.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Responder preguntas conductuales con una historia clara."
+      ],
+      "theory": [
+        {
+          "title": "Método STAR",
+          "explanation": "STAR ordena la respuesta: situación breve, tarea o desafío, acción propia y resultado o aprendizaje.",
+          "example": "Situación: faltaban datos. Tarea: cerrar el informe. Acción: revisé fuentes y coordiné al grupo. Resultado: entregamos a tiempo."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo cuento una experiencia sin perderme en detalles?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Explica la situación",
+        "Aclara su responsabilidad",
+        "Describe acciones propias",
+        "Incluye resultado o aprendizaje"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Responde preguntas difíciles con honestidad",
+      "finalProduct": "Convertiste una dificultad en una respuesta de aprendizaje.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Responder sin ocultar, exagerar ni atacarse."
+      ],
+      "theory": [
+        {
+          "title": "Preguntas difíciles",
+          "explanation": "Una respuesta madura nombra una dificultad real y manejable, explica qué haces para mejorar y evita convertir una fortaleza falsa en debilidad.",
+          "example": "“Me costaba pedir ayuda a tiempo. Ahora marco bloqueos temprano y acuerdo una revisión breve”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo respondo sobre errores, debilidades o falta de experiencia?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Es honesto",
+        "No comparte información íntima",
+        "Explica una acción de mejora",
+        "Incluye aprendizaje"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "Conversa sobre condiciones y oferta",
+      "finalProduct": "Evaluaste una propuesta antes de responder.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Evaluar una propuesta y pedir tiempo o información cuando haga falta."
+      ],
+      "theory": [
+        {
+          "title": "Condiciones laborales",
+          "explanation": "Aceptar requiere información. Puedes agradecer, preguntar condiciones y pedir un plazo breve para revisar. Nunca entregues dinero para ingresar.",
+          "example": "“Gracias por la propuesta. Antes de confirmar, ¿podrían enviarme tareas, horario, modalidad de contratación y remuneración?”."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesito entender antes de aceptar una propuesta?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Pregunta condiciones",
+        "No acepta bajo presión",
+        "Mantiene buen tono",
+        "Define próximo paso"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "Completa una postulación de punta a punta",
+      "finalProduct": "Completaste una postulación coherente de principio a fin.",
+      "materials": [
+        "Computadora o tablet por estudiante o pareja.",
+        "Cuaderno o documento para construir un portafolio ficticio.",
+        "Avisos de trabajo ficticios y criterios de revisión compartidos."
+      ],
+      "learningGoals": [
+        "Construir y defender una postulación completa para un caso ficticio."
+      ],
+      "theory": [
+        {
+          "title": "Proyecto final",
+          "explanation": "Una candidatura coherente mantiene la misma historia: el objetivo, las evidencias del CV, el mensaje y las respuestas se apoyan entre sí.",
+          "example": "Si el aviso valora seguimiento, el CV y la entrevista deberían mostrar dónde registraste tareas o casos."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar casos ficticios y acordar criterios de devolución.",
+        "Ofrecer ensayo oral antes de la escritura y acompañar las revisiones."
+      ],
+      "guidingQuestions": [
+        "¿Cómo presento una candidatura coherente y segura?",
+        "¿Qué evidencia sostiene lo que estás diciendo?",
+        "¿Qué parte mejorarías después de recibir devolución?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No reconoce experiencias que pueda presentar.",
+          "intervention": "Recuperar ejemplos de escuela, proyectos, deportes o comunidad y describir acciones concretas."
+        }
+      ],
+      "evidence": [
+        "Relaciona perfil y aviso",
+        "Usa evidencias",
+        "Mantiene seguridad y honestidad",
+        "Explica un próximo paso"
+      ],
+      "differentiation": [
+        "Ofrecer un inicio de frase y ejemplos ficticios.",
+        "Permitir ensayo oral y revisión en parejas."
+      ],
+      "extension": "Revisar el portafolio para una segunda oportunidad ficticia y justificar las adaptaciones.",
+      "careNote": "Usar datos ficticios. No solicitar DNI, domicilio, teléfono, información bancaria ni documentación real. La IA es opcional y no decide contratación."
+    }
+  ]
+}

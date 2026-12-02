@@ -1,0 +1,4036 @@
+{
+  "id": "monedhas",
+  "name": "MoneDHas",
+  "theme": "finance-teacher-site",
+  "purpose": "Construir criterios para decidir sobre recursos limitados, planificar, comparar alternativas y reconocer riesgos. Se trabaja siempre con situaciones ficticias y explicaciones basadas en datos.",
+  "outcome": "Un portafolio de decisiones financieras fundamentadas que integre presupuesto, ahorro, consumo, seguridad y un proyecto final.",
+  "stages": [
+    "Decisiones cotidianas",
+    "Dinero que cambia con el tiempo",
+    "Protección y riesgo",
+    "Autonomía financiera"
+  ],
+  "boundaries": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "stageLabel": "Módulo",
+  "summary": "20 clases obligatorias de 40 minutos, organizadas en 4 módulos. El certificado requiere completar al 100% los recursos obligatorios del curso en la plataforma.",
+  "units": [
+    {
+      "levelId": "decisiones-cotidianas",
+      "classNumber": 1,
+      "whyThisClass": "Antes de calcular intereses o comparar inversiones, hace falta aprender a decidir. Este nivel muestra que el dinero es limitado y que una elección puede ser razonable si responde a una prioridad y considera lo que queda para después.",
+      "finalProduct": "Una clasificación de cuatro situaciones y una regla personal para decidir antes de gastar.",
+      "optionalDemoMaterials": [
+        "Cuatro tarjetas con situaciones de compra ficticias.",
+        "Doce fichas o papeles que representen un presupuesto limitado.",
+        "Dos carteles: “necesita atención ahora” y “puede esperar”."
+      ],
+      "careNote": "No se compara cuánto dinero tiene cada estudiante ni qué puede comprar su familia. Todas las situaciones y cantidades son ficticias; necesidad y deseo pueden cambiar según el contexto.",
+      "learningGoals": [
+        "Distinguir necesidad, deseo y prioridad",
+        "Explicar por qué una clasificación depende del contexto",
+        "Reconocer el costo de oportunidad de una elección",
+        "Crear una pregunta útil para usar antes de gastar"
+      ],
+      "theory": [
+        {
+          "title": "Recursos limitados",
+          "explanation": "No podemos elegir todo al mismo tiempo. Decidir es ordenar opciones.",
+          "example": "Si quedan $4.000, usarlos en una salida significa no usarlos para otra meta."
+        },
+        {
+          "title": "Necesidad y deseo",
+          "explanation": "Una necesidad cuida una responsabilidad, la salud o una condición básica. Un deseo puede disfrutarse, pero suele poder esperar.",
+          "example": "El transporte para llegar a clase puede ser una necesidad; una salida recreativa puede ser un deseo."
+        },
+        {
+          "title": "Costo de oportunidad",
+          "explanation": "Es la mejor alternativa que dejamos de elegir cuando usamos tiempo o dinero en otra opción.",
+          "example": "El costo no es solo el precio: también es aquello que ya no podremos hacer con ese dinero."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Necesidad",
+          "meaning": "Algo importante para cuidarse o cumplir una responsabilidad."
+        },
+        {
+          "term": "Deseo",
+          "meaning": "Algo que queremos y que, según el caso, puede esperar."
+        },
+        {
+          "term": "Prioridad",
+          "meaning": "Lo que decidimos atender primero."
+        },
+        {
+          "term": "Costo de oportunidad",
+          "meaning": "La mejor opción que dejamos de elegir."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir el nivel 1 y comprobar el clasificador.",
+        "Preparar un ejemplo donde la misma compra cambie según el contexto.",
+        "Acordar que no se pedirán datos económicos personales.",
+        "Recordar la regla de aprobación: 70/100 para abrir el nivel 2."
+      ],
+      "guidingQuestions": [
+        "¿Cómo decidimos qué hacer con un dinero que no alcanza para todo?",
+        "¿Qué pasaría si este gasto se posterga?",
+        "¿Qué dato del contexto cambia tu clasificación?",
+        "¿Qué alternativa queda afuera cuando eliges?",
+        "¿Cómo explicarías tu decisión sin decir solamente “porque quiero”?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Creen que necesidad y deseo tienen una respuesta universal.",
+          "intervention": "Cambia un dato del caso y pregunta si la categoría se mantiene."
+        },
+        {
+          "problem": "Confunden costo de oportunidad con precio.",
+          "intervention": "Pregunta qué otra opción valiosa ya no puede elegirse con el mismo dinero."
+        },
+        {
+          "problem": "Buscan contar situaciones familiares.",
+          "intervention": "Agradece la confianza, no pidas detalles y lleva la conversación nuevamente al caso ficticio."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Evidencias: clasificación correcta de las cuatro situaciones, justificación con un dato del contexto, explicación del costo de oportunidad con una alternativa concreta y una regla personal clara",
+        "Clasifica correctamente las cuatro situaciones dadas.",
+        "Usa al menos un dato del contexto para justificar.",
+        "Explica costo de oportunidad con una alternativa concreta.",
+        "Escribe una regla personal clara y posible de recordar."
+      ],
+      "differentiation": [
+        "Apoyo: usar dos preguntas: ¿puede esperar? y ¿qué ocurre si espera?",
+        "Parejas: una persona clasifica y la otra busca un dato que sostenga o cambie la decisión.",
+        "Profundización: inventar un contexto que transforme un deseo en necesidad."
+      ],
+      "extension": "Elegir una de las cuatro situaciones y escribir dos contextos distintos que cambien su prioridad.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre necesidad y deseo?",
+        "¿Qué es el costo de oportunidad?",
+        "¿Qué te preguntarías antes de gastar?"
+      ],
+      "worksheet": {
+        "prediction": "Si gasto todo hoy, mañana podría…",
+        "tableHeaders": [
+          "Situación",
+          "Necesidad o deseo",
+          "Dato del contexto",
+          "Alternativa que queda afuera"
+        ],
+        "tableRows": [
+          [
+            "Autobús a la escuela",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Medicación indicada",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Entrada al cine",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Auriculares nuevos",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de gastar voy a preguntarme __________ porque __________."
+      },
+      "launch": "Reciben doce fichas para tres opciones que, juntas, cuestan más de doce. Eligen una y nombran qué dejan para después.",
+      "practice": "Clasifican las cuatro situaciones de MoneDHas y corrigen hasta cumplir la condición.",
+      "practiceSupport": "Pregunta por el dato escrito en cada tarjeta antes de confirmar o corregir una categoría.",
+      "compare": "En parejas comparan una clasificación y buscan un cambio de contexto que produciría otra respuesta.",
+      "compareSupport": "Valora las justificaciones basadas en contexto, no las preferencias personales.",
+      "classTitle": "Elige con un motivo",
+      "drivingQuestion": "¿Cómo decidimos qué hacer con un dinero que no alcanza para todo?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Reciben doce fichas para tres opciones que, juntas, cuestan más de doce. Eligen una y nombran qué dejan para después.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Clasifican las cuatro situaciones de MoneDHas y corrigen hasta cumplir la condición.",
+          "teacher": "Pregunta por el dato escrito en cada tarjeta antes de confirmar o corregir una categoría."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "En parejas comparan una clasificación y buscan un cambio de contexto que produciría otra respuesta.",
+          "teacher": "Valora las justificaciones basadas en contexto, no las preferencias personales."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Decisiones cotidianas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Recursos limitados",
+        "Necesidad, deseo y prioridad",
+        "Costo de oportunidad"
+      ],
+      "skills": [
+        "Toma de decisiones",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Clasifican cuatro situaciones de gasto, justifican prioridades y costo de oportunidad y escriben una regla personal para decidir."
+    },
+    {
+      "levelId": "presupuesto-semanal",
+      "classNumber": 2,
+      "whyThisClass": "Un presupuesto convierte prioridades en un plan visible. Este nivel permite probar repartos, detectar cuándo los gastos superan al ingreso y corregir sin tratar el presupuesto como un castigo.",
+      "finalProduct": "Un presupuesto ficticio de $30.000 con necesidades, ahorro y deseos, más una explicación de cómo se ajustaría ante un cambio.",
+      "optionalDemoMaterials": [
+        "Treinta fichas que representen $1.000 cada una.",
+        "Tres sobres: necesidades, ahorro y deseos.",
+        "Una tarjeta sorpresa que reduzca el ingreso en $3.000."
+      ],
+      "careNote": "Los $30.000 son una unidad didáctica y no indican cuánto debería recibir o gastar alguien. No se solicitan presupuestos familiares reales.",
+      "learningGoals": [
+        "Organizar ingresos y gastos de una semana ficticia para que el presupuesto cierre",
+        "Ajustar gastos según prioridades cuando el dinero no alcanza"
+      ],
+      "theory": [
+        {
+          "title": "Presupuesto",
+          "explanation": "Es un plan para asignar el dinero antes de usarlo y comparar después el plan con lo que ocurrió.",
+          "example": "Los $30.000 se reparten sin usar la misma parte dos veces."
+        },
+        {
+          "title": "Saldo",
+          "explanation": "Es lo que queda al restar todos los gastos al ingreso.",
+          "example": "$30.000 − $27.000 = $3.000 de saldo."
+        },
+        {
+          "title": "Saldo negativo",
+          "explanation": "Aparece cuando el plan usa más dinero del disponible. Indica que hay que corregir o financiar la diferencia.",
+          "example": "Un saldo de −$2.000 significa que faltan $2.000, no que sobran."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Ingreso",
+          "meaning": "Dinero que entra en un período."
+        },
+        {
+          "term": "Gasto",
+          "meaning": "Dinero que se usa o sale."
+        },
+        {
+          "term": "Saldo",
+          "meaning": "Diferencia entre lo que entra y lo que sale."
+        },
+        {
+          "term": "Presupuesto",
+          "meaning": "Plan anticipado para repartir recursos."
+        }
+      ],
+      "teacherPrep": [
+        "Probar los tres controles de montos y el indicador de saldo.",
+        "Preparar en la pizarra la cuenta ingreso − gastos = saldo.",
+        "Elegir un ejemplo de ajuste que preserve necesidades.",
+        "Evitar presentar una regla fija de porcentajes como válida para todas las realidades."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos nuestras prioridades en un plan con números?",
+        "¿Cómo compruebas que el plan cierra?",
+        "¿Por qué ahorrar puede aparecer antes de empezar a gastar?",
+        "¿Qué grupo cambiarías si baja el ingreso?",
+        "¿Qué muestra un saldo negativo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Suman cada categoría por separado, pero no el total.",
+          "intervention": "Reúnan los tres montos en una sola cuenta y compárenla con $30.000."
+        },
+        {
+          "problem": "Interpretan un número negativo como dinero disponible.",
+          "intervention": "Represéntalo con fichas faltantes: primero hay que completar la diferencia."
+        },
+        {
+          "problem": "Piensan que existe una distribución perfecta.",
+          "intervention": "Comparen dos planes válidos y pregunten qué prioridad protege cada uno."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Distribuye como mínimo $16.000 en necesidades y $4.000 en ahorro.",
+        "Mantiene un saldo no negativo.",
+        "Explica el significado del saldo con sus palabras.",
+        "Propone un ajuste coherente si el ingreso disminuye."
+      ],
+      "differentiation": [
+        "Apoyo: usar fichas físicas de $1.000 y una plantilla de tres sobres.",
+        "Parejas: una persona mueve montos y otra controla la cuenta.",
+        "Profundización: crear dos presupuestos válidos con prioridades diferentes y compararlos."
+      ],
+      "extension": "Modificar el ingreso a $27.000 y construir un nuevo plan sin reducir necesidades por debajo de $16.000.",
+      "exitTicket": [
+        "¿Cómo se calcula el saldo?",
+        "¿Qué indica un saldo negativo?",
+        "¿Qué decisión de tu presupuesto cuidarías primero?"
+      ],
+      "worksheet": {
+        "prediction": "Conviene separar el ahorro antes / después de gastar porque…",
+        "tableHeaders": [
+          "Categoría",
+          "Plan inicial",
+          "Plan corregido",
+          "Motivo del cambio"
+        ],
+        "tableRows": [
+          [
+            "Necesidades",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Ahorro",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Deseos",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Saldo",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi presupuesto cierra porque __________. Si el ingreso baja, primero cambiaría __________ porque __________."
+      },
+      "launch": "Reparten treinta fichas entre tres sobres y comprueban si intentaron usar más fichas de las disponibles.",
+      "practice": "Ajustan los montos en la plataforma hasta cumplir las dos prioridades y conservar saldo no negativo.",
+      "practiceSupport": "No entrega el reparto final; señala el saldo y pregunta cuál de los tres valores controla el grupo.",
+      "compare": "Intercambian presupuestos válidos y señalan una diferencia de prioridades entre ambos.",
+      "compareSupport": "Hace visible que dos planes pueden cerrar y representar decisiones distintas.",
+      "classTitle": "Arma un presupuesto que cierre",
+      "drivingQuestion": "¿Cómo convertimos nuestras prioridades en un plan con números?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Reparten treinta fichas entre tres sobres y comprueban si intentaron usar más fichas de las disponibles.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Ajustan los montos en la plataforma hasta cumplir las dos prioridades y conservar saldo no negativo.",
+          "teacher": "No entrega el reparto final; señala el saldo y pregunta cuál de los tres valores controla el grupo."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Intercambian presupuestos válidos y señalan una diferencia de prioridades entre ambos.",
+          "teacher": "Hace visible que dos planes pueden cerrar y representar decisiones distintas."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Decisiones cotidianas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Presupuesto semanal",
+        "Ingresos, gastos fijos y gastos variables",
+        "Ajuste por prioridades"
+      ],
+      "skills": [
+        "Planificación",
+        "Razonamiento matemático",
+        "Toma de decisiones"
+      ],
+      "studentActivity": "Registran ingresos y gastos semanales ficticios, ajustan prioridades y comprueban que el presupuesto quede equilibrado o con saldo a favor."
+    },
+    {
+      "levelId": "ahorro-con-meta",
+      "classNumber": 3,
+      "whyThisClass": "El ahorro se entiende mejor cuando tiene un propósito, un monto y un plazo. Este nivel agrega tiempo al presupuesto y muestra que una reserva pequeña puede proteger la meta ante un imprevisto.",
+      "finalProduct": "Un plan para alcanzar una meta ficticia de $48.000 en ocho semanas o menos, conservando una reserva semanal.",
+      "optionalDemoMaterials": [
+        "Ocho tarjetas, una por semana.",
+        "Fichas de $1.000 para representar aportes y reserva.",
+        "Una tarjeta de imprevisto para revisar el plan B."
+      ],
+      "careNote": "La meta y los montos son ficticios. El foco está en la relación matemática; no se compara la capacidad real de ahorro entre estudiantes.",
+      "learningGoals": [
+        "Transformar una meta de ahorro en un plan con monto, plazo y aporte periódico",
+        "Calcular cuánto ahorrar por semana para llegar a tiempo"
+      ],
+      "theory": [
+        {
+          "title": "Una meta concreta",
+          "explanation": "Define qué se busca, cuánto hace falta y para cuándo.",
+          "example": "Alcanzar $48.000 en un máximo de ocho semanas."
+        },
+        {
+          "title": "Aporte y tiempo",
+          "explanation": "Con aportes iguales, el tiempo aproximado se calcula dividiendo la meta por el aporte.",
+          "example": "$48.000 ÷ $8.000 = 6 semanas."
+        },
+        {
+          "title": "Reserva",
+          "explanation": "Es una parte separada para afrontar algo no planificado sin abandonar la meta.",
+          "example": "Guardar $2.000 además del aporte permite responder a un gasto pequeño."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Meta",
+          "meaning": "Resultado concreto que queremos alcanzar."
+        },
+        {
+          "term": "Aporte periódico",
+          "meaning": "Monto que se separa cada semana o mes."
+        },
+        {
+          "term": "Plazo",
+          "meaning": "Tiempo disponible para llegar a la meta."
+        },
+        {
+          "term": "Imprevisto",
+          "meaning": "Situación importante que no estaba en el plan."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar el cálculo de semanas de la plataforma.",
+        "Preparar el ejemplo $48.000 ÷ $8.000.",
+        "Recordar que un resultado con resto requiere redondear a la semana siguiente.",
+        "Preparar dos opciones de plan B: ampliar plazo o revisar un gasto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo hacemos para que una meta deje de ser un deseo y se convierta en un plan?",
+        "¿Qué cambia si aumenta el aporte semanal?",
+        "¿Por qué un resultado no entero necesita una semana más?",
+        "¿Qué diferencia hay entre meta y reserva?",
+        "¿Qué podrías ajustar sin abandonar la meta?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Multiplican cuando necesitan calcular el tiempo.",
+          "intervention": "Pregunta cuántas veces entra el aporte dentro de la meta."
+        },
+        {
+          "problem": "Usan el total semanal solo para la meta.",
+          "intervention": "Presenta un imprevisto ficticio y pregunta qué parte podría responder."
+        },
+        {
+          "problem": "Creen que cambiar el plazo significa fracasar.",
+          "intervention": "Nombra el ajuste como revisión del plan y valora registrar el cambio."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "El aporte permite alcanzar la meta en ocho semanas o menos.",
+        "La reserva semanal es de al menos $2.000.",
+        "La suma de aporte y reserva no supera $12.000.",
+        "Explica un plan B posible ante una semana incompleta."
+      ],
+      "differentiation": [
+        "Apoyo: representar cada semana con una tarjeta y sumar aportes.",
+        "Parejas: una persona calcula y la otra comprueba con una multiplicación.",
+        "Profundización: comparar un plan de 6 semanas con otro de 8 y explicar la diferencia."
+      ],
+      "extension": "Crear otra combinación válida de aporte y reserva, y comparar qué plan ofrece mayor flexibilidad.",
+      "exitTicket": [
+        "¿Qué tres datos necesita una meta?",
+        "¿Cómo calculaste las semanas?",
+        "¿Para qué sirve una reserva?"
+      ],
+      "worksheet": {
+        "prediction": "Si el aporte semanal aumenta, el tiempo para llegar a la meta…",
+        "tableHeaders": [
+          "Plan",
+          "Aporte semanal",
+          "Reserva",
+          "Semanas",
+          "¿Cumple?"
+        ],
+        "tableRows": [
+          [
+            "A",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "B",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Plan B",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Elijo el plan __________ porque llega en __________ semanas y conserva __________ para imprevistos."
+      },
+      "launch": "Ordenan ocho tarjetas semanales y anticipan cuántas necesitan si agregan $8.000 en cada una.",
+      "practice": "Mueven aporte y reserva hasta llegar a la meta dentro del plazo sin superar el disponible semanal.",
+      "practiceSupport": "Pide comprobar cada propuesta de dos formas: división y suma de aportes.",
+      "compare": "En parejas comparan dos planes válidos y explican cuál soportaría mejor un cambio.",
+      "compareSupport": "Evita declarar un único ganador; pide nombrar la ventaja y el costo de cada plan.",
+      "classTitle": "Convierte una meta en un plan",
+      "drivingQuestion": "¿Cómo hacemos para que una meta deje de ser un deseo y se convierta en un plan?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Ordenan ocho tarjetas semanales y anticipan cuántas necesitan si agregan $8.000 en cada una.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Mueven aporte y reserva hasta llegar a la meta dentro del plazo sin superar el disponible semanal.",
+          "teacher": "Pide comprobar cada propuesta de dos formas: división y suma de aportes."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "En parejas comparan dos planes válidos y explican cuál soportaría mejor un cambio.",
+          "teacher": "Evita declarar un único ganador; pide nombrar la ventaja y el costo de cada plan."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Decisiones cotidianas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Ahorro con meta",
+        "Monto, plazo y aporte periódico"
+      ],
+      "skills": [
+        "Planificación",
+        "Razonamiento matemático"
+      ],
+      "studentActivity": "Definen monto y plazo de una meta ficticia, calculan el ahorro semanal y prueban cambios de plazo o aporte."
+    },
+    {
+      "levelId": "pagos-digitales-seguros",
+      "classNumber": 4,
+      "whyThisClass": "Usar dinero también implica proteger datos, identidad y acceso a las cuentas. Este nivel practica una pausa concreta frente a mensajes que usan miedo, premios o prisa para empujar una acción.",
+      "finalProduct": "Una respuesta segura de tres pasos y una regla breve para verificar mensajes relacionados con dinero.",
+      "optionalDemoMaterials": [
+        "Una captura ficticia impresa del mensaje de la actividad.",
+        "Tarjetas con señales: urgencia, enlace, código secreto y canal oficial.",
+        "Dos caminos dibujados: “seguir el mensaje” y “verificar por fuera”."
+      ],
+      "careNote": "Nunca se muestran contraseñas, códigos, números de cuenta ni mensajes personales. Si aparece un caso real, se detiene la exposición pública y se sigue el protocolo de cuidado de la institución.",
+      "learningGoals": [
+        "Reconocer prácticas seguras al pagar con medios digitales",
+        "Identificar señales de engaño en mensajes, enlaces y pedidos de datos"
+      ],
+      "theory": [
+        {
+          "title": "Ingeniería social",
+          "explanation": "Es una forma de engaño que busca que una persona actúe antes de pensar.",
+          "example": "“Tu cuenta se cierra ahora” intenta crear urgencia."
+        },
+        {
+          "title": "Dato secreto",
+          "explanation": "Contraseñas y códigos de verificación permiten demostrar identidad o entrar a una cuenta.",
+          "example": "Un código de un solo uso tampoco se comparte."
+        },
+        {
+          "title": "Verificación independiente",
+          "explanation": "Consiste en comprobar por un camino que no depende del mensaje sospechoso.",
+          "example": "Cerrar el enlace y abrir la aplicación desde su ícono conocido."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Fraude",
+          "meaning": "Engaño para obtener dinero, acceso o información."
+        },
+        {
+          "term": "Código de verificación",
+          "meaning": "Clave temporal usada para confirmar una acción."
+        },
+        {
+          "term": "Canal oficial",
+          "meaning": "Medio de contacto publicado y controlado por la entidad."
+        },
+        {
+          "term": "Urgencia",
+          "meaning": "Presión para actuar rápido y pensar menos."
+        }
+      ],
+      "teacherPrep": [
+        "Confirmar que el ejemplo no contiene enlaces reales.",
+        "Revisar el canal institucional para comunicar incidentes digitales.",
+        "Preparar la rutina visible: detén, verifica, pide ayuda.",
+        "Acordar que nadie debe mostrar mensajes o datos propios."
+      ],
+      "guidingQuestions": [
+        "¿Qué podemos comprobar antes de aceptar, pagar o compartir información?",
+        "¿Qué intenta hacerte sentir el mensaje?",
+        "¿Qué dato nunca deberías enviar?",
+        "¿Cómo verificas sin usar el mismo enlace?",
+        "¿A quién puedes pedir ayuda antes de pagar?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Creen que un diseño conocido demuestra autenticidad.",
+          "intervention": "Explica que imágenes y nombres pueden copiarse; importa verificar por otro canal."
+        },
+        {
+          "problem": "Quieren abrir el enlace para “mirar”.",
+          "intervention": "Repite que verificar significa salir del mensaje y entrar por un camino conocido."
+        },
+        {
+          "problem": "Piensan que pedir ayuda es perder autonomía.",
+          "intervention": "Preséntalo como una estrategia de control: una pausa compartida evita decisiones bajo presión."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Selecciona las tres acciones seguras y descarta las riesgosas.",
+        "Explica por qué no se comparte un código.",
+        "Nombra un canal oficial independiente.",
+        "Escribe una regla de seguridad clara y accionable."
+      ],
+      "differentiation": [
+        "Apoyo: ordenar tarjetas en “frenar”, “verificar” y “pedir ayuda”.",
+        "Parejas: una persona lee la señal y otra propone una acción segura.",
+        "Profundización: reescribir el mensaje quitando técnicas de presión y compararlo."
+      ],
+      "extension": "Crear una lista de cuatro señales para colocar junto a las computadoras del aula sin incluir datos personales.",
+      "exitTicket": [
+        "¿Qué señal te haría frenar?",
+        "¿Cómo se verifica por un canal independiente?",
+        "¿Por qué no se comparte un código?"
+      ],
+      "worksheet": {
+        "prediction": "Que un mensaje diga “urgente” demuestra / no demuestra que sea verdadero porque…",
+        "tableHeaders": [
+          "Señal observada",
+          "Riesgo",
+          "Acción segura",
+          "Persona o canal de ayuda"
+        ],
+        "tableRows": [
+          [
+            "Urgencia",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pedido de código",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Enlace recibido",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de pagar o compartir datos voy a __________, verificar mediante __________ y pedir ayuda a __________."
+      },
+      "launch": "Leen el mensaje ficticio sin tocar ningún enlace y rodean las palabras que buscan apurarlos.",
+      "practice": "Seleccionan en la plataforma solamente las tres acciones que protegen la cuenta.",
+      "practiceSupport": "Ante cada opción pregunta si depende del remitente sospechoso o de un canal independiente.",
+      "compare": "Comparan sus reglas de seguridad y las reducen a una frase fácil de recordar.",
+      "compareSupport": "Ayuda a transformar frases vagas como “tener cuidado” en acciones observables.",
+      "classTitle": "Protege tus pagos digitales",
+      "drivingQuestion": "¿Qué podemos comprobar antes de aceptar, pagar o compartir información?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Leen el mensaje ficticio sin tocar ningún enlace y rodean las palabras que buscan apurarlos.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Seleccionan en la plataforma solamente las tres acciones que protegen la cuenta.",
+          "teacher": "Ante cada opción pregunta si depende del remitente sospechoso o de un canal independiente."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Comparan sus reglas de seguridad y las reducen a una frase fácil de recordar.",
+          "teacher": "Ayuda a transformar frases vagas como “tener cuidado” en acciones observables."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Decisiones cotidianas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Medios de pago digitales",
+        "Datos sensibles y claves",
+        "Señales de fraude digital"
+      ],
+      "skills": [
+        "Seguridad digital",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Analizan pagos y mensajes ficticios, detectan datos sensibles y señales de fraude y elaboran comprobaciones antes de pagar."
+    },
+    {
+      "levelId": "azar-no-inversion",
+      "classNumber": 5,
+      "whyThisClass": "Las apuestas online se presentan como entretenimiento o dinero fácil y alcanzan a adolescentes. La clase usa una cuenta simple para mostrar la ventaja de la plataforma, diferencia apuesta e inversión y practica una respuesta de ayuda sin culpa.",
+      "finalProduct": "Un análisis de pérdida esperada y un plan de respuesta segura para acompañar a un par que quiere recuperar pérdidas.",
+      "optionalDemoMaterials": [
+        "Diez tarjetas de $1.000 y una tarjeta de premio de $8.000 para mostrar la cuenta, sin azar ni competencia.",
+        "Un cartel con la frase “analizamos; no jugamos”.",
+        "El protocolo de convivencia y cuidado de la institución."
+      ],
+      "careNote": "No se pregunta quién apostó, no se piden relatos personales y no se juega por puntos, premios o dinero. En Argentina las apuestas están prohibidas para menores de 18 años. Una revelación personal se escucha en privado y activa el protocolo de cuidado correspondiente.",
+      "learningGoals": [
+        "Comprender por qué las apuestas no son una forma de ganar ni de invertir dinero",
+        "Reconocer estrategias de publicidad y diseño que incentivan a seguir apostando, y saber a quién pedir ayuda"
+      ],
+      "theory": [
+        {
+          "title": "Probabilidad no es promesa",
+          "explanation": "Una posibilidad de ganar no garantiza qué ocurrirá en el próximo intento.",
+          "example": "Ganar una vez no cambia las reglas ni mejora la probabilidad siguiente."
+        },
+        {
+          "title": "Valor esperado",
+          "explanation": "Compara cuánto se entrega y cuánto vuelve en promedio al repetir muchas veces.",
+          "example": "Diez aportes suman $10.000; un premio promedio de $8.000 deja −$2.000."
+        },
+        {
+          "title": "Pérdida no recuperable",
+          "explanation": "Apostar otra vez para recuperar lo perdido agrega un riesgo nuevo; no borra el anterior.",
+          "example": "Pedir prestado para continuar puede aumentar el conflicto y la deuda."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Apuesta",
+          "meaning": "Dinero arriesgado en un resultado incierto, principalmente de azar."
+        },
+        {
+          "term": "Inversión",
+          "meaning": "Uso de dinero para financiar o crear valor, con riesgos que deben analizarse."
+        },
+        {
+          "term": "Probabilidad",
+          "meaning": "Medida de qué tan posible es un resultado."
+        },
+        {
+          "term": "Pérdida esperada",
+          "meaning": "Resultado promedio negativo que muestran las reglas al repetir muchas veces."
+        }
+      ],
+      "teacherPrep": [
+        "Leer el protocolo institucional de protección y conocer a quién derivar una preocupación.",
+        "Acordar una regla de aula: analizamos un caso ficticio, no contamos experiencias personales.",
+        "Practicar la cuenta $10.000 − $8.000 = $2.000 de pérdida esperada.",
+        "Evitar videos, marcas, cuotas en vivo, capturas atractivas o cualquier dinámica que imite una apuesta.",
+        "Avisar al equipo de orientación si la actividad puede movilizar una situación conocida."
+      ],
+      "guidingQuestions": [
+        "¿Cómo nos cuidamos cuando una plataforma promete dinero fácil y nos empuja a seguir?",
+        "¿Qué dato de la publicidad atrae la atención y cuál oculta?",
+        "¿Qué significa −$2.000 en este promedio?",
+        "¿Por qué una ganancia aislada no demuestra una estrategia?",
+        "¿Cómo acompañarías sin prestar dinero, guardar el secreto ni culpar?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Se concentran en la posibilidad de ganar $8.000.",
+          "intervention": "Vuelve a los diez aportes y compara totales, sin sortear resultados."
+        },
+        {
+          "problem": "Dicen que una racha cambia la próxima probabilidad.",
+          "intervention": "Separa resultados anteriores de las reglas del próximo intento."
+        },
+        {
+          "problem": "Aparecen bromas o culpabilización.",
+          "intervention": "Detén la dinámica, reafirma la regla de no juzgar y modela una frase de escucha."
+        },
+        {
+          "problem": "Un estudiante cuenta una situación real.",
+          "intervention": "Agradece que lo diga, no investigues delante del grupo y acuerda hablar en privado siguiendo el protocolo escolar."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula $10.000 entregados, $8.000 devueltos en promedio y −$2.000 de saldo esperado.",
+        "Explica que el promedio no predice diez resultados reales.",
+        "Distingue apuesta de inversión sin prometer que una inversión es segura.",
+        "Elige escuchar, frenar dinero nuevo y buscar ayuda adulta."
+      ],
+      "differentiation": [
+        "Apoyo: representar la cuenta con tarjetas fijas, sin sorteos.",
+        "Parejas: completar primero el cálculo y después la respuesta de cuidado.",
+        "Profundización: señalar dos recursos publicitarios que ocultan el riesgo, sin buscar anuncios reales."
+      ],
+      "extension": "Reescribir la publicidad ficticia para que muestre claramente el costo, la probabilidad y el saldo esperado.",
+      "exitTicket": [
+        "¿Por qué la propuesta deja ventaja a la plataforma?",
+        "¿Qué no soluciona apostar otra vez?",
+        "¿Qué harías si esto preocupa a un compañero o te preocupa a ti?"
+      ],
+      "worksheet": {
+        "prediction": "Ganar una vez demuestra / no demuestra que se ganará a largo plazo porque…",
+        "tableHeaders": [
+          "Dato",
+          "Cálculo o señal",
+          "Qué significa",
+          "Acción de cuidado"
+        ],
+        "tableRows": [
+          [
+            "10 intentos",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Premio promedio",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Saldo esperado",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Querer recuperar",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "No es una inversión porque __________. Ante una situación de riesgo, puedo __________ y pedir ayuda a __________."
+      },
+      "safeguarding": {
+        "before": [
+          "No pedir que levanten la mano quienes apostaron o conocen a alguien que lo hizo.",
+          "No usar competencias, recompensas variables, dados, ruletas, cuotas o simuladores.",
+          "Presentar el caso en tercera persona y recordar que se puede pedir hablar en privado."
+        ],
+        "warningSigns": [
+          "Intentos repetidos de recuperar pérdidas.",
+          "Préstamos, uso de dinero ajeno o deudas ocultas.",
+          "Secreto, mentiras o conflictos vinculados al dinero.",
+          "Cambios en sueño, estudio, ánimo o vínculos."
+        ],
+        "response": [
+          "Escuchar sin juzgar ni prometer secreto absoluto.",
+          "Frenar nuevas transferencias o préstamos con ayuda adulta.",
+          "Involucrar al referente escolar y a una persona adulta responsable según el protocolo.",
+          "Sugerir apoyo profesional; el docente acompaña y deriva, no diagnostica.",
+          "Si existe un riesgo inmediato para la seguridad, usar el protocolo de emergencia de la institución."
+        ]
+      },
+      "launch": "Leen la publicidad ficticia y separan qué dato muestra con letras grandes y qué información necesaria queda escondida.",
+      "practice": "Abren el análisis fijo de diez intentos y completan la cuenta. No realizan sorteos ni predicen ganadores.",
+      "practiceSupport": "Mantiene el foco en totales y promedio; corrige de inmediato cualquier lectura que prometa un resultado individual.",
+      "compare": "Ensayan en parejas una respuesta breve de ayuda para el personaje ficticio, sin relatar experiencias propias.",
+      "compareSupport": "Escucha si la respuesta incluye tres acciones: no juzgar, frenar dinero nuevo y buscar ayuda adulta.",
+      "classTitle": "El azar no es una inversión",
+      "drivingQuestion": "¿Cómo nos cuidamos cuando una plataforma promete dinero fácil y nos empuja a seguir?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Leen la publicidad ficticia y separan qué dato muestra con letras grandes y qué información necesaria queda escondida.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Abren el análisis fijo de diez intentos y completan la cuenta. No realizan sorteos ni predicen ganadores.",
+          "teacher": "Mantiene el foco en totales y promedio; corrige de inmediato cualquier lectura que prometa un resultado individual."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Ensayan en parejas una respuesta breve de ayuda para el personaje ficticio, sin relatar experiencias propias.",
+          "teacher": "Escucha si la respuesta incluye tres acciones: no juzgar, frenar dinero nuevo y buscar ayuda adulta."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Decisiones cotidianas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Azar y probabilidad",
+        "Apuestas en línea",
+        "Cuidado y pedido de ayuda"
+      ],
+      "skills": [
+        "Pensamiento crítico",
+        "Toma de decisiones"
+      ],
+      "studentActivity": "Simulan muchas jugadas, comparan apuestas y recuperaciones y analizan cómo la publicidad incentiva a seguir apostando."
+    },
+    {
+      "levelId": "inflacion-poder-compra",
+      "classNumber": 6,
+      "whyThisClass": "El presupuesto del nivel 2 suponía precios estables. Esta clase agrega una variable real: los precios pueden cambiar y obligan a revisar cantidades, prioridades y metas.",
+      "finalProduct": "Una comparación de poder de compra con un presupuesto fijo y una decisión de ajuste justificada.",
+      "optionalDemoMaterials": [
+        "Diez fichas que representen $1.000 cada una.",
+        "Cinco tarjetas de canasta con precio inicial y cuatro con precio posterior.",
+        "Una calculadora visible para modelar el porcentaje."
+      ],
+      "careNote": "Todos los precios son ficticios. No se compara la situación económica de las familias ni se presenta el 25% del caso como inflación actual.",
+      "learningGoals": [
+        "Comprender cómo la inflación reduce lo que puede comprarse con la misma cantidad de dinero",
+        "Calcular variaciones de precio en porcentajes"
+      ],
+      "theory": [
+        {
+          "title": "Inflación",
+          "explanation": "Es el aumento general y sostenido de precios; no el cambio aislado de un solo producto.",
+          "example": "La actividad usa una canasta simplificada para estudiar el efecto."
+        },
+        {
+          "title": "Poder de compra",
+          "explanation": "Indica qué cantidad de bienes o servicios permite obtener un monto.",
+          "example": "$10.000 compran 5 canastas de $2.000 o 4 de $2.500."
+        },
+        {
+          "title": "Variación porcentual",
+          "explanation": "Compara el aumento con el valor inicial.",
+          "example": "$500 ÷ $2.000 × 100 = 25%."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Nominal",
+          "meaning": "Cantidad escrita de dinero."
+        },
+        {
+          "term": "Poder de compra",
+          "meaning": "Lo que ese dinero permite obtener."
+        },
+        {
+          "term": "Variación",
+          "meaning": "Cambio entre dos valores."
+        },
+        {
+          "term": "Porcentaje",
+          "meaning": "Comparación expresada cada cien."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir el comparador y comprobar las divisiones.",
+        "Preparar la cuenta del 25% paso a paso.",
+        "Evitar datos actuales que desplacen el objetivo conceptual.",
+        "Recuperar el presupuesto de $30.000 del nivel 2."
+      ],
+      "guidingQuestions": [
+        "¿Por qué tener la misma cantidad de dinero no siempre permite comprar lo mismo?",
+        "¿Qué dato quedó igual?",
+        "¿Qué dato cambió?",
+        "¿Por qué se compra una unidad menos?",
+        "¿Qué parte del presupuesto revisarías primero?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Dicen que $10.000 “vale menos” sin explicar.",
+          "intervention": "Pide comparar cantidades concretas: cinco unidades frente a cuatro."
+        },
+        {
+          "problem": "Dividen el aumento por el precio final.",
+          "intervention": "Marca el precio inicial como base de comparación."
+        },
+        {
+          "problem": "Confunden un precio aislado con inflación.",
+          "intervention": "Aclarar que el caso es una representación didáctica de un aumento más general."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Obtiene 5 y 4 canastas.",
+        "Calcula o interpreta la variación del 25%.",
+        "Explica la caída del poder de compra.",
+        "Propone una revisión coherente del presupuesto."
+      ],
+      "differentiation": [
+        "Apoyo: representar la división con fichas.",
+        "Parejas: una persona calcula cantidades y otra el porcentaje.",
+        "Profundización: probar un precio posterior de $4.000 y comparar el nuevo efecto."
+      ],
+      "extension": "Calcular qué presupuesto permitiría volver a comprar cinco canastas al precio posterior.",
+      "exitTicket": [
+        "¿Qué es poder de compra?",
+        "¿Por qué el monto igual compra menos?",
+        "¿Qué revisarías en tu plan?"
+      ],
+      "worksheet": {
+        "prediction": "Con el mismo dinero y un precio mayor podré comprar…",
+        "tableHeaders": [
+          "Momento",
+          "Presupuesto",
+          "Precio",
+          "Cantidad"
+        ],
+        "tableRows": [
+          [
+            "Inicial",
+            "$10.000",
+            "$2.000",
+            ""
+          ],
+          [
+            "Posterior",
+            "$10.000",
+            "$2.500",
+            ""
+          ]
+        ],
+        "conclusion": "El precio aumentó __________% y el poder de compra pasó de __________ a __________ unidades."
+      },
+      "launch": "Usan diez fichas para comprar tarjetas de $2.000 y luego repiten con tarjetas de $2.500.",
+      "practice": "Abren el comparador, verifican cantidades y reconstruyen el porcentaje.",
+      "practiceSupport": "Pregunta qué número funciona como base antes de autorizar la calculadora.",
+      "compare": "Revisan en parejas dos posibles ajustes de presupuesto y nombran el costo de cada uno.",
+      "compareSupport": "Evita una solución única; exige que el ajuste conserve una prioridad explícita.",
+      "classTitle": "Descubre qué compra el mismo dinero",
+      "drivingQuestion": "¿Por qué tener la misma cantidad de dinero no siempre permite comprar lo mismo?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Usan diez fichas para comprar tarjetas de $2.000 y luego repiten con tarjetas de $2.500.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Abren el comparador, verifican cantidades y reconstruyen el porcentaje.",
+          "teacher": "Pregunta qué número funciona como base antes de autorizar la calculadora."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Revisan en parejas dos posibles ajustes de presupuesto y nombran el costo de cada uno.",
+          "teacher": "Evita una solución única; exige que el ajuste conserve una prioridad explícita."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Dinero que cambia con el tiempo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Inflación",
+        "Poder de compra",
+        "Variación porcentual de precios"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Interpretación de datos"
+      ],
+      "studentActivity": "Comparan una canasta ficticia en dos momentos, calculan aumentos porcentuales y explican su efecto sobre el poder de compra."
+    },
+    {
+      "levelId": "cuenta-y-billetera",
+      "classNumber": 7,
+      "whyThisClass": "Después de comprender el saldo de un presupuesto, el grupo aprende a reconstruir el saldo que muestra una cuenta o billetera a partir de registros verificables.",
+      "finalProduct": "Una conciliación de cuatro movimientos y una rutina de control segura.",
+      "optionalDemoMaterials": [
+        "Cuatro tarjetas de movimientos ficticios.",
+        "Una tira de papel como línea de tiempo.",
+        "Un comprobante inventado sin marcas ni datos reales."
+      ],
+      "careNote": "No se muestran cuentas, movimientos, alias, claves ni códigos reales. Si aparece un problema personal, se conversa en privado con el referente institucional.",
+      "learningGoals": [
+        "Interpretar los movimientos de una cuenta bancaria o una billetera virtual",
+        "Diferenciar ingresos, egresos, comisiones y saldo"
+      ],
+      "theory": [
+        {
+          "title": "Movimiento",
+          "explanation": "Es un registro de entrada o salida con fecha, concepto y monto.",
+          "example": "Un ingreso suma; un pago resta."
+        },
+        {
+          "title": "Saldo disponible",
+          "explanation": "Es el monto que muestra la cuenta después de procesar movimientos.",
+          "example": "$25.000 + $10.000 − $10.000 = $25.000."
+        },
+        {
+          "title": "Conciliación",
+          "explanation": "Consiste en comparar el registro propio con el de la cuenta.",
+          "example": "Un comprobante ayuda a revisar un pago que no reconocemos."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Ingreso",
+          "meaning": "Movimiento que suma dinero."
+        },
+        {
+          "term": "Egreso",
+          "meaning": "Movimiento que resta dinero."
+        },
+        {
+          "term": "Saldo",
+          "meaning": "Resultado después de los movimientos."
+        },
+        {
+          "term": "Comprobante",
+          "meaning": "Registro que documenta una operación."
+        }
+      ],
+      "teacherPrep": [
+        "Verificar el orden de los cuatro movimientos.",
+        "Preparar una línea de tiempo de saldo.",
+        "Recordar la rutina de seguridad del nivel 4.",
+        "Acordar que no se usarán capturas personales."
+      ],
+      "guidingQuestions": [
+        "¿Cómo sabemos de dónde salió el saldo que muestra una cuenta?",
+        "¿Qué movimiento suma?",
+        "¿Cuál resta?",
+        "¿Cómo sabes que el saldo vuelve al inicio?",
+        "¿Qué guardarías para poder reclamar?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Suman todos los números sin signo.",
+          "intervention": "Separa entradas y salidas antes de operar."
+        },
+        {
+          "problem": "Confunden saldo con ingreso total.",
+          "intervention": "Reconstruyan el monto después de cada movimiento."
+        },
+        {
+          "problem": "Quieren mostrar una cuenta real.",
+          "intervention": "Detén la exposición y traslada el ejemplo a las tarjetas ficticias."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Ordena correctamente entradas y salidas.",
+        "Obtiene saldo final de $25.000.",
+        "Explica la utilidad de conservar comprobantes.",
+        "Incluye seguridad en su rutina de control."
+      ],
+      "differentiation": [
+        "Apoyo: usar verde para ingresos y rojo para egresos.",
+        "Parejas: una persona lee y otra actualiza el saldo.",
+        "Profundización: agregar un movimiento pendiente y explicar por qué todavía no se cuenta."
+      ],
+      "extension": "Inventar un quinto movimiento ficticio y entregar el caso a otra pareja para conciliar.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre ingreso y saldo?",
+        "¿Cómo se concilia una cuenta?",
+        "¿Qué dato nunca compartirías?"
+      ],
+      "worksheet": {
+        "prediction": "Después de un ingreso de $10.000 y egresos por $10.000, el saldo…",
+        "tableHeaders": [
+          "Orden",
+          "Concepto",
+          "Suma o resta",
+          "Saldo después"
+        ],
+        "tableRows": [
+          [
+            "1",
+            "Saldo inicial",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "Ingreso",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "Pago 1",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "Pago 2",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El saldo final es __________ porque los ingresos __________ y los egresos __________."
+      },
+      "launch": "Ordenan movimientos ficticios y estiman el saldo sin calculadora.",
+      "practice": "Reconstruyen la cuenta paso a paso en la plataforma.",
+      "practiceSupport": "Hace que nombren el signo antes de mover cada tarjeta.",
+      "compare": "Intercambian registros y controlan si la secuencia de saldos coincide.",
+      "compareSupport": "Pide señalar el primer paso donde aparece una diferencia, no solo el resultado final.",
+      "classTitle": "Lee los movimientos de una cuenta",
+      "drivingQuestion": "¿Cómo sabemos de dónde salió el saldo que muestra una cuenta?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Ordenan movimientos ficticios y estiman el saldo sin calculadora.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Reconstruyen la cuenta paso a paso en la plataforma.",
+          "teacher": "Hace que nombren el signo antes de mover cada tarjeta."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Intercambian registros y controlan si la secuencia de saldos coincide.",
+          "teacher": "Pide señalar el primer paso donde aparece una diferencia, no solo el resultado final."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Dinero que cambia con el tiempo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Cuenta bancaria y billetera virtual",
+        "Movimientos, saldo y comisiones"
+      ],
+      "skills": [
+        "Interpretación de datos",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Clasifican movimientos de una cuenta ficticia, reconstruyen su saldo y definen cómo verificar una operación no reconocida."
+    },
+    {
+      "levelId": "interes-simple",
+      "classNumber": 8,
+      "whyThisClass": "La clase retoma porcentajes y plazos para introducir una tasa. El interés simple permite ver con claridad capital, tasa, tiempo, interés y monto final.",
+      "finalProduct": "Un cálculo de interés simple configurado y explicado con palabras.",
+      "optionalDemoMaterials": [
+        "Tres tarjetas de período.",
+        "Veinte fichas que representen el capital.",
+        "Una tira con la fórmula incompleta para ordenar."
+      ],
+      "careNote": "La tasa es ficticia y se aplica “por período”. No se compara con productos reales ni se presenta como rendimiento disponible.",
+      "learningGoals": [
+        "Calcular el interés simple a partir de un capital, una tasa y un plazo",
+        "Interpretar qué representa el interés para quien presta y para quien pide prestado"
+      ],
+      "theory": [
+        {
+          "title": "Capital",
+          "explanation": "Es la base inicial sobre la que se calcula.",
+          "example": "En el caso, $20.000."
+        },
+        {
+          "title": "Tasa por período",
+          "explanation": "Indica qué proporción se suma o paga en cada unidad de tiempo.",
+          "example": "10% por período equivale a 0,10."
+        },
+        {
+          "title": "Interés simple",
+          "explanation": "Mantiene la misma base en todos los períodos.",
+          "example": "$2.000 por período × 3 = $6.000."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Capital",
+          "meaning": "Monto inicial."
+        },
+        {
+          "term": "Tasa",
+          "meaning": "Proporción aplicada en un período."
+        },
+        {
+          "term": "Período",
+          "meaning": "Unidad de tiempo del cálculo."
+        },
+        {
+          "term": "Monto final",
+          "meaning": "Capital más interés."
+        }
+      ],
+      "teacherPrep": [
+        "Probar los tres controles de la calculadora.",
+        "Preparar 10% = 0,10.",
+        "Escribir interés y monto final en columnas separadas.",
+        "No usar “mensual” si la tasa no se especifica como mensual."
+      ],
+      "guidingQuestions": [
+        "¿Cómo podemos anticipar cuánto cambia un monto cuando la tasa se aplica siempre al capital inicial?",
+        "¿Cuál es la base?",
+        "¿Cuánto agrega un período?",
+        "¿Por qué agrega lo mismo?",
+        "¿Dónde sumamos el capital?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Usan 10 en vez de 0,10.",
+          "intervention": "Representa 10 de cada 100 y convierte a decimal."
+        },
+        {
+          "problem": "Responden $26.000 como interés.",
+          "intervention": "Separa “lo que se agregó” de “todo lo que queda”."
+        },
+        {
+          "problem": "Olvidan la unidad temporal.",
+          "intervention": "Pide completar siempre tasa por ______."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Configura $20.000, 10% y 3 períodos.",
+        "Obtiene $6.000 de interés.",
+        "Obtiene $26.000 de monto final.",
+        "Explica por qué la base permanece igual."
+      ],
+      "differentiation": [
+        "Apoyo: calcular primero un solo período.",
+        "Parejas: una persona usa fórmula y otra suma tres veces.",
+        "Profundización: hallar qué tasa simple produciría $3.000 en tres períodos."
+      ],
+      "extension": "Mantener capital y tasa, duplicar el tiempo y anticipar qué ocurre con el interés.",
+      "exitTicket": [
+        "¿Qué tres datos necesita la fórmula?",
+        "¿Qué diferencia hay entre interés y monto final?",
+        "¿Por qué el crecimiento es parejo?"
+      ],
+      "worksheet": {
+        "prediction": "En interés simple, cada período agregará…",
+        "tableHeaders": [
+          "Capital",
+          "Tasa",
+          "Períodos",
+          "Interés",
+          "Monto final"
+        ],
+        "tableRows": [
+          [
+            "$20.000",
+            "10%",
+            "1",
+            "",
+            ""
+          ],
+          [
+            "$20.000",
+            "10%",
+            "3",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El interés es __________ y el monto final __________ porque __________."
+      },
+      "launch": "Calculan 10% de veinte fichas y repiten la misma cantidad en tres tarjetas.",
+      "practice": "Ajustan capital, tasa y períodos en la calculadora.",
+      "practiceSupport": "Pregunta qué dato está modificando antes de permitir un segundo movimiento.",
+      "compare": "Comprueban el resultado con multiplicación y con suma repetida.",
+      "compareSupport": "Pide que ambas estrategias señalen por separado interés y capital.",
+      "classTitle": "Calcula un interés que no se acumula",
+      "drivingQuestion": "¿Cómo podemos anticipar cuánto cambia un monto cuando la tasa se aplica siempre al capital inicial?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Calculan 10% de veinte fichas y repiten la misma cantidad en tres tarjetas.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Ajustan capital, tasa y períodos en la calculadora.",
+          "teacher": "Pregunta qué dato está modificando antes de permitir un segundo movimiento."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Comprueban el resultado con multiplicación y con suma repetida.",
+          "teacher": "Pide que ambas estrategias señalen por separado interés y capital."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Dinero que cambia con el tiempo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Interés simple",
+        "Capital, tasa y plazo"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Interpretación de datos"
+      ],
+      "studentActivity": "Calculan interés simple sobre un capital ficticio y comparan cómo cambian los resultados con distintas tasas y plazos."
+    },
+    {
+      "levelId": "interes-compuesto",
+      "classNumber": 9,
+      "whyThisClass": "El nivel anterior dejó la base fija. Ahora la base cambia y permite comprender por qué el tiempo amplifica tanto un ahorro como una deuda.",
+      "finalProduct": "Una tabla de tres períodos y una explicación de la diferencia entre simple y compuesto.",
+      "optionalDemoMaterials": [
+        "Tres sobres, uno por período.",
+        "Fichas adicionales de 10% para incorporar a cada sobre.",
+        "Dos líneas de crecimiento: recta y curva."
+      ],
+      "careNote": "Los resultados son matemáticos y ficticios. Interés compuesto no significa ganancia segura y también puede aumentar deudas.",
+      "learningGoals": [
+        "Comprender cómo el interés compuesto genera intereses sobre intereses",
+        "Comparar el crecimiento con interés simple y con interés compuesto"
+      ],
+      "theory": [
+        {
+          "title": "Acumulación",
+          "explanation": "El interés de un período se incorpora al monto siguiente.",
+          "example": "$20.000 pasa a $22.000."
+        },
+        {
+          "title": "Nueva base",
+          "explanation": "El porcentaje siguiente se aplica al monto acumulado.",
+          "example": "10% de $22.000 es $2.200."
+        },
+        {
+          "title": "Tiempo",
+          "explanation": "Más períodos amplían la distancia respecto del cálculo simple.",
+          "example": "Después de tres períodos: $26.620 frente a $26.000."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Acumular",
+          "meaning": "Sumar al monto para el próximo cálculo."
+        },
+        {
+          "term": "Base",
+          "meaning": "Cantidad sobre la que se aplica el porcentaje."
+        },
+        {
+          "term": "Compuesto",
+          "meaning": "Cálculo que incorpora intereses anteriores."
+        },
+        {
+          "term": "Crecimiento",
+          "meaning": "Cambio del monto a lo largo del tiempo."
+        }
+      ],
+      "teacherPrep": [
+        "Verificar la tabla de $20.000 a $26.620.",
+        "Preparar la comparación con $26.000 simple.",
+        "Aclarar que la tasa y el período deben coincidir.",
+        "Incluir un ejemplo verbal de deuda además de ahorro."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambia cuando cada período calcula interés sobre un monto que ya creció?",
+        "¿Qué monto abre cada fila?",
+        "¿De dónde sale $2.200?",
+        "¿Cuándo aparece la diferencia con simple?",
+        "¿Por qué importa en una deuda?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Aplican siempre 10% a $20.000.",
+          "intervention": "Une el final de una fila con el inicio de la siguiente."
+        },
+        {
+          "problem": "Suman 10 puntos en vez de 10%.",
+          "intervention": "Pregunta 10% de qué base en cada fila."
+        },
+        {
+          "problem": "Lo interpretan solo como beneficio.",
+          "intervention": "Muestra que una deuda impaga también puede acumular costos."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Sigue las tres bases correctamente.",
+        "Obtiene $26.620.",
+        "Explica la diferencia de $620.",
+        "Relaciona tiempo con crecimiento o deuda."
+      ],
+      "differentiation": [
+        "Apoyo: entregar la primera fila resuelta.",
+        "Parejas: una persona calcula el interés y otra actualiza la base.",
+        "Profundización: agregar un cuarto período."
+      ],
+      "extension": "Calcular el cuarto período y comparar cuánto creció la diferencia frente al simple.",
+      "exitTicket": [
+        "¿Qué cambia en la base?",
+        "¿Por qué compuesto supera al simple?",
+        "¿Cómo puede afectar una deuda?"
+      ],
+      "worksheet": {
+        "prediction": "El compuesto será mayor / igual / menor que el simple porque…",
+        "tableHeaders": [
+          "Período",
+          "Base",
+          "10%",
+          "Monto final"
+        ],
+        "tableRows": [
+          [
+            "1",
+            "$20.000",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El resultado compuesto es __________ porque cada interés __________."
+      },
+      "launch": "Retoman el resultado simple y anticipan qué pasaría si las fichas nuevas también produjeran fichas.",
+      "practice": "Abren la tabla y recorren base, interés y final en cada período.",
+      "practiceSupport": "No adelanta la última cifra; hace volver a la fila anterior.",
+      "compare": "Calculan la diferencia final entre simple y compuesto.",
+      "compareSupport": "Pide explicar no solo cuánto difieren, sino en qué período empezó la diferencia.",
+      "classTitle": "Observa el efecto de acumular",
+      "drivingQuestion": "¿Qué cambia cuando cada período calcula interés sobre un monto que ya creció?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Retoman el resultado simple y anticipan qué pasaría si las fichas nuevas también produjeran fichas.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Abren la tabla y recorren base, interés y final en cada período.",
+          "teacher": "No adelanta la última cifra; hace volver a la fila anterior."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Calculan la diferencia final entre simple y compuesto.",
+          "teacher": "Pide explicar no solo cuánto difieren, sino en qué período empezó la diferencia."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Dinero que cambia con el tiempo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Interés compuesto",
+        "Comparación con el interés simple",
+        "Efecto del tiempo"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Interpretación de datos"
+      ],
+      "studentActivity": "Calculan intereses acumulados período a período y comparan el crecimiento compuesto con el simple y su efecto en el tiempo."
+    },
+    {
+      "levelId": "credito-y-deuda",
+      "classNumber": 10,
+      "whyThisClass": "Luego de estudiar cómo una tasa actúa en el tiempo, el crédito aparece como una decisión que resuelve algo hoy y compromete ingresos futuros.",
+      "finalProduct": "Una lista de controles previos y una pregunta clave antes de asumir una deuda.",
+      "optionalDemoMaterials": [
+        "Tarjetas con propósito, cuota, plazo, total y atraso.",
+        "Una línea mensual donde ubicar cuotas.",
+        "Dos ofertas ficticias incompletas para detectar datos faltantes."
+      ],
+      "careNote": "No se completan solicitudes reales ni se consulta cuánto debe una familia. Para decisiones reales de menores interviene una persona adulta responsable y deben revisarse las reglas aplicables.",
+      "learningGoals": [
+        "Analizar si conviene pedir un préstamo según la necesidad, la cuota y la capacidad de pago",
+        "Reconocer los riesgos del endeudamiento"
+      ],
+      "theory": [
+        {
+          "title": "Crédito",
+          "explanation": "Permite usar recursos ahora con obligación de devolverlos.",
+          "example": "Financiar una reparación necesaria."
+        },
+        {
+          "title": "Deuda",
+          "explanation": "Es el compromiso pendiente que surge del acuerdo.",
+          "example": "Cada cuota ocupa parte de ingresos futuros."
+        },
+        {
+          "title": "Capacidad de pago",
+          "explanation": "Evalúa si la cuota puede sostenerse sin descuidar necesidades.",
+          "example": "Una cuota posible hoy debe seguir siendo posible durante todo el plazo."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Crédito",
+          "meaning": "Dinero o compra que se devuelve después."
+        },
+        {
+          "term": "Deuda",
+          "meaning": "Obligación pendiente."
+        },
+        {
+          "term": "Cuota",
+          "meaning": "Pago periódico."
+        },
+        {
+          "term": "Plazo",
+          "meaning": "Tiempo total del compromiso."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar una línea de seis meses.",
+        "Vincular cuotas con el presupuesto del nivel 2.",
+        "Evitar valorar moralmente tener deuda.",
+        "Recordar que el nivel 11 calculará el costo completo."
+      ],
+      "guidingQuestions": [
+        "¿Cuándo un crédito puede ayudar y qué debemos comprobar para que no se convierta en un problema?",
+        "¿Qué problema resuelve hoy?",
+        "¿Qué ingreso futuro compromete?",
+        "¿Qué dato falta?",
+        "¿Qué pasaría ante un atraso?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Tratan toda deuda como mala.",
+          "intervention": "Separa propósito y condiciones; la evaluación depende del caso."
+        },
+        {
+          "problem": "Miran solo la primera cuota.",
+          "intervention": "Ubica todas las cuotas en la línea temporal."
+        },
+        {
+          "problem": "Proponen otra deuda para pagar.",
+          "intervention": "Pregunta qué nuevo costo y compromiso aparecería."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Selecciona propósito, costo y capacidad.",
+        "Descarta encadenar préstamos.",
+        "Explica el compromiso futuro.",
+        "Formula una pregunta sobre total o atraso."
+      ],
+      "differentiation": [
+        "Apoyo: usar una lista de cinco datos para marcar.",
+        "Parejas: una persona presenta y otra hace preguntas.",
+        "Profundización: agregar una baja ficticia de ingreso y revisar capacidad."
+      ],
+      "extension": "Construir una regla de semáforo: datos suficientes, datos dudosos y decisión a frenar.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre crédito y deuda?",
+        "¿Qué es capacidad de pago?",
+        "¿Qué preguntarías primero?"
+      ],
+      "worksheet": {
+        "prediction": "Una cuota baja siempre / no siempre significa un crédito barato porque…",
+        "tableHeaders": [
+          "Dato",
+          "¿Está informado?",
+          "Por qué importa"
+        ],
+        "tableRows": [
+          [
+            "Propósito",
+            "",
+            ""
+          ],
+          [
+            "Cuota y plazo",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "",
+            ""
+          ],
+          [
+            "Atraso",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de aceptar necesito conocer __________ y comprobar __________."
+      },
+      "launch": "Ubican una reparación hoy y seis cuotas futuras en una línea de tiempo.",
+      "practice": "Seleccionan en la plataforma los controles que permiten una decisión informada.",
+      "practiceSupport": "Ante cada opción pregunta si agrega información o solamente posterga el problema.",
+      "compare": "Revisan en parejas sus preguntas previas y eligen la más importante.",
+      "compareSupport": "Pide que justifiquen la pregunta con el riesgo que ayuda a detectar.",
+      "classTitle": "Decide antes de pedir prestado",
+      "drivingQuestion": "¿Cuándo un crédito puede ayudar y qué debemos comprobar para que no se convierta en un problema?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Ubican una reparación hoy y seis cuotas futuras en una línea de tiempo.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Seleccionan en la plataforma los controles que permiten una decisión informada.",
+          "teacher": "Ante cada opción pregunta si agrega información o solamente posterga el problema."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Revisan en parejas sus preguntas previas y eligen la más importante.",
+          "teacher": "Pide que justifiquen la pregunta con el riesgo que ayuda a detectar."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Dinero que cambia con el tiempo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Crédito y deuda",
+        "Cuotas y capacidad de pago"
+      ],
+      "skills": [
+        "Toma de decisiones",
+        "Gestión del riesgo"
+      ],
+      "studentActivity": "Evalúan préstamos y alternativas ante una necesidad ficticia, calculan el peso de la cuota y justifican su decisión."
+    },
+    {
+      "levelId": "costo-total-financiar",
+      "classNumber": 11,
+      "whyThisClass": "La clase convierte la lista de control del crédito en números comparables. Muestra por qué una cuota menor puede terminar en un total mayor.",
+      "finalProduct": "Una tabla con tres totales y una elección condicionada por costo y presupuesto.",
+      "optionalDemoMaterials": [
+        "Doce tarjetas de cuotas.",
+        "Una tarjeta de cargo adicional.",
+        "Tres carteles: cuota, total y CFT."
+      ],
+      "careNote": "Las ofertas son ficticias. En propuestas reales debe leerse el CFT y las condiciones informadas; la plataforma no brinda asesoramiento ni recomienda endeudarse.",
+      "learningGoals": [
+        "Comparar opciones de financiación por su costo total y no solo por la cuota",
+        "Reconocer el Costo Financiero Total (CFT) como dato clave para decidir"
+      ],
+      "theory": [
+        {
+          "title": "Total pagado",
+          "explanation": "Suma cuotas y cargos conocidos.",
+          "example": "8 × $16.000 + $5.000 = $133.000."
+        },
+        {
+          "title": "Costo financiero total",
+          "explanation": "Reúne tasa, comisiones y cargos vinculados informados.",
+          "example": "Permite una comparación más completa que la tasa sola."
+        },
+        {
+          "title": "Doble condición",
+          "explanation": "Una opción debe evaluarse por costo y por posibilidad de sostenerla.",
+          "example": "El contado es menor, pero no debe vaciar un presupuesto necesario."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Cargo",
+          "meaning": "Costo adicional informado."
+        },
+        {
+          "term": "Total pagado",
+          "meaning": "Suma de todos los pagos."
+        },
+        {
+          "term": "CFT",
+          "meaning": "Medida que integra costos de financiar."
+        },
+        {
+          "term": "Financiar",
+          "meaning": "Pagar a lo largo del tiempo."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar $112.000 y $133.000.",
+        "Mostrar multiplicación antes de suma.",
+        "Preparar la sigla CFT sin entrar en tasas reales.",
+        "Recordar el presupuesto como condición."
+      ],
+      "guidingQuestions": [
+        "¿Cómo descubrimos cuál alternativa cuesta menos cuando las cuotas tienen tamaños distintos?",
+        "¿Cuántas veces se paga la cuota?",
+        "¿Dónde aparece el cargo?",
+        "¿Cuál es la diferencia contra contado?",
+        "¿Menor total siempre es posible?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Comparan $28.000 con $16.000.",
+          "intervention": "Oculta momentáneamente la cuota y pide completar el total."
+        },
+        {
+          "problem": "Olvidan el cargo.",
+          "intervention": "Separa costos repetidos y costo único."
+        },
+        {
+          "problem": "Eligen contado sin condición.",
+          "intervention": "Pregunta qué ocurre con las necesidades si usa todo el saldo."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula los tres totales.",
+        "Incluye el cargo de $5.000.",
+        "Elige $100.000 bajo el supuesto dado.",
+        "Explica una limitación de liquidez."
+      ],
+      "differentiation": [
+        "Apoyo: agrupar físicamente las cuotas.",
+        "Parejas: una persona multiplica y otra verifica sumando.",
+        "Profundización: calcular la diferencia porcentual contra contado."
+      ],
+      "extension": "Determinar cuánto debería valer cada una de cuatro cuotas para igualar el precio contado.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre cuota y total?",
+        "¿Qué reúne el CFT?",
+        "¿Qué otra condición mirarías?"
+      ],
+      "worksheet": {
+        "prediction": "La cuota más baja tendrá / no tendrá el menor total porque…",
+        "tableHeaders": [
+          "Alternativa",
+          "Cuenta",
+          "Total",
+          "Diferencia"
+        ],
+        "tableRows": [
+          [
+            "Contado",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4 cuotas",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8 cuotas + cargo",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Según costo total elegiría __________, pero antes comprobaría __________."
+      },
+      "launch": "Comparan tres tarjetas que muestran solo cuotas y anticipan qué información falta.",
+      "practice": "Abren la tabla y calculan las tres alternativas.",
+      "practiceSupport": "Hace verbalizar cantidad × cuota + cargos.",
+      "compare": "Contrastan una elección por total con otra condicionada por presupuesto.",
+      "compareSupport": "Valida ambas dimensiones y evita confundir menor total con obligación de elegir.",
+      "classTitle": "Compara el costo completo",
+      "drivingQuestion": "¿Cómo descubrimos cuál alternativa cuesta menos cuando las cuotas tienen tamaños distintos?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Comparan tres tarjetas que muestran solo cuotas y anticipan qué información falta.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Abren la tabla y calculan las tres alternativas.",
+          "teacher": "Hace verbalizar cantidad × cuota + cargos."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Contrastan una elección por total con otra condicionada por presupuesto.",
+          "teacher": "Valida ambas dimensiones y evita confundir menor total con obligación de elegir."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Protección y riesgo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Costo total de financiar",
+        "Costo Financiero Total (CFT)",
+        "Cuotas, intereses y cargos"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Toma de decisiones"
+      ],
+      "studentActivity": "Comparan ofertas ficticias en cuotas, calculan el total e identifican el CFT para distinguir cuota baja de costo bajo."
+    },
+    {
+      "levelId": "fondo-imprevistos",
+      "classNumber": 12,
+      "whyThisClass": "Tras analizar deuda y costo, el fondo de emergencia introduce una estrategia preventiva para absorber parte de un problema sin financiarlo de inmediato.",
+      "finalProduct": "Un objetivo de tres meses y un plan gradual de seis meses o menos.",
+      "optionalDemoMaterials": [
+        "Tres sobres de cobertura mensual.",
+        "Seis tarjetas de aporte.",
+        "Tarjetas para distinguir imprevisto y gasto planificable."
+      ],
+      "careNote": "Tres meses es una meta didáctica, no una regla universal. No se consulta cuánto ahorra cada hogar ni se culpa a quien no puede formar un fondo.",
+      "learningGoals": [
+        "Comprender para qué sirve un fondo para imprevistos",
+        "Planificar cómo construirlo dentro de un presupuesto"
+      ],
+      "theory": [
+        {
+          "title": "Gasto esencial",
+          "explanation": "Es un gasto prioritario que el fondo busca proteger.",
+          "example": "$60.000 mensuales en el caso ficticio."
+        },
+        {
+          "title": "Cobertura",
+          "explanation": "Cantidad de meses que el fondo podría sostener.",
+          "example": "Tres meses requieren $180.000."
+        },
+        {
+          "title": "Resiliencia",
+          "explanation": "Capacidad de responder y recuperarse ante un cambio.",
+          "example": "Un fondo parcial ya puede reducir el impacto."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Fondo",
+          "meaning": "Dinero separado para un propósito."
+        },
+        {
+          "term": "Cobertura",
+          "meaning": "Período que puede sostener."
+        },
+        {
+          "term": "Imprevisto",
+          "meaning": "Necesidad importante no planificada."
+        },
+        {
+          "term": "Resiliencia",
+          "meaning": "Capacidad de responder y recuperarse."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar $60.000 × 3.",
+        "Probar cobertura y aporte.",
+        "Crear ejemplos de imprevisto y gasto previsible.",
+        "Cuidar el lenguaje sobre capacidad de ahorro."
+      ],
+      "guidingQuestions": [
+        "¿Cómo puede un fondo reducir el impacto de un gasto importante que no estaba en el plan?",
+        "¿Qué gastos protegería?",
+        "¿Cómo calculas el objetivo?",
+        "¿Cuánto tarda con este aporte?",
+        "¿Cuándo no usarías el fondo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Incluyen deseos en gastos esenciales.",
+          "intervention": "Pregunta qué no puede esperar durante el imprevisto."
+        },
+        {
+          "problem": "Quieren completar el fondo de una vez.",
+          "intervention": "Representa seis aportes pequeños."
+        },
+        {
+          "problem": "Toman tres meses como receta.",
+          "intervention": "Recuerda que contexto, ingresos y responsabilidades cambian."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula $180.000.",
+        "Configura cobertura 3.",
+        "Elige aporte de al menos $30.000.",
+        "Define un criterio de uso."
+      ],
+      "differentiation": [
+        "Apoyo: usar sobres de $60.000.",
+        "Parejas: una persona calcula objetivo y otra plazo.",
+        "Profundización: comparar cobertura de dos y cuatro meses."
+      ],
+      "extension": "Diseñar un plan con aporte menor y explicar qué cambia en el plazo.",
+      "exitTicket": [
+        "¿Qué protege el fondo?",
+        "¿Cómo calculaste el objetivo?",
+        "¿Por qué no es una regla universal?"
+      ],
+      "worksheet": {
+        "prediction": "Un fondo parcial puede / no puede ayudar porque…",
+        "tableHeaders": [
+          "Cobertura",
+          "Objetivo",
+          "Aporte",
+          "Plazo"
+        ],
+        "tableRows": [
+          [
+            "1 mes",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3 meses",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Plan alternativo",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi fondo busca cubrir __________ y lo construiría en __________ meses."
+      },
+      "launch": "Clasifican tarjetas en gasto inesperado necesario y gasto que podía planificarse.",
+      "practice": "Ajustan cobertura y aporte hasta cumplir el desafío.",
+      "practiceSupport": "Pregunta qué cálculo controla cada deslizador.",
+      "compare": "Comparan dos planes con distinto aporte y plazo.",
+      "compareSupport": "Pide nombrar qué plan es más rápido y cuál exige menos al presupuesto mensual.",
+      "classTitle": "Construye un colchón para imprevistos",
+      "drivingQuestion": "¿Cómo puede un fondo reducir el impacto de un gasto importante que no estaba en el plan?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Clasifican tarjetas en gasto inesperado necesario y gasto que podía planificarse.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Ajustan cobertura y aporte hasta cumplir el desafío.",
+          "teacher": "Pregunta qué cálculo controla cada deslizador."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Comparan dos planes con distinto aporte y plazo.",
+          "teacher": "Pide nombrar qué plan es más rápido y cuál exige menos al presupuesto mensual."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Protección y riesgo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Fondo para imprevistos",
+        "Ahorro preventivo"
+      ],
+      "skills": [
+        "Planificación",
+        "Gestión del riesgo"
+      ],
+      "studentActivity": "Comparan imprevistos con y sin reserva y calculan un fondo y un aporte periódico dentro de un presupuesto ficticio."
+    },
+    {
+      "levelId": "riesgo-diversificacion",
+      "classNumber": 13,
+      "whyThisClass": "El fondo protegía frente a un imprevisto. Esta clase amplía la idea de protección mostrando el riesgo de depender por completo de una sola alternativa.",
+      "finalProduct": "Una distribución ficticia sin concentración y una explicación de sus límites.",
+      "optionalDemoMaterials": [
+        "Cien fichas de papel.",
+        "Tres recipientes sin nombres de productos.",
+        "Una tarjeta de evento negativo para uno de los recipientes."
+      ],
+      "careNote": "Las categorías son abstractas y no forman una cartera recomendada. No se nombran activos reales ni se promete que diversificar evite pérdidas.",
+      "learningGoals": [
+        "Comprender la relación entre riesgo y rendimiento",
+        "Reconocer la diversificación como una forma de reducir el riesgo"
+      ],
+      "theory": [
+        {
+          "title": "Riesgo",
+          "explanation": "Posibilidad de que el resultado sea distinto al esperado.",
+          "example": "Una alternativa puede perder valor o no estar disponible."
+        },
+        {
+          "title": "Concentración",
+          "explanation": "Dependencia excesiva de una sola opción.",
+          "example": "Si los 100 puntos están juntos, un problema afecta todo."
+        },
+        {
+          "title": "Diversificación",
+          "explanation": "Reparto entre alternativas con comportamientos diferentes.",
+          "example": "Puede reducir el impacto puntual, no eliminar todo riesgo."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Riesgo",
+          "meaning": "Posibilidad de resultado adverso."
+        },
+        {
+          "term": "Liquidez",
+          "meaning": "Facilidad para disponer del dinero."
+        },
+        {
+          "term": "Concentración",
+          "meaning": "Acumulación en una sola opción."
+        },
+        {
+          "term": "Diversificación",
+          "meaning": "Reparto entre opciones distintas."
+        }
+      ],
+      "teacherPrep": [
+        "Preparar cien fichas.",
+        "Evitar asociar categorías con productos específicos.",
+        "Revisar suma y mínimo de 20.",
+        "Preparar un caso donde varias opciones también bajen."
+      ],
+      "guidingQuestions": [
+        "¿Por qué repartir puede reducir el daño de un único resultado negativo?",
+        "¿Qué ocurre si falla la única opción?",
+        "¿Qué controla el total?",
+        "¿Qué no puede garantizar el reparto?",
+        "¿Cómo influye el plazo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Buscan “ganar” con una combinación.",
+          "intervention": "Vuelve al objetivo: estudiar concentración, no rendimiento."
+        },
+        {
+          "problem": "Suman más de 100.",
+          "intervention": "Cada aumento exige decidir de dónde salen esos puntos."
+        },
+        {
+          "problem": "Dicen “sin riesgo”.",
+          "intervention": "Pide nombrar un riesgo que aún permanece."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Suma exactamente 100.",
+        "Asigna al menos 20 a cada parte.",
+        "Explica concentración.",
+        "Nombra el límite de la diversificación."
+      ],
+      "differentiation": [
+        "Apoyo: usar fichas en decenas.",
+        "Parejas: una persona distribuye y otra controla total.",
+        "Profundización: comparar impacto si una parte pierde la mitad."
+      ],
+      "extension": "Comparar 100–0–0 con 40–30–30 ante una pérdida ficticia del 50% en un grupo.",
+      "exitTicket": [
+        "¿Qué es concentración?",
+        "¿Qué aporta diversificar?",
+        "¿Qué no garantiza?"
+      ],
+      "worksheet": {
+        "prediction": "Repartir el riesgo garantiza / no garantiza evitar pérdidas porque…",
+        "tableHeaders": [
+          "Grupo",
+          "Puntos",
+          "Función",
+          "Riesgo"
+        ],
+        "tableRows": [
+          [
+            "Liquidez",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Estabilidad",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Crecimiento",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Reduje la concentración al __________, pero todavía podría ocurrir __________."
+      },
+      "launch": "Colocan cien fichas en un recipiente y observan qué ocurre si ese único recipiente queda fuera de uso.",
+      "practice": "Reparten 100 puntos en los tres controles.",
+      "practiceSupport": "Pregunta de qué grupo salen los puntos antes de aumentarlos en otro.",
+      "compare": "Contrastan una distribución concentrada con una repartida.",
+      "compareSupport": "Pide formular una ventaja y un límite, no elegir una cartera ganadora.",
+      "classTitle": "Reparte el riesgo",
+      "drivingQuestion": "¿Por qué repartir puede reducir el daño de un único resultado negativo?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Colocan cien fichas en un recipiente y observan qué ocurre si ese único recipiente queda fuera de uso.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Reparten 100 puntos en los tres controles.",
+          "teacher": "Pregunta de qué grupo salen los puntos antes de aumentarlos en otro."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Contrastan una distribución concentrada con una repartida.",
+          "teacher": "Pide formular una ventaja y un límite, no elegir una cartera ganadora."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Protección y riesgo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Riesgo y rendimiento",
+        "Diversificación"
+      ],
+      "skills": [
+        "Gestión del riesgo",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Distribuyen un monto ficticio entre opciones, simulan una pérdida y comparan diversificar con concentrar todo en una opción."
+    },
+    {
+      "levelId": "inversion-o-apuesta",
+      "classNumber": 14,
+      "whyThisClass": "El nivel 5 diferenció apuesta e inversión. Ahora se recupera esa base y se agrega una tercera categoría: ofertas posiblemente fraudulentas que imitan el lenguaje de inversión.",
+      "finalProduct": "Tres propuestas clasificadas y un filtro personal de cinco preguntas.",
+      "optionalDemoMaterials": [
+        "Tres tarjetas ficticias sin marcas.",
+        "Carteles: investigar, rechazar, pedir ayuda.",
+        "Una lista impresa de señales de alerta."
+      ],
+      "careNote": "No se buscan anuncios reales ni se ingresan a plataformas. Una propuesta real se verifica con una persona adulta y organismos oficiales; el docente no recomienda activos.",
+      "learningGoals": [
+        "Distinguir una inversión de una apuesta y de una posible estafa",
+        "Identificar señales de alerta, como rendimientos garantizados o presión para decidir rápido"
+      ],
+      "theory": [
+        {
+          "title": "Fuente del resultado",
+          "explanation": "Ayuda a separar creación o adquisición de valor del azar.",
+          "example": "Un partido define una apuesta; no una inversión."
+        },
+        {
+          "title": "Información verificable",
+          "explanation": "Permite identificar quién ofrece, costos, riesgos y reglas.",
+          "example": "Un agente autorizado puede comprobarse en registros oficiales."
+        },
+        {
+          "title": "Promesa extraordinaria",
+          "explanation": "Garantía y urgencia buscan evitar el análisis.",
+          "example": "Duplicar en siete días y cobrar por invitar son alertas."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Rendimiento",
+          "meaning": "Cambio del valor de una inversión."
+        },
+        {
+          "term": "Autorización",
+          "meaning": "Habilitación verificable del oferente."
+        },
+        {
+          "term": "Garantía",
+          "meaning": "Promesa de resultado seguro."
+        },
+        {
+          "term": "Estafa",
+          "meaning": "Engaño para obtener dinero o datos."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar que los casos no contienen marcas.",
+        "Revisar el registro y alertas de la CNV.",
+        "Recuperar el protocolo de apuestas del nivel 5.",
+        "Preparar la frase: invertir siempre implica riesgo."
+      ],
+      "guidingQuestions": [
+        "¿Qué preguntas ayudan a reconocer si una promesa merece análisis, rechazo o pedido de ayuda?",
+        "¿De dónde saldría el resultado?",
+        "¿Quién ofrece y cómo se verifica?",
+        "¿Qué riesgo informa?",
+        "¿Qué intenta apurarte?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Creen que documentado significa seguro.",
+          "intervention": "Diferencia verificable de garantizado."
+        },
+        {
+          "problem": "Llaman inversión a cualquier pago con retorno.",
+          "intervention": "Pregunta si depende de azar o de sumar personas."
+        },
+        {
+          "problem": "Quieren probar con poco dinero.",
+          "intervention": "Reafirma que una alerta se investiga sin transferir."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Clasifica los tres casos.",
+        "Detecta las tres alertas.",
+        "Explica que una inversión puede perder.",
+        "Construye cinco preguntas de control."
+      ],
+      "differentiation": [
+        "Apoyo: subrayar palabras señal antes de clasificar.",
+        "Parejas: una persona clasifica y otra exige evidencia.",
+        "Profundización: redactar una advertencia clara para el caso fraudulento."
+      ],
+      "extension": "Transformar el caso documentado en uno dudoso cambiando solo dos datos y explicar el efecto.",
+      "exitTicket": [
+        "¿Qué define una apuesta?",
+        "¿Qué alerta exige frenar?",
+        "¿Dónde verificarías?"
+      ],
+      "worksheet": {
+        "prediction": "Usar la palabra inversión demuestra / no demuestra que una oferta lo sea porque…",
+        "tableHeaders": [
+          "Caso",
+          "Categoría",
+          "Evidencia",
+          "Acción"
+        ],
+        "tableRows": [
+          [
+            "Documentado",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Partido",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Duplicación",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de entregar dinero voy a verificar __________, __________ y __________."
+      },
+      "launch": "Leen titulares ficticios y marcan palabras que informan frente a palabras que presionan.",
+      "practice": "Clasifican las tres propuestas en la plataforma.",
+      "practiceSupport": "Solicita una evidencia textual por clasificación.",
+      "compare": "Intercambian filtros de cinco preguntas y agregan el control que falte.",
+      "compareSupport": "Comprueba que aparezcan oferente, autorización, riesgo, costo y origen del resultado.",
+      "classTitle": "Separa inversión, apuesta y alerta de estafa",
+      "drivingQuestion": "¿Qué preguntas ayudan a reconocer si una promesa merece análisis, rechazo o pedido de ayuda?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Leen titulares ficticios y marcan palabras que informan frente a palabras que presionan.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Clasifican las tres propuestas en la plataforma.",
+          "teacher": "Solicita una evidencia textual por clasificación."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Intercambian filtros de cinco preguntas y agregan el control que falte.",
+          "teacher": "Comprueba que aparezcan oferente, autorización, riesgo, costo y origen del resultado."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Protección y riesgo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Inversión, apuesta y estafa",
+        "Señales de alerta"
+      ],
+      "skills": [
+        "Pensamiento crítico",
+        "Gestión del riesgo"
+      ],
+      "studentActivity": "Clasifican propuestas ficticias como inversión, apuesta o posible estafa y redactan preguntas para reconocer señales de alerta."
+    },
+    {
+      "levelId": "trabajo-e-ingresos",
+      "classNumber": 15,
+      "whyThisClass": "Hasta aquí el trayecto organizó y protegió dinero disponible. Este nivel agrega cómo se genera un ingreso y muestra que tiempo, costos y condiciones también forman parte de la decisión.",
+      "finalProduct": "Una comparación de dos propuestas de trabajo ficticias y una lista de condiciones no monetarias.",
+      "optionalDemoMaterials": [
+        "Tarjetas de horas, pago y transporte.",
+        "Una cuadrícula semanal de horarios.",
+        "Un listado de condiciones laborales para ordenar."
+      ],
+      "careNote": "Las propuestas son ficticias. No se pregunta quién trabaja ni cuánto gana. Para trabajo adolescente deben consultarse las normas vigentes y una persona adulta o referente institucional.",
+      "learningGoals": [
+        "Comparar propuestas de trabajo considerando los ingresos y los costos asociados, como el transporte y el tiempo",
+        "Calcular el ingreso neto de una actividad"
+      ],
+      "theory": [
+        {
+          "title": "Ingreso bruto",
+          "explanation": "Monto antes de descuentos o costos asociados.",
+          "example": "12 × $5.000 = $60.000."
+        },
+        {
+          "title": "Disponible del caso",
+          "explanation": "Resta el costo explícito usado en la práctica.",
+          "example": "$60.000 − $8.000 = $52.000."
+        },
+        {
+          "title": "Condiciones de trabajo",
+          "explanation": "El monto no resume seguridad, horarios, derechos o aprendizaje.",
+          "example": "Una opción puede pagar más y afectar estudio o descanso."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Pago por hora",
+          "meaning": "Monto por cada hora trabajada."
+        },
+        {
+          "term": "Bruto",
+          "meaning": "Ingreso antes de restas."
+        },
+        {
+          "term": "Costo asociado",
+          "meaning": "Gasto necesario para realizar la actividad."
+        },
+        {
+          "term": "Condición laboral",
+          "meaning": "Regla o característica del trabajo."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar $52.000 y $55.000.",
+        "Preparar una cuadrícula semanal.",
+        "Conocer el canal escolar para orientar sobre trabajo adolescente.",
+        "Evitar conclusiones basadas solo en dinero."
+      ],
+      "guidingQuestions": [
+        "¿Por qué una propuesta con el número más grande puede dejar menos dinero disponible?",
+        "¿Cómo calculas el bruto?",
+        "¿Qué costo aparece?",
+        "¿Cuánto tiempo exige?",
+        "¿Qué condición no monetaria revisarías?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Eligen $60.000 por ser mayor.",
+          "intervention": "Separa bruto y disponible en dos filas."
+        },
+        {
+          "problem": "Ignoran las horas.",
+          "intervention": "Ubicalas en una cuadrícula junto con estudio y descanso."
+        },
+        {
+          "problem": "Reducen la decisión al monto.",
+          "intervention": "Exige tres condiciones no monetarias."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula ambos brutos.",
+        "Resta el transporte.",
+        "Identifica $55.000 como mayor disponible en el caso.",
+        "Nombra tres condiciones no monetarias."
+      ],
+      "differentiation": [
+        "Apoyo: resolver horas × pago por separado.",
+        "Parejas: una persona calcula y otra revisa condiciones.",
+        "Profundización: calcular disponible por hora efectiva incluyendo traslado."
+      ],
+      "extension": "Agregar dos horas de traslado a la oferta A y comparar tiempo total además del dinero.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre bruto y disponible?",
+        "¿Qué costo cambió la comparación?",
+        "¿Qué condición importa además del dinero?"
+      ],
+      "worksheet": {
+        "prediction": "La oferta con mayor bruto dejará / no dejará más disponible porque…",
+        "tableHeaders": [
+          "Oferta",
+          "Horas",
+          "Bruto",
+          "Costos",
+          "Disponible"
+        ],
+        "tableRows": [
+          [
+            "A",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "B",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Según el caso elegiría __________ por __________, pero también comprobaría __________."
+      },
+      "launch": "Observan solo los brutos y votan; después reciben las tarjetas de horas y transporte.",
+      "practice": "Abren la comparación y verifican cada operación.",
+      "practiceSupport": "Pide separar cálculo monetario, tiempo y condiciones.",
+      "compare": "Defienden una decisión incluyendo al menos un dato monetario y uno no monetario.",
+      "compareSupport": "Aclara que el objetivo no es encontrar una única oferta correcta, sino justificar con más variables.",
+      "classTitle": "Compara ingresos y costos de trabajar",
+      "drivingQuestion": "¿Por qué una propuesta con el número más grande puede dejar menos dinero disponible?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Observan solo los brutos y votan; después reciben las tarjetas de horas y transporte.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Abren la comparación y verifican cada operación.",
+          "teacher": "Pide separar cálculo monetario, tiempo y condiciones."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Defienden una decisión incluyendo al menos un dato monetario y uno no monetario.",
+          "teacher": "Aclara que el objetivo no es encontrar una única oferta correcta, sino justificar con más variables."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Protección y riesgo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Trabajo e ingresos",
+        "Ingreso bruto e ingreso neto",
+        "Costos de trabajar"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Toma de decisiones"
+      ],
+      "studentActivity": "Comparan dos trabajos ficticios descontando transporte, comidas y otros costos e incorporan el tiempo para justificar la elección."
+    },
+    {
+      "levelId": "impuestos-y-servicios",
+      "classNumber": 16,
+      "whyThisClass": "La etapa final comienza con una tarea cotidiana: leer una factura. El nivel conecta los ingresos del nivel 15 con obligaciones, servicios y comprobantes que forman parte de un presupuesto autónomo.",
+      "finalProduct": "Una factura ficticia clasificada y una rutina de tres controles antes de pagar.",
+      "optionalDemoMaterials": [
+        "Cinco tarjetas con los renglones de la factura ficticia.",
+        "Tres carteles: servicio, impuesto y total.",
+        "Una línea de tiempo con período, emisión y vencimiento."
+      ],
+      "careNote": "No se solicitan facturas reales ni datos de domicilio o cliente. No se enseñan tasas vigentes: se estudia la estructura general y se deriva cualquier consulta real al organismo o prestador oficial.",
+      "learningGoals": [
+        "Interpretar los datos de la factura de un servicio: consumo, cargos, impuestos y vencimiento",
+        "Comprender para qué sirven los impuestos"
+      ],
+      "theory": [
+        {
+          "title": "Servicio",
+          "explanation": "Es una prestación o consumo que puede incluir cargos vinculados.",
+          "example": "Consumo de electricidad y cargo fijo."
+        },
+        {
+          "title": "Impuesto",
+          "explanation": "Es un aporte obligatorio establecido por el Estado, informado por separado cuando corresponde.",
+          "example": "IVA y otros impuestos nacionales indirectos pueden aparecer discriminados."
+        },
+        {
+          "title": "Comprobante",
+          "explanation": "Registra quién cobra, qué período y conceptos incluye, cuándo vence y cuál es el total.",
+          "example": "$37.000 de servicio y cargos + $8.000 de impuestos = $45.000."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Factura",
+          "meaning": "Documento que detalla una operación o servicio."
+        },
+        {
+          "term": "Impuesto",
+          "meaning": "Aporte obligatorio establecido por una norma."
+        },
+        {
+          "term": "Período",
+          "meaning": "Tiempo al que corresponde el consumo o cargo."
+        },
+        {
+          "term": "Vencimiento",
+          "meaning": "Fecha límite informada para pagar."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar que los cinco renglones sumen $45.000.",
+        "Revisar la información vigente de ARCA sobre comprobantes.",
+        "Evitar explicar alícuotas o jurisdicciones que no sean necesarias.",
+        "Preparar un ejemplo de diferencia entre período y fecha de pago."
+      ],
+      "guidingQuestions": [
+        "¿Cómo podemos saber qué estamos pagando y por qué el total no es un único número?",
+        "¿Qué parte corresponde al servicio?",
+        "¿Qué concepto está identificado como impuesto?",
+        "¿Cómo compruebas el total?",
+        "¿Qué dato usarías ante una diferencia?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Llaman impuesto a todo lo que se paga.",
+          "intervention": "Separa el precio o cargo del servicio del aporte identificado como tributo."
+        },
+        {
+          "problem": "Miran solo el total.",
+          "intervention": "Tapa el total y pide reconstruirlo desde los renglones."
+        },
+        {
+          "problem": "Quieren usar una factura familiar.",
+          "intervention": "Vuelve al caso ficticio para proteger datos y evitar comparar hogares."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Clasifica los cinco renglones.",
+        "Reconstruye $45.000.",
+        "Diferencia período y vencimiento.",
+        "Nombra tres controles previos."
+      ],
+      "differentiation": [
+        "Apoyo: usar un color por categoría.",
+        "Parejas: una persona clasifica y otra suma.",
+        "Profundización: detectar qué información faltaría para comparar dos períodos."
+      ],
+      "extension": "Crear una factura ficticia de cuatro renglones y pedir a otra pareja que detecte un total incorrecto.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre servicio e impuesto?",
+        "¿Cómo compruebas el total?",
+        "¿Para qué guardarías la factura?"
+      ],
+      "worksheet": {
+        "prediction": "El consumo informado será / no será siempre igual al total porque…",
+        "tableHeaders": [
+          "Renglón",
+          "Categoría",
+          "Monto",
+          "Qué reviso"
+        ],
+        "tableRows": [
+          [
+            "Consumo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Cargo fijo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "IVA",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Otro impuesto",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de pagar voy a revisar __________, __________ y __________."
+      },
+      "launch": "Reciben solo el total de $45.000 e imaginan qué partes podrían formarlo; después se revelan los renglones.",
+      "practice": "Clasifican los cinco conceptos y reconstruyen la suma en la plataforma.",
+      "practiceSupport": "Pide nombrar la categoría antes de operar y evita entregar la clasificación completa.",
+      "compare": "Contrastan dos rutinas de control y eligen las preguntas más útiles.",
+      "compareSupport": "Convierte “mirar bien” en acciones observables: período, concepto, suma, vencimiento y canal.",
+      "classTitle": "Lee una factura sin perderte",
+      "drivingQuestion": "¿Cómo podemos saber qué estamos pagando y por qué el total no es un único número?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Reciben solo el total de $45.000 e imaginan qué partes podrían formarlo; después se revelan los renglones.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Clasifican los cinco conceptos y reconstruyen la suma en la plataforma.",
+          "teacher": "Pide nombrar la categoría antes de operar y evita entregar la clasificación completa."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Contrastan dos rutinas de control y eligen las preguntas más útiles.",
+          "teacher": "Convierte “mirar bien” en acciones observables: período, concepto, suma, vencimiento y canal."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Autonomía financiera",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Facturas de servicios",
+        "Impuestos y cargos",
+        "Vencimientos"
+      ],
+      "skills": [
+        "Interpretación de datos",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Localizan consumo, cargos, impuestos y vencimiento en una factura ficticia, verifican el total y debaten qué financian los impuestos."
+    },
+    {
+      "levelId": "consumo-responsable",
+      "classNumber": 17,
+      "whyThisClass": "Después de leer qué se paga, el grupo aprende a decidir qué comprar. Se agrega duración y reparación para superar la comparación basada solamente en el precio inicial.",
+      "finalProduct": "Una elección que cumple presupuesto, duración y reparación, acompañada por tres preguntas de compra.",
+      "optionalDemoMaterials": [
+        "Tres tarjetas grandes con precio, duración y reparación.",
+        "Veinticuatro fichas que representen meses.",
+        "Un objeto reparable y otro descartable, sin marcas."
+      ],
+      "careNote": "Las duraciones son estimaciones didácticas, no garantías. No se juzgan consumos personales ni se asocia responsabilidad con poder comprar productos más caros.",
+      "learningGoals": [
+        "Comparar productos considerando precio, calidad, duración y garantía",
+        "Reconocer el impacto de las decisiones de consumo"
+      ],
+      "theory": [
+        {
+          "title": "Costo de uso",
+          "explanation": "Relaciona el precio con el tiempo esperado de utilidad.",
+          "example": "$72.000 ÷ 24 = $3.000 por mes esperado."
+        },
+        {
+          "title": "Vida útil",
+          "explanation": "Es el tiempo durante el cual un producto puede cumplir su función.",
+          "example": "El cuidado y la reparación pueden extenderla."
+        },
+        {
+          "title": "Consumo responsable",
+          "explanation": "Combina necesidad, información, presupuesto y efectos del uso y descarte.",
+          "example": "No significa elegir siempre lo más barato ni lo más caro."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Vida útil",
+          "meaning": "Tiempo durante el que algo cumple su función."
+        },
+        {
+          "term": "Reparable",
+          "meaning": "Que puede arreglarse para continuar usándose."
+        },
+        {
+          "term": "Costo por uso",
+          "meaning": "Precio dividido por usos o tiempo estimado."
+        },
+        {
+          "term": "Garantía",
+          "meaning": "Responsabilidad legal o comercial ante fallas cubiertas."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar $6.000, $3.000 y $5.000 por mes.",
+        "Dejar visibles las tres condiciones del caso.",
+        "Aclarar diferencia entre estimación y garantía.",
+        "Evitar presentar una marca o producto real como recomendado."
+      ],
+      "guidingQuestions": [
+        "¿Cómo cambia una compra cuando miramos cuánto dura y no solamente cuánto cuesta hoy?",
+        "¿Qué opción entra en el presupuesto?",
+        "¿Cuál alcanza 24 meses?",
+        "¿Cuál puede repararse?",
+        "¿Qué dato es una estimación?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Eligen automáticamente el precio menor.",
+          "intervention": "Pregunta cuántas veces habría que reemplazarlo en 24 meses."
+        },
+        {
+          "problem": "Eligen siempre el más caro.",
+          "intervention": "Vuelve a las condiciones concretas; precio alto no garantiza mejor resultado."
+        },
+        {
+          "problem": "Toman la duración como certeza.",
+          "intervention": "Pide nombrar factores que pueden acortarla o extenderla."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula los tres costos mensuales.",
+        "Elige la opción B.",
+        "Usa las tres condiciones para justificar.",
+        "Formula tres preguntas verificables."
+      ],
+      "differentiation": [
+        "Apoyo: repartir cada precio entre tarjetas mensuales.",
+        "Parejas: una persona calcula y otra controla condiciones.",
+        "Profundización: estimar el costo de reemplazar dos veces la opción A."
+      ],
+      "extension": "Cambiar el presupuesto máximo a $65.000 y explicar qué condición habría que negociar o qué información faltaría.",
+      "exitTicket": [
+        "¿Qué es costo por uso?",
+        "¿Por qué no alcanza con el precio?",
+        "¿Qué preguntarías sobre reparación?"
+      ],
+      "worksheet": {
+        "prediction": "La opción más barata tendrá / no tendrá siempre el menor costo de uso porque…",
+        "tableHeaders": [
+          "Opción",
+          "Precio",
+          "Meses",
+          "Costo por mes",
+          "¿Reparable?"
+        ],
+        "tableRows": [
+          [
+            "A",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "B",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "C",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Elijo __________ porque cumple __________, __________ y __________."
+      },
+      "launch": "Ven solo los tres precios y votan; luego reciben duración y reparación para revisar la primera decisión.",
+      "practice": "Calculan costo mensual y seleccionan la única opción que cumple las tres condiciones.",
+      "practiceSupport": "Solicita marcar una evidencia por condición antes de aceptar la elección.",
+      "compare": "Comparten una pregunta de compra y la vuelven más precisa.",
+      "compareSupport": "Reemplaza adjetivos vagos por datos que el proveedor pueda informar o demostrar.",
+      "classTitle": "Compara más que el precio",
+      "drivingQuestion": "¿Cómo cambia una compra cuando miramos cuánto dura y no solamente cuánto cuesta hoy?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Ven solo los tres precios y votan; luego reciben duración y reparación para revisar la primera decisión.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Calculan costo mensual y seleccionan la única opción que cumple las tres condiciones.",
+          "teacher": "Solicita marcar una evidencia por condición antes de aceptar la elección."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Comparten una pregunta de compra y la vuelven más precisa.",
+          "teacher": "Reemplaza adjetivos vagos por datos que el proveedor pueda informar o demostrar."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Autonomía financiera",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Consumo responsable",
+        "Precio por unidad y durabilidad",
+        "Garantía"
+      ],
+      "skills": [
+        "Consumo responsable",
+        "Toma de decisiones"
+      ],
+      "studentActivity": "Comparan precio por unidad o uso, duración, garantía e impacto de productos ficticios y justifican una compra con varios criterios."
+    },
+    {
+      "levelId": "emprender-con-costos",
+      "classNumber": 18,
+      "whyThisClass": "La comparación de consumos se transforma en producción: ahora el precio debe cubrir materiales y costos que existen aun sin vender. La clase incorpora margen y punto de equilibrio.",
+      "finalProduct": "Un escenario de precio y cantidad que cubre los costos y alcanza el resultado mínimo del caso.",
+      "optionalDemoMaterials": [
+        "Treinta fichas para el costo fijo.",
+        "Fichas de $2.500 por unidad.",
+        "Una recta numérica para marcar el punto de equilibrio."
+      ],
+      "careNote": "Es una simulación escolar sin ventas ni inversión real. Un proyecto con adolescentes requiere acompañamiento adulto, reglas institucionales, seguridad y cumplimiento normativo.",
+      "learningGoals": [
+        "Calcular costos, precio de venta y punto de equilibrio de un emprendimiento simple",
+        "Evaluar si una idea es sostenible"
+      ],
+      "theory": [
+        {
+          "title": "Costo fijo",
+          "explanation": "No cambia con la cantidad dentro del caso.",
+          "example": "$30.000 aunque se produzcan pocas unidades."
+        },
+        {
+          "title": "Costo variable",
+          "explanation": "Crece por cada unidad producida.",
+          "example": "$2.500 por cuaderno."
+        },
+        {
+          "title": "Punto de equilibrio",
+          "explanation": "Cantidad donde ingresos y costos son iguales.",
+          "example": "$30.000 ÷ ($5.000 − $2.500) = 12 unidades."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Ingreso por ventas",
+          "meaning": "Precio multiplicado por unidades vendidas."
+        },
+        {
+          "term": "Costo total",
+          "meaning": "Costo fijo más costos variables."
+        },
+        {
+          "term": "Margen",
+          "meaning": "Precio menos costo variable por unidad."
+        },
+        {
+          "term": "Punto de equilibrio",
+          "meaning": "Nivel que cubre todos los costos sin ganar ni perder."
+        }
+      ],
+      "teacherPrep": [
+        "Comprobar equilibrio en 12 unidades a $5.000.",
+        "Probar varias combinaciones válidas del simulador.",
+        "Separar producir de vender: el caso supone unidades vendidas.",
+        "Preparar ejemplos de costos no monetarios."
+      ],
+      "guidingQuestions": [
+        "¿Cuántas unidades hay que vender para que una idea deje de perder dinero?",
+        "¿Qué costo aparece aun con cero unidades?",
+        "¿Cuánto aporta cada unidad al costo fijo?",
+        "¿Cuándo el resultado pasa a ser positivo?",
+        "¿Qué no demuestra este cálculo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Restan solo el costo variable.",
+          "intervention": "Mantén visible la tarjeta de $30.000 en todas las cantidades."
+        },
+        {
+          "problem": "Confunden ingreso con ganancia.",
+          "intervention": "Escribe resultado = ingreso − costo total."
+        },
+        {
+          "problem": "Piensan que equilibrio ya es ganancia.",
+          "intervention": "Señala que en el equilibrio el resultado es exactamente cero."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Calcula ingreso y costo total.",
+        "Configura un escenario válido.",
+        "Obtiene 12 unidades de equilibrio.",
+        "Nombra al menos dos datos no incluidos."
+      ],
+      "differentiation": [
+        "Apoyo: calcular primero una unidad y luego multiplicar.",
+        "Parejas: una persona mueve controles y otra verifica cuentas.",
+        "Profundización: comparar el equilibrio con precios de $5.000 y $6.000."
+      ],
+      "extension": "Calcular qué precio permitiría cubrir los costos vendiendo solo 10 unidades.",
+      "exitTicket": [
+        "¿Qué costo no cambia?",
+        "¿Qué es el margen?",
+        "¿Qué ocurre en el punto de equilibrio?"
+      ],
+      "worksheet": {
+        "prediction": "Tener ventas significa / no significa automáticamente tener ganancia porque…",
+        "tableHeaders": [
+          "Precio",
+          "Unidades",
+          "Ingreso",
+          "Costo total",
+          "Resultado"
+        ],
+        "tableRows": [
+          [
+            "Escenario inicial",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Escenario válido",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Punto de equilibrio",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El proyecto cubre sus costos desde __________ unidades porque __________."
+      },
+      "launch": "Reciben una tarjeta que dice “vendimos $50.000” y discuten qué información falta para saber el resultado.",
+      "practice": "Ajustan precio y cantidad, observan margen, equilibrio y resultado.",
+      "practiceSupport": "Pide verbalizar cada fórmula antes de interpretar el color del resultado.",
+      "compare": "Comparan dos escenarios válidos y explican qué supuesto cambia.",
+      "compareSupport": "Evita elegir un ganador sin hablar de demanda, calidad, tiempo y posibilidad real de vender.",
+      "classTitle": "Prueba si una idea cubre sus costos",
+      "drivingQuestion": "¿Cuántas unidades hay que vender para que una idea deje de perder dinero?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Reciben una tarjeta que dice “vendimos $50.000” y discuten qué información falta para saber el resultado.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Ajustan precio y cantidad, observan margen, equilibrio y resultado.",
+          "teacher": "Pide verbalizar cada fórmula antes de interpretar el color del resultado."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Comparan dos escenarios válidos y explican qué supuesto cambia.",
+          "teacher": "Evita elegir un ganador sin hablar de demanda, calidad, tiempo y posibilidad real de vender."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Autonomía financiera",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Costos fijos y variables",
+        "Precio y margen",
+        "Punto de equilibrio"
+      ],
+      "skills": [
+        "Razonamiento matemático",
+        "Planificación"
+      ],
+      "studentActivity": "Calculan costos fijos y variables y ventas necesarias para cubrirlos en un emprendimiento ficticio; ajustan precio o costos y evalúan su viabilidad."
+    },
+    {
+      "levelId": "derechos-y-fraudes",
+      "classNumber": 19,
+      "whyThisClass": "Emprender también implica responsabilidades frente a quien compra. La clase cambia de perspectiva y enseña a ejercer derechos sin quedar expuesto a un segundo engaño durante el reclamo.",
+      "finalProduct": "Una secuencia de reclamo seguro con cuatro acciones y evidencia organizada.",
+      "optionalDemoMaterials": [
+        "Un comprobante y una publicación ficticios.",
+        "Una captura inventada del mensaje sospechoso.",
+        "Cuatro tarjetas: guardar, verificar, reclamar y pedir ayuda."
+      ],
+      "careNote": "No se muestran compras ni mensajes reales. La referencia de 10 días tiene excepciones y puede actualizarse; un caso real se verifica en la fuente oficial y, tratándose de menores, con acompañamiento adulto.",
+      "learningGoals": [
+        "Conocer los derechos de las personas consumidoras y los canales formales para reclamar",
+        "Reconocer fraudes que se presentan como ayuda para resolver un reclamo"
+      ],
+      "theory": [
+        {
+          "title": "Información y trato",
+          "explanation": "El proveedor debe informar de manera clara y responder por canales de atención.",
+          "example": "Descripción, precio, entrega y condiciones forman parte de la oferta."
+        },
+        {
+          "title": "Arrepentimiento",
+          "explanation": "En compras a distancia existe, con excepciones, un plazo legal para revocar la aceptación.",
+          "example": "La regla general argentina informa 10 días corridos y un botón visible."
+        },
+        {
+          "title": "Evidencia y canal",
+          "explanation": "El reclamo se fortalece con comprobantes y números de gestión.",
+          "example": "No se paga ni se comparte una clave desde un enlace recibido."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Proveedor",
+          "meaning": "Quien ofrece o vende el bien o servicio."
+        },
+        {
+          "term": "Reclamo",
+          "meaning": "Pedido formal de solución ante un problema."
+        },
+        {
+          "term": "Revocar",
+          "meaning": "Dejar sin efecto la aceptación cuando la norma lo permite."
+        },
+        {
+          "term": "Número de gestión",
+          "meaning": "Identificador que permite seguir el trámite."
+        }
+      ],
+      "teacherPrep": [
+        "Leer la página oficial vigente sobre derechos del consumidor.",
+        "Comprobar que el mensaje ficticio no incluya enlaces.",
+        "Conocer el canal institucional para acompañar un caso real.",
+        "No presentar el nivel como asesoramiento legal."
+      ],
+      "guidingQuestions": [
+        "¿Qué pasos nos protegen cuando una compra sale mal y alguien intenta apurarnos?",
+        "¿Qué evidencia guardarías?",
+        "¿Cómo entras al canal oficial sin usar el mensaje?",
+        "¿Qué número pedirías?",
+        "¿Qué señal muestra un posible fraude?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Quieren responder al remitente para discutir.",
+          "intervention": "Separa guardar evidencia de seguir interactuando con el mensaje."
+        },
+        {
+          "problem": "Creen que reclamar exige pagar.",
+          "intervention": "Muestra que el derecho no se habilita mediante un cargo enviado por mensaje."
+        },
+        {
+          "problem": "Toman los 10 días como regla sin excepciones.",
+          "intervention": "Nombra la regla general y la necesidad de verificar el caso en la fuente oficial."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Elige las cuatro acciones seguras.",
+        "Descarta pago y borrado de evidencia.",
+        "Explica para qué sirve el número de gestión.",
+        "Ordena guardar, verificar, reclamar y pedir ayuda."
+      ],
+      "differentiation": [
+        "Apoyo: ordenar las cuatro tarjetas físicamente.",
+        "Parejas: una persona propone y otra busca el riesgo evitado.",
+        "Profundización: redactar un reclamo breve con hecho, pedido y evidencia."
+      ],
+      "extension": "Escribir un mensaje de reclamo de cinco líneas sin compartir datos sensibles.",
+      "exitTicket": [
+        "¿Qué guardarías?",
+        "¿Cómo verificas el canal?",
+        "¿Qué no deberías pagar ni compartir?"
+      ],
+      "worksheet": {
+        "prediction": "Pagar la verificación hará / no hará más seguro el reclamo porque…",
+        "tableHeaders": [
+          "Paso",
+          "Acción",
+          "Evidencia",
+          "Riesgo evitado"
+        ],
+        "tableRows": [
+          [
+            "Guardar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Verificar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Reclamar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pedir ayuda",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi reclamo empieza por __________ y usa el canal __________."
+      },
+      "launch": "Leen el caso y separan el problema de compra del nuevo mensaje que intenta aprovecharlo.",
+      "practice": "Seleccionan las cuatro acciones seguras y ordenan la respuesta en la actividad.",
+      "practiceSupport": "Pregunta qué evidencia conserva y qué riesgo evita cada acción.",
+      "compare": "Revisan si la secuencia de otra pareja puede seguirse y demostrarse.",
+      "compareSupport": "Pide agregar fecha, canal y número de gestión cuando falte trazabilidad.",
+      "classTitle": "Reclama sin caer en otra trampa",
+      "drivingQuestion": "¿Qué pasos nos protegen cuando una compra sale mal y alguien intenta apurarnos?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Leen el caso y separan el problema de compra del nuevo mensaje que intenta aprovecharlo.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Seleccionan las cuatro acciones seguras y ordenan la respuesta en la actividad.",
+          "teacher": "Pregunta qué evidencia conserva y qué riesgo evita cada acción."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Revisan si la secuencia de otra pareja puede seguirse y demostrarse.",
+          "teacher": "Pide agregar fecha, canal y número de gestión cuando falte trazabilidad."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Autonomía financiera",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Derechos de las personas consumidoras",
+        "Canales formales de reclamo",
+        "Fraudes de falsa asistencia"
+      ],
+      "skills": [
+        "Comunicación efectiva",
+        "Seguridad digital"
+      ],
+      "studentActivity": "Identifican un derecho vulnerado, redactan un reclamo por un canal formal y detectan mensajes fraudulentos que ofrecen ayuda."
+    },
+    {
+      "levelId": "proyecto-financiero-personal",
+      "classNumber": 20,
+      "whyThisClass": "El cierre reúne las habilidades del trayecto en una decisión completa. El grupo construye un plan, lo pone a prueba ante un cambio y explica por qué revisar no significa fracasar.",
+      "finalProduct": "Un presupuesto ficticio que financia una meta, protege una reserva y responde a un imprevisto con una regla personal de decisión.",
+      "optionalDemoMaterials": [
+        "Ciento veinte fichas que representen $1.000.",
+        "Cuatro sobres: esenciales, meta, reserva y flexible.",
+        "Una tarjeta de imprevisto necesario de $15.000.",
+        "Una hoja de certificado simbólico por estudiante."
+      ],
+      "careNote": "Todo el caso es ficticio. No se piden ingresos, gastos, deudas ni metas personales. La certificación reconoce aprendizajes y no habilita para brindar asesoramiento financiero.",
+      "learningGoals": [
+        "Diseñar un plan financiero ficticio que integre presupuesto, ahorro, protección y metas",
+        "Ajustar el plan ante cambios de contexto"
+      ],
+      "theory": [
+        {
+          "title": "Plan integral",
+          "explanation": "Une prioridades, números, protección y seguimiento.",
+          "example": "El reparto total no supera el ingreso."
+        },
+        {
+          "title": "Revisión",
+          "explanation": "Compara lo previsto con lo ocurrido y ajusta sin perder el objetivo.",
+          "example": "Un imprevisto puede cambiar el aporte o el plazo."
+        },
+        {
+          "title": "Autonomía",
+          "explanation": "No significa decidir en soledad, sino usar información y saber cuándo consultar.",
+          "example": "Un canal oficial o una persona adulta también forman parte del plan."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Prioridad",
+          "meaning": "Lo que el plan protege primero."
+        },
+        {
+          "term": "Reserva",
+          "meaning": "Parte separada para responder a cambios."
+        },
+        {
+          "term": "Seguimiento",
+          "meaning": "Registro de lo previsto y lo real."
+        },
+        {
+          "term": "Ajuste",
+          "meaning": "Cambio razonado ante información nueva."
+        }
+      ],
+      "teacherPrep": [
+        "Probar un reparto válido de $120.000.",
+        "Comprobar $30.000 × 6 = $180.000.",
+        "Preparar la tarjeta de imprevisto sin dramatizar.",
+        "Definir cómo se entregará el reconocimiento de cierre."
+      ],
+      "guidingQuestions": [
+        "¿Cómo armamos un plan que avance hacia una meta y siga funcionando cuando algo cambia?",
+        "¿Qué parte no puede quedar sin cubrir?",
+        "¿Qué aporte cumple el plazo?",
+        "¿Para qué sirve la reserva?",
+        "¿Qué cambiarías y qué protegerías ante el imprevisto?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Asignan todo a la meta.",
+          "intervention": "Pregunta qué gasto necesario quedaría sin respuesta."
+        },
+        {
+          "problem": "Usan la reserva como gasto flexible.",
+          "intervention": "Vuelve a definir qué cambio inesperado busca cubrir."
+        },
+        {
+          "problem": "Creen que ajustar es incumplir.",
+          "intervention": "Muestra que registrar y revisar mantiene el plan conectado con la realidad."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Construye un reparto válido.",
+        "Relaciona $30.000 y seis meses.",
+        "Elige la respuesta segura al imprevisto.",
+        "Explica su regla final sin usar datos personales."
+      ],
+      "differentiation": [
+        "Apoyo: usar sobres y fichas de $5.000.",
+        "Parejas: una persona diseña y otra audita condiciones.",
+        "Profundización: crear una segunda respuesta válida si el ingreso baja $10.000."
+      ],
+      "extension": "Diseñar una revisión al tercer mes con meta, aporte acumulado, saldo y una decisión de ajuste.",
+      "exitTicket": [
+        "¿Qué cuatro partes tiene tu plan?",
+        "¿Qué harías si cambia un dato?",
+        "¿Cuándo pedirías información o ayuda?"
+      ],
+      "worksheet": {
+        "prediction": "Un buen plan debe / no debe cambiar cuando aparece información nueva porque…",
+        "tableHeaders": [
+          "Parte",
+          "Monto",
+          "Por qué la protejo",
+          "Cómo la reviso"
+        ],
+        "tableRows": [
+          [
+            "Esenciales",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Meta",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Reserva",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Flexible",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de decidir voy a __________. Ahora puedo __________ y sé pedir ayuda cuando __________."
+      },
+      "launch": "Recuperan una habilidad de cada etapa y la ubican en las cuatro partes del plan final.",
+      "practice": "Construyen el presupuesto, comprueban la meta y responden al imprevisto en la plataforma.",
+      "practiceSupport": "Audita condiciones con preguntas y evita entregar un reparto único como receta.",
+      "compare": "Presentan el plan en un minuto y reciben una pregunta de revisión de otra pareja.",
+      "compareSupport": "Pide reconocer una fortaleza, un límite y una próxima revisión.",
+      "classTitle": "Diseña un plan que pueda cambiar",
+      "drivingQuestion": "¿Cómo armamos un plan que avance hacia una meta y siga funcionando cuando algo cambia?",
+      "materials": [
+        "Una computadora o tablet con acceso a MoneDHas por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, cuentas y conclusiones.",
+        "Lápiz y calculadora simple; también puede usarse la calculadora del dispositivo.",
+        "Pizarra para reunir estrategias sin pedir datos económicos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el problema",
+          "students": "Recuperan una habilidad de cada etapa y la ubican en las cuatro partes del plan final.",
+          "teacher": "Presenta la situación ficticia y recibe respuestas iniciales sin marcar una como correcta todavía."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican un ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Explica solo los conceptos necesarios para actuar. Evita pedir montos o situaciones familiares reales."
+        },
+        {
+          "time": "11–25 min",
+          "minutes": 14,
+          "title": "Probar en la plataforma",
+          "students": "Construyen el presupuesto, comprueban la meta y responden al imprevisto en la plataforma.",
+          "teacher": "Audita condiciones con preguntas y evita entregar un reparto único como receta."
+        },
+        {
+          "time": "25–32 min",
+          "minutes": 7,
+          "title": "Tomar una decisión",
+          "students": "Completan la pregunta de comprensión y justifican la elección con un dato de la actividad.",
+          "teacher": "Pide usar la estructura: elijo…, porque el dato… muestra…"
+        },
+        {
+          "time": "32–37 min",
+          "minutes": 5,
+          "title": "Comparar y mejorar",
+          "students": "Presentan el plan en un minuto y reciben una pregunta de revisión de otra pareja.",
+          "teacher": "Pide reconocer una fortaleza, un límite y una próxima revisión."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la idea final del nivel.",
+          "teacher": "Recupera una habilidad útil para la próxima clase y comprueba que nadie deje una situación de cuidado sin acompañamiento."
+        }
+      ],
+      "sourceCourse": "MoneDHas",
+      "sourceModule": "Autonomía financiera",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Proyecto financiero integral",
+        "Revisión y ajuste de un plan"
+      ],
+      "skills": [
+        "Planificación",
+        "Toma de decisiones",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Integran presupuesto, metas, reserva y protección en un plan ficticio, reciben un imprevisto y ajustan el plan explicando sus decisiones."
+    }
+  ]
+}

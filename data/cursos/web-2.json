@@ -1,0 +1,2221 @@
+{
+  "id": "web-2",
+  "name": "Web Basics 2",
+  "levelTitle": "Páginas Dinámicas e Interactividad",
+  "theme": "office-teacher-site",
+  "purpose": "Organizar layouts con CSS Grid, dar los primeros pasos en JavaScript y trabajar en equipo con Git. El nivel conecta estructura, diseño y comportamiento en páginas interactivas.",
+  "outcome": "Layouts con Grid, programas con variables, condicionales y funciones, una historia interactiva con eventos y un repositorio con historial claro. Según los proyectos opcionales, una página integradora con Grid y JavaScript.",
+  "learningGoals": [
+    "Organizar layouts con columnas, filas, alineación y áreas de CSS Grid.",
+    "Programar con variables, condicionales y funciones con parámetros.",
+    "Modificar texto e imágenes mediante eventos y operaciones sobre el DOM.",
+    "Gestionar versiones con Git, compartir cambios y documentar entregas en equipo."
+  ],
+  "stageLabel": "Curso",
+  "stages": [
+    "REPASO: HTML Y CSS",
+    "DISEÑOS CON GRID",
+    "PRIMEROS PASOS EN JAVASCRIPT",
+    "JAVASCRIPT: EVENTOS E INTERACCIÓN",
+    "PROYECTO PÁGINA CON GRID Y JS",
+    "GIT BÁSICO Y TRABAJO EN EQUIPO"
+  ],
+  "boundaries": [
+    0,
+    4,
+    8,
+    13,
+    17,
+    21,
+    26
+  ],
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "Elementos y estructura",
+      "sourceCourse": "REPASO: HTML Y CSS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Elementos semánticos: header, main, footer, section y article.",
+        "La relación padre–hijo: contenedor e ítems."
+      ],
+      "skills": [
+        "HTML semántico"
+      ],
+      "finalProduct": "Revisan etiquetas semánticas, distinguen su función de la de div y representan las relaciones padre-hijo en un árbol de HTML como base para Grid y el DOM.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Identificar los elementos semánticos header, main, footer, section y article",
+        "Reconocer la relación padre-hijo entre un contenedor y sus ítems"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué elemento es el padre y cuáles son sus hijos directos en esta estructura?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página de repaso que relaciona estructura semántica, selectores, cajas, imágenes y enlaces."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "Id y class",
+      "sourceCourse": "REPASO: HTML Y CSS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "El atributo class: para agrupar elementos con un mismo estilo o comportamiento.",
+        "El atributo id: identificador único por página.",
+        "Diferencias clave: class reutilizable, id irrepetible."
+      ],
+      "skills": [
+        "HTML",
+        "CSS"
+      ],
+      "finalProduct": "Deciden cuándo usar class o id, corrigen identificadores repetidos y relacionan los selectores .clase y #id con su uso posterior en JavaScript.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Diferenciar el atributo class del atributo id",
+        "Aplicar class e id según su caso de uso (reutilizable vs. único)"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Necesitas identificar un único elemento o agrupar varios para compartir estilos?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página de repaso que relaciona estructura semántica, selectores, cajas, imágenes y enlaces."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "CSS esencial",
+      "sourceCourse": "REPASO: HTML Y CSS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Selector de clase (.clase) y selector de id (#id).",
+        "Propiedad display: block e inline",
+        "Modelo de caja: contenido, padding, border y margin."
+      ],
+      "skills": [
+        "CSS",
+        "Selectores CSS",
+        "Modelo de caja"
+      ],
+      "finalProduct": "Repasan selectores, display y las capas del modelo de caja y comprueban en el inspector las diferencias entre bloque, línea, padding y margin.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar selectores de clase y de id en CSS",
+        "Diferenciar el comportamiento de display: block y display: inline",
+        "Repasar los componentes del modelo de caja (contenido, padding, border, margin)"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué muestra el inspector sobre el espacio interno y externo de esta caja?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página de repaso que relaciona estructura semántica, selectores, cajas, imágenes y enlaces."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "Imágenes y enlaces",
+      "sourceCourse": "REPASO: HTML Y CSS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Etiqueta img: atributos src y alt.",
+        "Etiqueta a: atributos href y target"
+      ],
+      "skills": [
+        "HTML",
+        "Navegación web"
+      ],
+      "finalProduct": "Revisan img, src y alt y crean enlaces internos y externos con textos descriptivos, distinguiendo entre cargar un recurso y navegar a otra ubicación.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar la etiqueta img con sus atributos src y alt",
+        "Aplicar la etiqueta a con sus atributos href y target"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿En qué caso usarías src y en cuál href?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página de repaso que relaciona estructura semántica, selectores, cajas, imágenes y enlaces."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "Layouts",
+      "sourceCourse": "DISEÑOS CON GRID",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Concepto de layout: separación entre estructura (HTML) y organización visual (CSS)",
+        "Etiquetas semánticas: header, main, footer, section",
+        "Elemento article: independencia semántica y cuándo utilizarlo",
+        "Relación padre–hijo entre section y article como patrón base para layouts",
+        "Flujo normal de elementos de bloque: comportamiento por defecto y limitaciones",
+        "Introducción conceptual a CSS Grid como sistema bidimensional",
+        "Análisis previo del layout: wireframing básico e identificación de zonas"
+      ],
+      "skills": [
+        "CSS Grid",
+        "Wireframing",
+        "HTML semántico"
+      ],
+      "finalProduct": "Organizan contenidos con section y article e identifican las zonas de un layout mediante un wireframe antes de comenzar a distribuirlas con CSS.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Diferenciar la estructura (HTML) de la organización visual (CSS) de una página",
+        "Reconocer cuándo utilizar el elemento article según su independencia semántica",
+        "Identificar el flujo normal de los elementos de bloque y sus limitaciones",
+        "Reconocer CSS Grid como sistema bidimensional de maquetación"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué contenido tiene sentido independiente como article y qué zona ocupa en el wireframe?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un layout organizado con columnas, filas, alineación y áreas de CSS Grid."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "Introducción a CSS Grid",
+      "sourceCourse": "DISEÑOS CON GRID",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Activación de Grid con display: grid y su efecto sobre los hijos directos",
+        "Definición de columnas con grid-template-columns: valores en px, % y fr",
+        "La unidad fr: qué significa y por qué es preferible a px y %",
+        "Columnas con proporciones distintas para crear jerarquía visual",
+        "Definición de filas con grid-template-rows y el valor auto",
+        "Espacio entre celdas con gap",
+        "Resumen: todas las propiedades se aplican al contenedor, no a los ítems"
+      ],
+      "skills": [
+        "Grid"
+      ],
+      "finalProduct": "Activan display: grid y definen columnas, filas y gap, comparando px, porcentajes, fr y alturas auto desde las propiedades del contenedor.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Activar Grid en un contenedor con display: grid",
+        "Definir columnas con grid-template-columns usando distintas unidades",
+        "Aplicar la unidad fr para crear proporciones flexibles entre columnas",
+        "Definir filas con grid-template-rows y aplicar espacio entre celdas con gap"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambia al repartir las columnas con fr en lugar de fijarlas con píxeles?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un layout organizado con columnas, filas, alineación y áreas de CSS Grid."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Justificación y alineación",
+      "sourceCourse": "DISEÑOS CON GRID",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Los ejes en Grid: eje horizontal (justify) y eje vertical (align)",
+        "justify-items: alineación horizontal de todos los ítems dentro de sus celdas",
+        "align-items: alineación vertical de todos los ítems dentro de sus celdas",
+        "Valores comunes: start, end, center"
+      ],
+      "skills": [
+        "CSS Grid",
+        "Layout responsivo"
+      ],
+      "finalProduct": "Construyen un nav con Grid y comparan start, center y end en justify-items y align-items para alinear el contenido horizontal y verticalmente.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Diferenciar el eje de justificación del eje de alineación en Grid",
+        "Aplicar justify-items y align-items para posicionar los ítems dentro de sus celdas"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué propiedad controla cada eje y sobre qué elemento debes aplicarla?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un layout organizado con columnas, filas, alineación y áreas de CSS Grid."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "Áreas con Grid",
+      "sourceCourse": "DISEÑOS CON GRID",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "grid-template-areas: propiedad del contenedor. Define un mapa visual de la cuadrícula usando nombres de área entre comillas. Cada fila es una cadena de texto; cada palabra es una celda.",
+        "grid-area: propiedad del ítem. Asigna un elemento al área nombrada. El nombre debe coincidir exactamente."
+      ],
+      "skills": [
+        "CSS Grid"
+      ],
+      "finalProduct": "Nombran zonas con grid-template-areas, asignan elementos con grid-area y completan el layout del Diario de Noticias integrando columnas, gap y alineación.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Identificar el propósito de grid-template-areas como herramienta para nombrar y distribuir zonas en una cuadrícula.",
+        "Aplicar la propiedad grid-area a elementos HTML para asignarlos a zonas específicas de la cuadrícula.",
+        "Construir un layout con áreas nombradas en su proyecto Diario de Noticias."
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Cada nombre del mapa de áreas coincide con el grid-area del elemento correspondiente?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un layout organizado con columnas, filas, alineación y áreas de CSS Grid."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "Lenguajes y algoritmos",
+      "sourceCourse": "PRIMEROS PASOS EN JAVASCRIPT",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Concepto de algoritmo y su aplicación en la vida cotidiana",
+        "Diferencia entre maquetar y programar",
+        "Lenguajes de marcado (HTML), de estilos (CSS) y de programación",
+        "Relación entre algoritmos, lenguajes y computadoras",
+        "Introducción al código binario (conceptual)"
+      ],
+      "skills": [
+        "Pensamiento algorítmico",
+        "Lógica de programación"
+      ],
+      "finalProduct": "Descomponen problemas cotidianos en algoritmos y distinguen los lenguajes de estructura y estilos de los lenguajes de programación como JavaScript.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Definir qué es un algoritmo y reconocer ejemplos en la vida cotidiana",
+        "Diferenciar maquetar de programar",
+        "Distinguir lenguajes de marcado, de estilos y de programación"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿La secuencia de instrucciones es suficientemente precisa para resolver el problema?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un programa explicado con variables, condicionales y funciones con parámetros."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "Introducción a JavaScript",
+      "sourceCourse": "PRIMEROS PASOS EN JAVASCRIPT",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Las tres capas de la web: HTML, CSS y JavaScript",
+        "El archivo script.js y la extensión .js",
+        "La etiqueta <script src=\"\"> y su ubicación al final del <body>",
+        "Ejecución del código línea por línea",
+        "La instrucción alert(): sintaxis y uso básico",
+        "Encadenamiento de alert() como algoritmo"
+      ],
+      "skills": [
+        "JavaScript",
+        "Sintaxis de programación"
+      ],
+      "finalProduct": "Vinculan un archivo JavaScript al HTML, revisan el orden de carga y ejecutan una secuencia de alert() para conectar algoritmos con comportamiento en el navegador.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer las tres capas de la web (HTML, CSS, JavaScript) y su función",
+        "Vincular un archivo JavaScript externo a un documento HTML",
+        "Aplicar la instrucción alert() para mostrar mensajes al usuario",
+        "Comprender la ejecución del código JavaScript línea por línea"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿El archivo JavaScript se carga y las instrucciones se ejecutan en el orden esperado?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un programa explicado con variables, condicionales y funciones con parámetros."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Variables",
+      "sourceCourse": "PRIMEROS PASOS EN JAVASCRIPT",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Concepto de variable como contenedor de datos",
+        "Sintaxis para declarar variables con let",
+        "Tipos de datos básicos: string y number",
+        "Reglas para nombrar variables (camelCase)",
+        "Reasignación de valores",
+        "Operaciones matemáticas con variables numéricas",
+        "Uso de variables en alert() y concatenación con el operador"
+      ],
+      "skills": [
+        "JavaScript",
+        "Variables y tipos de datos"
+      ],
+      "finalProduct": "Declaran variables con let, distinguen textos y números, actualizan valores y combinan operaciones y concatenación para mostrar mensajes con alert().",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Definir qué es una variable y su función como contenedor de datos",
+        "Declarar variables utilizando let",
+        "Diferenciar los tipos de datos string y number",
+        "Aplicar operaciones matemáticas y concatenación con variables"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿El valor que guardaste es un número o un texto y cómo afecta la operación?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un programa explicado con variables, condicionales y funciones con parámetros."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Condicionales",
+      "sourceCourse": "PRIMEROS PASOS EN JAVASCRIPT",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Qué es un condicional y cómo funciona la bifurcación de caminos",
+        "Estructura if: sintaxis, paréntesis y llaves",
+        "Operador de comparación == y su diferencia con el operador de asignación =",
+        "Operadores de comparación: ==, !=, >, <, >=, <=",
+        "Estructura if / else: bloques excluyentes",
+        "Estructura if / else if / else: evaluación secuencial de condiciones",
+        "El orden de las condiciones y su impacto en el resultado"
+      ],
+      "skills": [
+        "JavaScript",
+        "Lógica condicional"
+      ],
+      "finalProduct": "Programan decisiones con if, else if y else usando variables de vidas o puntaje y distinguen la asignación de la comparación por igualdad.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Explicar qué es un condicional y cómo bifurca el flujo de un programa",
+        "Aplicar la estructura if y diferenciar el operador == del operador =",
+        "Aplicar las estructuras if/else e if/else if/else",
+        "Reconocer cómo el orden de las condiciones afecta el resultado"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Estás asignando un valor o comparándolo y qué rama debe ejecutarse?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un programa explicado con variables, condicionales y funciones con parámetros."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Funciones",
+      "sourceCourse": "PRIMEROS PASOS EN JAVASCRIPT",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "El problema de repetir código sin funciones",
+        "Qué es una función: bloque de código con nombre y propósito",
+        "Definición con function, nombre y llaves; llamada con nombreFuncion()",
+        "Diferencia entre definir y ejecutar una función",
+        "Parámetros: qué son, cómo se definen y cómo se usan",
+        "Combinación de funciones y condicionales",
+        "Buenas prácticas: nombres descriptivos y funciones con un solo propósito"
+      ],
+      "skills": [
+        "JavaScript",
+        "Funciones"
+      ],
+      "finalProduct": "Agrupan instrucciones en funciones, distinguen definir de ejecutar e incorporan parámetros y condicionales para reutilizar la lógica con distintos datos.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer el problema de repetir código sin funciones",
+        "Definir una función utilizando function y ejecutarla mediante su nombre",
+        "Aplicar parámetros en la definición y el llamado de una función",
+        "Combinar funciones con condicionales dentro de un mismo programa"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Dónde llamas a la función y qué parámetro cambia su resultado?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un programa explicado con variables, condicionales y funciones con parámetros."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "Eventos y respuesta a la interacción",
+      "sourceCourse": "JAVASCRIPT: EVENTOS E INTERACCIÓN",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Limitación del código secuencial: se ejecuta solo al cargar la página",
+        "Qué es el DOM y cómo el navegador traduce el HTML a una estructura en árbol",
+        "Nodos, padres, hijos y hermanos en el árbol DOM",
+        "querySelector: búsqueda de elementos por clase con la sintaxis .nombreClase",
+        "Qué es un evento: una acción del usuario que JavaScript puede detectar",
+        "addEventListener: sintaxis, tipo de evento y bloque de respuesta",
+        "Múltiples botones con eventos independientes"
+      ],
+      "skills": [
+        "DOM",
+        "JavaScript",
+        "Interactividad"
+      ],
+      "finalProduct": "Asocian funciones a eventos con addEventListener para que las acciones del usuario desencadenen respuestas dinámicas en la página.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Explicar la limitación del código que solo se ejecuta al cargar la página",
+        "Reconocer qué es el DOM y cómo el navegador traduce el HTML en una estructura de árbol",
+        "Aplicar querySelector para seleccionar elementos por clase",
+        "Aplicar addEventListener para responder a eventos del usuario"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué evento escucha tu código y qué función ejecuta cuando ocurre?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una historia interactiva que modifica texto e imágenes con eventos y operaciones sobre el DOM."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "Modificar contenido de la página",
+      "sourceCourse": "JAVASCRIPT: EVENTOS E INTERACCIÓN",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Limitación de alert(): reacciona pero no cambia la página",
+        "querySelector para seleccionar el elemento que contiene el texto",
+        "Guardar el resultado de querySelector en una variable para reutilizarlo",
+        "textContent: qué es y cómo reemplaza el texto visible de un elemento",
+        "El patrón completo: variable → textContent → addEventListener",
+        "Variable numérica para guardar estado y textContent para mostrarlo en pantalla"
+      ],
+      "skills": [
+        "DOM",
+        "JavaScript"
+      ],
+      "finalProduct": "Seleccionan elementos con querySelector, guardan sus referencias en variables y modifican textContent mediante eventos y cambios de estado.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer la limitación de alert() para modificar el contenido de una página",
+        "Guardar el resultado de querySelector en una variable para reutilizarlo",
+        "Aplicar textContent para reemplazar el texto visible de un elemento",
+        "Combinar variable, textContent y addEventListener en un mismo patrón"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué variable cambia y cómo refleja textContent ese nuevo estado?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una historia interactiva que modifica texto e imágenes con eventos y operaciones sobre el DOM."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Modificar imágenes de la página",
+      "sourceCourse": "JAVASCRIPT: EVENTOS E INTERACCIÓN",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Las imágenes como elementos del DOM con atributos modificables",
+        "El atributo src y su rol en la carga de la imagen",
+        "Cambiar src directamente desde JavaScript y guardar la nueva ruta en una variable",
+        "El atributo alt y por qué actualizarlo al cambiar la imagen",
+        "Encapsular el cambio en una función y conectarla a un evento sin paréntesis",
+        "El patrón completo: querySelector → variable → función → addEventListener"
+      ],
+      "skills": [
+        "DOM",
+        "JavaScript"
+      ],
+      "finalProduct": "Cambian el atributo src de imágenes desde JavaScript y combinan selectores, variables, funciones y eventos para actualizar lo que se muestra sin recargar.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer las imágenes como elementos del DOM con atributos modificables",
+        "Modificar el atributo src de una imagen desde JavaScript",
+        "Actualizar el atributo alt al cambiar una imagen",
+        "Encapsular el cambio de imagen en una función conectada a un evento"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué elemento seleccionaste y qué valor debe recibir su atributo src?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una historia interactiva que modifica texto e imágenes con eventos y operaciones sobre el DOM."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "Proyecto: Historia Incompleta",
+      "sourceCourse": "JAVASCRIPT: EVENTOS E INTERACCIÓN",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Integración de querySelector, textContent, .src, .alt, funciones y addEventListener",
+        "Construcción de una historia interactiva donde el usuario toma decisiones mediante clics",
+        "Cambio dinámico de textos e imágenes en respuesta a eventos del usuario",
+        "Aplicación del patrón completo aprendido en el curso en un proyecto de autor",
+        "Entrega evaluable con devolución docente"
+      ],
+      "skills": [
+        "DOM",
+        "JavaScript",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Completan una historia con palabras pedidas mediante prompt(), localizan espacios span por su id e insertan las respuestas con textContent para crear una versión personal.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Integrar querySelector, textContent, funciones y addEventListener en un mismo proyecto",
+        "Construir una historia interactiva donde el usuario toma decisiones mediante clics",
+        "Aplicar cambios dinámicos de texto e imagen en respuesta a eventos del usuario"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Cómo conectas cada respuesta del usuario con el espacio correcto de la historia?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una historia interactiva que modifica texto e imágenes con eventos y operaciones sobre el DOM."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Presentación del proyecto",
+      "sourceCourse": "PROYECTO PÁGINA CON GRID Y JS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Estructura HTML (header, section, footer).",
+        "Elementos semánticos.",
+        "class e id."
+      ],
+      "skills": [
+        "HTML semántico",
+        "Planificación de proyectos"
+      ],
+      "finalProduct": "Definen la temática común de la landing y construyen su HTML con header, sección principal, sección destacada, galería y footer.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer los bloques estructurales de una página web y traducirlos a HTML semántico.",
+        "Elegir una temática de proyecto y planificarla a partir de referencias reales."
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿La estructura HTML contiene las secciones que luego recibirán Grid e interactividad?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página que integra HTML, CSS Grid y JavaScript, con pruebas de interacción y entrega final."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "Estilos y Grid",
+      "sourceCourse": "PROYECTO PÁGINA CON GRID Y JS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "CSS esencial (tipografía, color, padding).",
+        "display: grid.",
+        "grid-template-columns.",
+        "Alineación y justificación."
+      ],
+      "skills": [
+        "CSS",
+        "CSS Grid"
+      ],
+      "finalProduct": "Aplican estilos al body, header y sección principal y organizan la sección destacada en dos columnas y la galería en columnas iguales con Grid.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar CSS esencial para darle una base visual a la estructura HTML.",
+        "Organizar el layout de la página usando CSS Grid."
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Las columnas y el gap distribuyen correctamente la imagen, los textos y la galería?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página que integra HTML, CSS Grid y JavaScript, con pruebas de interacción y entrega final."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "JavaScript: Interactivdad",
+      "sourceCourse": "PROYECTO PÁGINA CON GRID Y JS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "querySelector.",
+        "Variables.",
+        "Funciones.",
+        "addEventListener.",
+        "textContent, .src, .alt."
+      ],
+      "skills": [
+        "JavaScript",
+        "DOM"
+      ],
+      "finalProduct": "Programan botones de categoría que cambian imagen, alt y textos de la sección destacada con querySelector, funciones y addEventListener.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Incorporar la primera interactividad a la página usando JavaScript.",
+        "Aplicar el patrón querySelector ? variable ? función ? addEventListener."
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Cada botón actualiza tanto la imagen como su descripción y los textos correspondientes?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página que integra HTML, CSS Grid y JavaScript, con pruebas de interacción y entrega final."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 21,
+      "classTitle": "Condicionales y entrega final",
+      "sourceCourse": "PROYECTO PÁGINA CON GRID Y JS",
+      "sourceModule": "",
+      "condition": "Opcional",
+      "sourceContents": [
+        "f / else if / else.",
+        "Operadores de comparación.",
+        "Revisión y entrega del proyecto."
+      ],
+      "skills": [
+        "JavaScript",
+        "Lógica condicional",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Agregan un contador de me gusta con mensajes según if, else if y else y revisan contenido, errores de consola y coherencia visual antes de entregar.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar condicionales para que el programa tome decisiones según los datos.",
+        "Cerrar, revisar y presentar el proyecto terminado."
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿El mensaje cambia correctamente en cada rango del contador de me gusta?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Una página que integra HTML, CSS Grid y JavaScript, con pruebas de interacción y entrega final."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 22,
+      "classTitle": "Control de versiones y trabajo colaborativo",
+      "sourceCourse": "GIT BÁSICO Y TRABAJO EN EQUIPO",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "La crisis de colaboración: edición simultánea y pérdida de datos",
+        "La bitácora de cambios: el concepto de registro (quién, qué, cuándo y por qué)",
+        "Anatomía de una versión: la versión como snapshot del estado del proyecto",
+        "Flujo de trabajo profesional: el repositorio como historial de decisiones",
+        "Diferencia entre Git (local/motor) y GitHub (nube/plataforma)"
+      ],
+      "skills": [
+        "Git",
+        "Control de versiones"
+      ],
+      "finalProduct": "Analizan problemas del trabajo grupal, reconocen Git como historial de cambios y distinguen su función de la de GitHub antes de usar comandos.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Reconocer los problemas de colaborar en un proyecto sin control de versiones",
+        "Explicar el concepto de versión como una fotografía del estado del proyecto",
+        "Diferenciar Git (motor local) de GitHub (plataforma en la nube)"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué problema del trabajo en equipo resuelve un historial de cambios?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un repositorio con historial claro, cambios compartidos y documentación de la entrega."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 23,
+      "classTitle": "Crear y guardar cambios",
+      "sourceCourse": "GIT BÁSICO Y TRABAJO EN EQUIPO",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "git init: transformar una carpeta en un repositorio y la carpeta oculta .git",
+        "git status: herramienta de revisión permanente para evitar errores",
+        "El Área de Preparación (Staging): git add como filtro de calidad",
+        "git commit -m \"\": sellar la historia con un mensaje descriptivo",
+        "Semántica de commit: escribir mensajes que expliquen el qué y el por qué"
+      ],
+      "skills": [
+        "Git",
+        "Control de versiones"
+      ],
+      "finalProduct": "Inicializan un repositorio, seleccionan cambios en el staging area y crean su primer commit con un mensaje que describe lo realizado.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar git init para convertir una carpeta en un repositorio",
+        "Aplicar git status para revisar el estado del repositorio",
+        "Aplicar git add y git commit para guardar cambios con un mensaje descriptivo",
+        "Redactar mensajes de commit claros que expliquen el qué y el por qué"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambios vas a incluir en el commit y cómo los describe tu mensaje?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un repositorio con historial claro, cambios compartidos y documentación de la entrega."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 24,
+      "classTitle": "Revisar historial y versiones",
+      "sourceCourse": "GIT BÁSICO Y TRABAJO EN EQUIPO",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Visualización del historial: git log (detalle) vs. git log --oneline (vista resumida)",
+        "El Hash: código alfanumérico único que identifica un commit",
+        "Comparación de estados con git diff: líneas agregadas (+) y eliminadas (-)",
+        "Introducción conceptual a viajar a versiones anteriores sin borrar el presente"
+      ],
+      "skills": [
+        "Git",
+        "Control de versiones"
+      ],
+      "finalProduct": "Consultan el historial y los hashes para identificar versiones y usan git diff para revisar diferencias antes de registrar nuevos cambios.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Aplicar git log para visualizar el historial de commits",
+        "Identificar el hash como código único que identifica un commit",
+        "Aplicar git diff para comparar cambios entre estados del proyecto"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Qué muestra git diff y qué commit permite localizar la versión que buscas?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un repositorio con historial claro, cambios compartidos y documentación de la entrega."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 25,
+      "classTitle": "Repositorios remotos y trabajo compartido",
+      "sourceCourse": "GIT BÁSICO Y TRABAJO EN EQUIPO",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "El concepto de remoto: el 'punto de verdad' del equipo en la nube",
+        "Identidad del remoto: origin como nombre estándar para la conexión principal",
+        "La rama main: columna vertebral del proyecto (estado estable)",
+        "git push: enviar cambios locales al servidor",
+        "git pull: traer cambios del servidor; regla 'Pull antes de Push'",
+        "Prevención de conflictos: comunicación humana + herramienta técnica"
+      ],
+      "skills": [
+        "Git",
+        "Trabajo colaborativo"
+      ],
+      "finalProduct": "Conectan el repositorio local con GitHub mediante un remoto, realizan el primer push e incorporan el hábito de hacer pull antes de compartir cambios.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Explicar el concepto de repositorio remoto como punto de verdad del equipo",
+        "Aplicar git push y git pull para sincronizar cambios con el repositorio remoto",
+        "Reconocer la regla \"Pull antes de Push\" para prevenir conflictos"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Tu repositorio local tiene los cambios remotos antes de realizar el push?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un repositorio con historial claro, cambios compartidos y documentación de la entrega."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    },
+    {
+      "classNumber": 26,
+      "classTitle": "Entrega versionada del proyecto",
+      "sourceCourse": "GIT BÁSICO Y TRABAJO EN EQUIPO",
+      "sourceModule": "",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Iteración vs. Commit: diferencia entre una 'foto' y un 'capítulo' de desarrollo",
+        "Planificación de versiones: Versión 1 (Estructura) y Versión 2 (Estilo/Contenido)",
+        "Higiene del repositorio: limpieza de archivos innecesarios y uso de README.md",
+        "Auditoría final: git log --oneline como herramienta de autoevaluación"
+      ],
+      "skills": [
+        "Git",
+        "Control de versiones",
+        "Documentación de proceso"
+      ],
+      "finalProduct": "Entregan en GitHub un repositorio con dos estados claros del proyecto y revisan que el historial comunique los cambios de forma ordenada.",
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Carpeta de proyecto y espacio para un portafolio de código, capturas y registros de pruebas.",
+        "Git y acceso institucional a GitHub y Pages para los tramos de versiones y publicación.",
+        "Recursos de Bootstrap y un tablero de tareas como Trello para los tramos correspondientes.",
+        "Herramientas de revisión de accesibilidad, consola del navegador y pruebas manuales de teclado.",
+        "Acceso docente a herramientas de IA generativa para los contenidos que requieren generación y revisión asistidas."
+      ],
+      "learningGoals": [
+        "Diferenciar una iteración de un commit dentro del proceso de desarrollo",
+        "Planificar versiones del proyecto separando estructura y estilo/contenido",
+        "Aplicar buenas prácticas de higiene del repositorio (limpieza de archivos, README.md)",
+        "Auditar el historial final del proyecto con git log --oneline"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Comprobar el editor, el navegador, las rutas de recursos y el guardado del proyecto antes de comenzar.",
+        "Preparar ejemplos mínimos y criterios de revisión de estructura, estilos, interacción y accesibilidad.",
+        "Acordar roles de trabajo y un portafolio que conserve versiones, pruebas y decisiones.",
+        "Definir los proyectos opcionales y los repasos según los conocimientos previos del grupo."
+      ],
+      "guidingQuestions": [
+        "¿Otra persona puede reconstruir la evolución del proyecto leyendo tus commits?",
+        "¿Qué necesita el usuario y cómo se demuestra que la página responde a esa necesidad?",
+        "¿Qué prueba permite localizar el error y comprobar la mejora?",
+        "¿Se puede recorrer y utilizar la página con el teclado?",
+        "¿Qué cambiaste respecto de la propuesta de IA y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "No se cargan estilos, imágenes o scripts.",
+          "intervention": "Revisar rutas relativas, nombres de archivos, mayúsculas y los mensajes del navegador antes de cambiar el código."
+        },
+        {
+          "problem": "El layout no responde como se esperaba.",
+          "intervention": "Distinguir contenedor e ítems y comprobar a qué elemento se aplica cada propiedad de Grid o Bootstrap."
+        },
+        {
+          "problem": "La interacción no modifica la página.",
+          "intervention": "Revisar el selector, el elemento encontrado, el evento y la función. Probar una acción a la vez con la consola."
+        },
+        {
+          "problem": "El diseño dificulta la lectura o la navegación.",
+          "intervention": "Revisar semántica, jerarquía, contraste, etiquetas de formularios y foco visible; comprobar con teclado y herramientas de diagnóstico."
+        },
+        {
+          "problem": "Se acepta contenido generado sin verificarlo.",
+          "intervention": "Separar lo que debe verificarse, editarse o descartarse y documentar las decisiones humanas."
+        },
+        {
+          "problem": "El equipo pierde cambios o no sabe qué versión entregar.",
+          "intervention": "Revisar estado e historial de Git, comunicar las tareas y sincronizar antes de compartir cambios."
+        }
+      ],
+      "evidence": [
+        "Un repositorio con historial claro, cambios compartidos y documentación de la entrega."
+      ],
+      "differentiation": [
+        "Ofrecer estructuras incompletas, ejemplos mínimos y diagramas para quienes necesitan apoyo.",
+        "Alternar roles de desarrollo y revisión; permitir explicar una solución antes de implementarla.",
+        "Usar los repasos opcionales de HTML, CSS y Git cuando el grupo necesite recuperar fundamentos.",
+        "Profundizar con proyectos opcionales y pruebas en distintos tamaños de pantalla y modos de navegación."
+      ],
+      "extension": "Adaptar el sitio a otro público, justificar las decisiones y documentar pruebas de funcionamiento y accesibilidad.",
+      "careNote": "Usar datos ficticios en formularios y demos, recursos con autorización de uso y cuentas acordadas con la institución. Revisar qué se publica en sitios y repositorios; no incluir contraseñas, claves ni datos personales. Verificar contenidos de IA y mantener el criterio humano en la entrega."
+    }
+  ],
+  "program": {
+    "id": "web",
+    "name": "Web Basics",
+    "levels": [
+      {
+        "id": "web-1",
+        "label": "Web Basics 1",
+        "title": "Fundamentos, Estructura y Diseño"
+      },
+      {
+        "id": "web-2",
+        "label": "Web Basics 2",
+        "title": "Páginas Dinámicas e Interactividad"
+      },
+      {
+        "id": "web-3",
+        "label": "Web Basics 3",
+        "title": "Lógica Avanzada"
+      },
+      {
+        "id": "herramientas-del-desarrollador",
+        "label": "Herramientas del Desarrollador",
+        "title": "",
+        "alternative": true
+      }
+    ]
+  },
+  "summary": "26 clases en 6 cursos: 18 obligatorias y 8 complementarias. Incluye un repaso opcional de HTML y CSS para recuperar fundamentos. El certificado detalla los cursos completados al 100% en la plataforma."
+}

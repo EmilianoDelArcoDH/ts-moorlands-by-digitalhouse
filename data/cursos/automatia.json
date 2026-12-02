@@ -1,0 +1,800 @@
+{
+  "id": "automatia",
+  "name": "AutomatIA",
+  "theme": "auto-teacher-site",
+  "purpose": "Aprender a transformar tareas repetitivas en flujos y agentes con entradas, reglas, acciones y límites claros. El recorrido prioriza pruebas, supervisión y decisiones responsables.",
+  "outcome": "Una automatización propia documentada, con disparador, módulos conectados, reglas, casos de prueba y límites de intervención humana.",
+  "stages": [
+    "De la tarea al flujo",
+    "Agentes con reglas",
+    "Conexión y proyecto"
+  ],
+  "boundaries": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "stageLabel": "Módulo",
+  "summary": "6 clases obligatorias de 40 minutos, organizadas en 3 módulos. El certificado requiere completar al 100% los recursos obligatorios del curso en la plataforma.",
+  "units": [
+    {
+      "levelId": "prompts-a-flujos",
+      "classNumber": 1,
+      "classTitle": "De un pedido a un flujo",
+      "drivingQuestion": "¿Cuándo conviene escribir un prompt y cuándo diseñar un flujo?",
+      "whyThisClass": "La automatización se entiende mejor cuando se compara con algo conocido: pedir una respuesta. Esta clase marca la diferencia entre hablar con una IA y diseñar una tarea que se ejecuta con reglas.",
+      "finalProduct": "Separaste un pedido único de una rutina repetible.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Distinguir cuándo conviene escribir un prompt y cuándo diseñar un flujo",
+        "Usar vocabulario de automatización sin depender de una marca",
+        "Probar un flujo y explicar por qué funciona o falla"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Cuándo conviene escribir un prompt y cuándo diseñar un flujo?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "De la tarea al flujo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Pedido puntual y rutina repetible",
+        "Módulos, disparadores y acciones",
+        "Datos que viajan entre módulos",
+        "Límites responsables"
+      ],
+      "skills": [
+        "Automatización",
+        "Pensamiento computacional"
+      ],
+      "studentActivity": "Comparan un pedido puntual con una rutina, configuran el flujo en el canvas y ejecutan y ajustan los módulos para explicar su utilidad y límite."
+    },
+    {
+      "levelId": "mapear-tarea",
+      "classNumber": 2,
+      "classTitle": "Mapea una tarea repetitiva",
+      "drivingQuestion": "¿Cómo convertimos una tarea propia en pasos simples?",
+      "whyThisClass": "Esta clase profundiza el trayecto llevando el concepto anterior a una construcción concreta: elige una tarea de estudio u organización y transformala en disparador, acción y resultado.",
+      "finalProduct": "Convertiste una tarea repetitiva en un recorrido claro.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Descomponer una tarea repetitiva en pasos, disparador, acciones y datos",
+        "Decidir qué partes conviene automatizar y cuáles requieren revisión humana"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos una tarea propia en pasos simples?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "De la tarea al flujo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Descomposición de tareas",
+        "Disparadores y acciones",
+        "Revisión humana"
+      ],
+      "skills": [
+        "Pensamiento computacional",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Descomponen una tarea ficticia en disparador, acciones y datos, la convierten en un flujo y marcan los pasos de revisión humana."
+    },
+    {
+      "levelId": "agente-ia",
+      "classNumber": 3,
+      "classTitle": "Qué hace un agente de IA",
+      "drivingQuestion": "¿Qué cambia cuando una IA no solo responde, sino que actúa?",
+      "whyThisClass": "Esta clase profundiza el trayecto llevando el concepto anterior a una construcción concreta: construye el ciclo percibir, decidir y actuar con reglas visibles.",
+      "finalProduct": "Separaste percepción, decisión y acción.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Comprender cómo un agente de IA percibe, decide, actúa y se ajusta",
+        "Distinguir un agente de un flujo con reglas fijas"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambia cuando una IA no solo responde, sino que actúa?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "Agentes con reglas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Ciclo de un agente: percibir, decidir, actuar y ajustar",
+        "Diferencias entre flujo y agente",
+        "Límites de un agente"
+      ],
+      "skills": [
+        "Uso responsable de IA",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Comparan un flujo fijo con un agente, identifican percepción, decisión y acción en un ejemplo y discuten dónde colocar límites."
+    },
+    {
+      "levelId": "primer-agente",
+      "classNumber": 4,
+      "classTitle": "Construye tu primer agente",
+      "drivingQuestion": "¿Cómo se escriben instrucciones para que un agente trabaje mejor?",
+      "whyThisClass": "Esta clase profundiza el trayecto llevando el concepto anterior a una construcción concreta: define rol, tono, reglas y límites para un asistente simple.",
+      "finalProduct": "Definiste rol, tono, reglas y prueba.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Construir un agente simple con instrucciones, reglas y límites claros",
+        "Probarlo con distintos casos y ajustar su comportamiento"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se escriben instrucciones para que un agente trabaje mejor?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "Agentes con reglas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Instrucciones y reglas del agente",
+        "Límites responsables",
+        "Prueba con casos variados"
+      ],
+      "skills": [
+        "Automatización",
+        "Uso responsable de IA",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Definen tarea, instrucciones y límites de un agente, lo construyen en el canvas y ajustan sus reglas con casos esperados e inesperados."
+    },
+    {
+      "levelId": "conectar-herramientas",
+      "classNumber": 5,
+      "classTitle": "Conecta dos herramientas",
+      "drivingQuestion": "¿Cómo viaja un dato de una herramienta a otra?",
+      "whyThisClass": "Esta clase profundiza el trayecto llevando el concepto anterior a una construcción concreta: arma una automatización con entrada, filtro y mensaje automático.",
+      "finalProduct": "Hiciste pasar datos por una regla antes de enviar una acción.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Conectar dos herramientas en un mismo flujo para que compartan datos",
+        "Controlar qué datos pasan de una herramienta a otra"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Cómo viaja un dato de una herramienta a otra?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "Conexión y proyecto",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Integración entre herramientas",
+        "Datos de entrada y de salida",
+        "Filtros y control de datos"
+      ],
+      "skills": [
+        "Automatización",
+        "Pensamiento computacional"
+      ],
+      "studentActivity": "Conectan dos herramientas con datos ficticios, definen qué información viaja y agregan y prueban un filtro entre ambas."
+    },
+    {
+      "levelId": "proyecto-propio",
+      "classNumber": 6,
+      "classTitle": "Automatiza algo tuyo",
+      "drivingQuestion": "¿Qué tarea vale la pena automatizar y cómo la explicarías?",
+      "whyThisClass": "Esta clase profundiza el trayecto llevando el concepto anterior a una construcción concreta: construye y defiende un flujo propio con regla, agente o conexión.",
+      "finalProduct": "Diseñaste un flujo propio con propósito, prueba y límite.",
+      "materials": [
+        "Computadora o tablet con navegador.",
+        "Proyector para mostrar un flujo ejemplo.",
+        "Cuaderno o espacio digital para anotar decisiones y límites."
+      ],
+      "learningGoals": [
+        "Diseñar y construir una automatización propia para una tarea repetitiva",
+        "Comunicar su utilidad, sus límites y qué parte revisa una persona"
+      ],
+      "theory": [
+        {
+          "title": "Módulo",
+          "explanation": "Bloque que cumple una función dentro del flujo.",
+          "example": "Un módulo puede recibir un dato, decidir o enviar un aviso."
+        },
+        {
+          "title": "Dato que viaja",
+          "explanation": "Información que pasa de un módulo a otro.",
+          "example": "Una fecha cargada puede viajar hasta un recordatorio."
+        },
+        {
+          "title": "Límite responsable",
+          "explanation": "Regla que evita que el flujo haga algo riesgoso o fuera de lugar.",
+          "example": "No enviar datos personales sin revisión humana."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Abrir el caso",
+          "students": "Leen la situación y predicen si se puede automatizar.",
+          "teacher": "Presenta una tarea cotidiana y pide nombrar el inicio y el resultado."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Idea breve",
+          "students": "Revisan la teoría y nombran los módulos principales.",
+          "teacher": "Modela vocabulario: disparador, acción, agente, filtro, dato y límite."
+        },
+        {
+          "time": "12–27 min",
+          "minutes": 15,
+          "title": "Construcción en canvas",
+          "students": "Arman y configuran el flujo del nivel.",
+          "teacher": "Acompaña con preguntas, sin resolver el recorrido completo."
+        },
+        {
+          "time": "27–35 min",
+          "minutes": 8,
+          "title": "Prueba y ajuste",
+          "students": "Ejecutan, leen errores y ajustan módulos.",
+          "teacher": "Diferencia error técnico, pista y decisión de diseño."
+        },
+        {
+          "time": "35–40 min",
+          "minutes": 5,
+          "title": "Cierre",
+          "students": "Explican qué automatizaron, para qué sirve y qué límite tiene.",
+          "teacher": "Conecta el aprendizaje con la siguiente clase."
+        }
+      ],
+      "teacherPrep": [
+        "Abrir la clase y probar el botón de ejecución.",
+        "Preparar un ejemplo simple de tarea repetitiva.",
+        "Recordar que no se usan cuentas reales ni datos personales.",
+        "Decidir si el cierre será oral, escrito o en parejas."
+      ],
+      "guidingQuestions": [
+        "¿Qué tarea vale la pena automatizar y cómo la explicarías?",
+        "¿Qué evento inicia el flujo?",
+        "¿Qué dato necesita cada módulo?",
+        "¿Qué decisión queda automatizada?",
+        "¿Qué parte debería revisar una persona?",
+        "¿Cómo sabemos que funcionó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden prompt con automatización.",
+          "intervention": "Pedir que señalen si hay repetición, disparador y acción."
+        },
+        {
+          "problem": "Escriben módulos vagos.",
+          "intervention": "Reformular con verbo concreto: recibir, revisar, enviar, guardar."
+        },
+        {
+          "problem": "Quieren automatizar tareas demasiado grandes.",
+          "intervention": "Reducir a una parte de la tarea que pueda probarse en un minuto."
+        }
+      ],
+      "evidence": [
+        "El flujo contiene los módulos requeridos.",
+        "Cada módulo tiene una configuración concreta.",
+        "La ejecución muestra datos pasando entre módulos.",
+        "La explicación incluye utilidad y límite."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer opciones de módulos ya sugeridas.",
+        "Parejas: una persona arma el flujo y otra audita la regla.",
+        "Profundización: agregar un filtro o un límite adicional."
+      ],
+      "extension": "Agregar una ruta alternativa para el caso en que el dato no cumpla la condición.",
+      "exitTicket": [
+        "¿Qué se automatizó?",
+        "¿Qué dato viaja por el flujo?",
+        "¿Qué no debería automatizarse sin revisión humana?"
+      ],
+      "sourceCourse": "AutomatIA",
+      "sourceModule": "Conexión y proyecto",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Proyecto de automatización",
+        "Utilidad, límites y revisión humana",
+        "Presentación del proyecto"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Automatización",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Automatizan una tarea propia sin cuentas reales ni datos personales, prueban el flujo y presentan su utilidad, límites y revisión humana."
+    }
+  ]
+}

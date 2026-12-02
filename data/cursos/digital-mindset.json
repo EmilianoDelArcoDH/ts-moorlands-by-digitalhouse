@@ -1,0 +1,1171 @@
+{
+  "id": "digital-mindset",
+  "name": "Digital Mindset",
+  "theme": "office-teacher-site",
+  "purpose": "Los Senior Tracks de Digital Mindset abordan el desarrollo de una mirada integral sobre la creación de productos y soluciones digitales, combinando diseño, metodología y comunicación. A lo largo del recorrido, los estudiantes trabajan con Design Thinking, experiencia de usuario (UX), diseño de interfaces (UI) y herramientas como Figma, comprendiendo cómo se diseñan soluciones centradas en el usuario.\n\nTambién se incorporan nociones de marketing digital y gestión de proyectos, promoviendo una comprensión amplia del ecosistema digital. Este track busca desarrollar habilidades clave para pensar, diseñar y comunicar productos digitales, fomentando la creatividad, el trabajo colaborativo y el enfoque estratégico en la resolución de problemas.",
+  "outcome": "Un proyecto digital planificado con metodologías ágiles y un prototipo centrado en el usuario, con propuestas de marketing y un reporte UX/UI en los cursos opcionales.",
+  "stageLabel": "Curso",
+  "stages": [
+    "Digital Mindset",
+    "Design Thinking",
+    "Interfaz y Usabilidad",
+    "Marketing Digital"
+  ],
+  "boundaries": [
+    0,
+    7,
+    15,
+    23,
+    31
+  ],
+  "summary": "31 clases en 4 cursos. La estructura del documento marca Digital Mindset y Design Thinking como obligatorios (15 clases), e Interfaz y Usabilidad y Marketing Digital como opcionales (16 clases). El encabezado indica 23 obligatorias y 8 opcionales; esas cifras no coinciden con las condiciones de la estructura general.",
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "Digital Mindset",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Mentalidad Ágil",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Metodologías Ágiles Contexto y mundo digital Digital Mindset (Mentalidad digital) y valores digitales Factor humano y habilidades necesarias para la transformación digital"
+      ],
+      "skills": [
+        "Transformación digital Alfabetización en IA"
+      ],
+      "learningGoals": [
+        "Conocer una nueva manera de administrar, planificar y ejecutar un proyecto Debatir y analizar el contexto de la cuarta revolución industrial Comprender cómo las IA creativas pueden asistir en la generación de ideas y en la planificación de proyectos digitales Aplicar herramientas de IA para definir un brief o elevator pitch que sintetice la propuesta de un proyecto digital"
+      ],
+      "finalProduct": "Conocer una nueva manera de administrar, planificar y ejecutar un proyecto Debatir y analizar el contexto de la cuarta revolución industrial Comprender cómo las IA creativas pueden asistir en la generación de ideas y en la planificación de proyectos digitales Aplicar herramientas de IA para definir un brief o elevator pitch que sintetice la propuesta de un proyecto digital",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Conocer una nueva manera de administrar, planificar y ejecutar un proyecto Debatir y analizar el contexto de la cuarta revolución industrial Comprender cómo las IA creativas pueden asistir en la generación de ideas y en la planificación de proyectos digitales Aplicar herramientas de IA para definir un brief o elevator pitch que sintetice la propuesta de un proyecto digital",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "Transformación Digital",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Mentalidad Ágil",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Dimensiones de la transformación digital Análisis e ideas del proyecto Trello: gestión de tareas del proyecto"
+      ],
+      "skills": [
+        "Transformación digital Alfabetización en IA"
+      ],
+      "learningGoals": [
+        "Conocer las principales dimensiones de la transformación digital Analizar casos de éxito Familiarizarse con la herramienta de trabajo Trello y armar la lista de tareas del proyecto Analizar qué implica la transformación digital y de qué manera la IA impulsa cambios significativos en distintos sectores Utilizar IA para priorizar información según impacto, desarrollando una mirada crítica y analítica"
+      ],
+      "finalProduct": "Conocer las principales dimensiones de la transformación digital Analizar casos de éxito Familiarizarse con la herramienta de trabajo Trello y armar la lista de tareas del proyecto Analizar qué implica la transformación digital y de qué manera la IA impulsa cambios significativos en distintos sectores Utilizar IA para priorizar información según impacto, desarrollando una mirada crítica y analítica",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Conocer las principales dimensiones de la transformación digital Analizar casos de éxito Familiarizarse con la herramienta de trabajo Trello y armar la lista de tareas del proyecto Analizar qué implica la transformación digital y de qué manera la IA impulsa cambios significativos en distintos sectores Utilizar IA para priorizar información según impacto, desarrollando una mirada crítica y analítica",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "Scrum, Backlog y Sprint",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Scrum Backlog Sprint"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban) Alfabetización en IA"
+      ],
+      "learningGoals": [
+        "Introducir y practicar metodologías ágiles aplicando Scrum Analizar y reformular los lineamientos del proyecto grupal Etiquetar y organizar las tareas en Trello en Sprints Explorar cómo la IA puede facilitar la organización de tareas, objetivos y categorías de trabajo Emplear herramientas de IA para organizar un backlog en sprints"
+      ],
+      "finalProduct": "Introducir y practicar metodologías ágiles aplicando Scrum Analizar y reformular los lineamientos del proyecto grupal Etiquetar y organizar las tareas en Trello en Sprints Explorar cómo la IA puede facilitar la organización de tareas, objetivos y categorías de trabajo Emplear herramientas de IA para organizar un backlog en sprints",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Introducir y practicar metodologías ágiles aplicando Scrum Analizar y reformular los lineamientos del proyecto grupal Etiquetar y organizar las tareas en Trello en Sprints Explorar cómo la IA puede facilitar la organización de tareas, objetivos y categorías de trabajo Emplear herramientas de IA para organizar un backlog en sprints",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "Daily y Sprint 1",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Daily (evento): definición y dinámica Primer Sprint: planificación y ejecución"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)  Comunicación efectiva"
+      ],
+      "learningGoals": [
+        "Repasar la metodología Scrum y profundizar en la ceremonia Daily Realizar la primera Daily y el primer Sprint Reconocer la importancia de la comunicación breve y estructurada en entornos ágiles Utilizar IA para generar una minuta a partir de una reunión simulada"
+      ],
+      "finalProduct": "Repasar la metodología Scrum y profundizar en la ceremonia Daily Realizar la primera Daily y el primer Sprint Reconocer la importancia de la comunicación breve y estructurada en entornos ágiles Utilizar IA para generar una minuta a partir de una reunión simulada",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Repasar la metodología Scrum y profundizar en la ceremonia Daily Realizar la primera Daily y el primer Sprint Reconocer la importancia de la comunicación breve y estructurada en entornos ágiles Utilizar IA para generar una minuta a partir de una reunión simulada",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "Sprint 2",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Práctica: segundo sprint del proyecto"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban) Colaboración en equipo"
+      ],
+      "learningGoals": [
+        "Realizar el segundo sprint del proyecto grupal"
+      ],
+      "finalProduct": "Realizar el segundo sprint del proyecto grupal",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Realizar el segundo sprint del proyecto grupal",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "Sprint 3",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Práctica: tercer sprint del proyecto"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban) Colaboración en equipo"
+      ],
+      "learningGoals": [
+        "Realizar el tercer sprint del proyecto grupal"
+      ],
+      "finalProduct": "Realizar el tercer sprint del proyecto grupal",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Realizar el tercer sprint del proyecto grupal",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Retrospectiva Final",
+      "sourceCourse": "Digital Mindset",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Presentación de proyectos Retrospectiva: aprendizajes, desafíos y ajustes del proceso"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)  Comunicación efectiva Pensamiento crítico"
+      ],
+      "learningGoals": [
+        "Analizar y reflexionar en retrospectiva sobre el trabajo de todos los proyectos realizados en grupo Presentar el proyecto Reflexionar sobre el proceso de trabajo para identificar aprendizajes, desafíos y oportunidades de mejora Utilizar IA como herramienta de autocrítica y evaluación del propio desempeño"
+      ],
+      "finalProduct": "Analizar y reflexionar en retrospectiva sobre el trabajo de todos los proyectos realizados en grupo Presentar el proyecto Reflexionar sobre el proceso de trabajo para identificar aprendizajes, desafíos y oportunidades de mejora Utilizar IA como herramienta de autocrítica y evaluación del propio desempeño",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Analizar y reflexionar en retrospectiva sobre el trabajo de todos los proyectos realizados en grupo Presentar el proyecto Reflexionar sobre el proceso de trabajo para identificar aprendizajes, desafíos y oportunidades de mejora Utilizar IA como herramienta de autocrítica y evaluación del propio desempeño",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "¿Qué es Diseñar?",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Diseño: concepto y metodología Herramientas de IA aplicadas al análisis visual"
+      ],
+      "skills": [
+        "Design Thinking Alfabetización en IA"
+      ],
+      "learningGoals": [
+        "Comprender el concepto de diseño y su metodología de trabajo Analizar cómo los modelos generativos pueden apoyar la observación de patrones de diseño y el análisis de ejemplos visuales"
+      ],
+      "finalProduct": "Comprender el concepto de diseño y su metodología de trabajo Analizar cómo los modelos generativos pueden apoyar la observación de patrones de diseño y el análisis de ejemplos visuales",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender el concepto de diseño y su metodología de trabajo Analizar cómo los modelos generativos pueden apoyar la observación de patrones de diseño y el análisis de ejemplos visuales",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "User Centricity",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Diseño de experiencia de usuario (UX) Experiencia y usuario desde la perspectiva del diseño UX Diseño centrado en el usuario (User Centricity)"
+      ],
+      "skills": [
+        "Experiencia de Usuario (UX)  Pensamiento crítico"
+      ],
+      "learningGoals": [
+        "Comprender el significado del diseño UX y su importancia Detectar diferencias principales con el diseño convencional Comprender cómo los sistemas de IA tienden a generalizar perfiles y aprender a utilizarlos para explorar perspectivas diversas Analizar descripciones generadas por IA para detectar sesgos y reconstruir escenarios más inclusivos"
+      ],
+      "finalProduct": "Comprender el significado del diseño UX y su importancia Detectar diferencias principales con el diseño convencional Comprender cómo los sistemas de IA tienden a generalizar perfiles y aprender a utilizarlos para explorar perspectivas diversas Analizar descripciones generadas por IA para detectar sesgos y reconstruir escenarios más inclusivos",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender el significado del diseño UX y su importancia Detectar diferencias principales con el diseño convencional Comprender cómo los sistemas de IA tienden a generalizar perfiles y aprender a utilizarlos para explorar perspectivas diversas Analizar descripciones generadas por IA para detectar sesgos y reconstruir escenarios más inclusivos",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "Modelo de Pensamiento de Diseño",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Design Thinking: definición y etapas IA aplicada al proceso de diseño: prompt chains"
+      ],
+      "skills": [
+        "Design Thinking  Prompting"
+      ],
+      "learningGoals": [
+        "Comprender qué es el Design Thinking y conocer cada una de sus etapas Diseñar una cadena de prompts que acompañe las etapas centrales del pensamiento de diseño (definir, idear, evaluar) Aplicar una prompt chain básica para organizar la reflexión en cada etapa sin delegar la toma de decisiones"
+      ],
+      "finalProduct": "Comprender qué es el Design Thinking y conocer cada una de sus etapas Diseñar una cadena de prompts que acompañe las etapas centrales del pensamiento de diseño (definir, idear, evaluar) Aplicar una prompt chain básica para organizar la reflexión en cada etapa sin delegar la toma de decisiones",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender qué es el Design Thinking y conocer cada una de sus etapas Diseñar una cadena de prompts que acompañe las etapas centrales del pensamiento de diseño (definir, idear, evaluar) Aplicar una prompt chain básica para organizar la reflexión en cada etapa sin delegar la toma de decisiones",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Empatía y Análisis de Contexto",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Design Thinking",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Empatía y contexto desde la perspectiva de UX IA aplicada a la generación de personas y escenarios empáticos"
+      ],
+      "skills": [
+        "Design Thinking Empatía"
+      ],
+      "learningGoals": [
+        "Profundizar en el significado e importancia de la empatía cuando diseñamos para usuarios Comprender el significado de contexto y analizar diferentes contextos de uso Explorar cómo la IA puede generar personas y escenarios empáticos a partir de datos reales"
+      ],
+      "finalProduct": "Profundizar en el significado e importancia de la empatía cuando diseñamos para usuarios Comprender el significado de contexto y analizar diferentes contextos de uso Explorar cómo la IA puede generar personas y escenarios empáticos a partir de datos reales",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Profundizar en el significado e importancia de la empatía cuando diseñamos para usuarios Comprender el significado de contexto y analizar diferentes contextos de uso Explorar cómo la IA puede generar personas y escenarios empáticos a partir de datos reales",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Ideación y Definición de la Solución",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Design Thinking",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Ideación: proceso y técnicas IA aplicada a la ideación guiada"
+      ],
+      "skills": [
+        "Design Thinking Prompting"
+      ],
+      "learningGoals": [
+        "Abordar la etapa de ideación del Design Thinking Utilizar IA para realizar ejercicios de ideación guiada bajo condiciones específicas, manteniendo variedad sin perder foco"
+      ],
+      "finalProduct": "Abordar la etapa de ideación del Design Thinking Utilizar IA para realizar ejercicios de ideación guiada bajo condiciones específicas, manteniendo variedad sin perder foco",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Abordar la etapa de ideación del Design Thinking Utilizar IA para realizar ejercicios de ideación guiada bajo condiciones específicas, manteniendo variedad sin perder foco",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Prototipado 01",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Design Thinking",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Prototipo y sus diferentes tipos IA aplicada al prototipado: generación y refinamiento de wireframes"
+      ],
+      "skills": [
+        "Prototipado  Uso de IA generativa"
+      ],
+      "learningGoals": [
+        "Comprender la importancia del prototipo como herramienta de comunicación en el diseño Comprender cómo herramientas de IA pueden acelerar la creación de wireframes o prototipos iniciales Generar un primer wireframe con IA y refinarlo a partir de decisiones humanas de jerarquía, navegación y claridad visual"
+      ],
+      "finalProduct": "Comprender la importancia del prototipo como herramienta de comunicación en el diseño Comprender cómo herramientas de IA pueden acelerar la creación de wireframes o prototipos iniciales Generar un primer wireframe con IA y refinarlo a partir de decisiones humanas de jerarquía, navegación y claridad visual",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender la importancia del prototipo como herramienta de comunicación en el diseño Comprender cómo herramientas de IA pueden acelerar la creación de wireframes o prototipos iniciales Generar un primer wireframe con IA y refinarlo a partir de decisiones humanas de jerarquía, navegación y claridad visual",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "Prototipado 02",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Design Thinking",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Finalización del prototipo en media o wireframe"
+      ],
+      "skills": [
+        "Prototipado"
+      ],
+      "learningGoals": [
+        "Continuar con el desarrollo y finalización del prototipo iniciado en la clase anterior"
+      ],
+      "finalProduct": "Continuar con el desarrollo y finalización del prototipo iniciado en la clase anterior",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Continuar con el desarrollo y finalización del prototipo iniciado en la clase anterior",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "Presentación del Proyecto",
+      "sourceCourse": "Design Thinking",
+      "sourceModule": "Design Thinking",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Presentación del proyecto IA aplicada a la comunicación de proyectos de diseño"
+      ],
+      "skills": [
+        "Comunicación efectiva  Uso de IA generativa"
+      ],
+      "learningGoals": [
+        "Compartir y reflexionar acerca de los prototipos desarrollados e identificar posibles iteraciones Utilizar IA para redactar pitches, historias de usuario o presentaciones sin perder autenticidad ni voz propia"
+      ],
+      "finalProduct": "Compartir y reflexionar acerca de los prototipos desarrollados e identificar posibles iteraciones Utilizar IA para redactar pitches, historias de usuario o presentaciones sin perder autenticidad ni voz propia",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Compartir y reflexionar acerca de los prototipos desarrollados e identificar posibles iteraciones Utilizar IA para redactar pitches, historias de usuario o presentaciones sin perder autenticidad ni voz propia",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Introducción a la Usabilidad",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Fundamentos de la Usabilidad",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Diseño UI: concepto y relación con UX Pruebas de usabilidad: planificación y ejecución Métricas UX"
+      ],
+      "skills": [
+        "Experiencia de Usuario (UX) Uso de IA"
+      ],
+      "learningGoals": [
+        "Conocer qué es el Diseño UI y cómo se relaciona con UX Familiarizarse con el concepto de usabilidad y cómo planificar pruebas Conocer las métricas que se utilizan para cuantificar resultados Analizar la claridad visual de una interfaz utilizando IA como apoyo para detectar posibles problemas de usabilidad"
+      ],
+      "finalProduct": "Conocer qué es el Diseño UI y cómo se relaciona con UX Familiarizarse con el concepto de usabilidad y cómo planificar pruebas Conocer las métricas que se utilizan para cuantificar resultados Analizar la claridad visual de una interfaz utilizando IA como apoyo para detectar posibles problemas de usabilidad",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Conocer qué es el Diseño UI y cómo se relaciona con UX Familiarizarse con el concepto de usabilidad y cómo planificar pruebas Conocer las métricas que se utilizan para cuantificar resultados Analizar la claridad visual de una interfaz utilizando IA como apoyo para detectar posibles problemas de usabilidad",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "¿Cómo Piensa el Usuario?",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Fundamentos de la Usabilidad",
+      "condition": "Opcional",
+      "sourceContents": [
+        "User Journey Map User Flow IA aplicada a la exploración de escenarios de usuario"
+      ],
+      "skills": [
+        "Experiencia de Usuario (UX) Uso de IA generativa"
+      ],
+      "learningGoals": [
+        "Comprender la utilidad del User Journey para reconocer expectativas y puntos de dolor de los usuarios Plantear distintas oportunidades de mejora Entender cómo realizar un User Flow Utilizar IA para generar escenarios y User Journeys básicos"
+      ],
+      "finalProduct": "Comprender la utilidad del User Journey para reconocer expectativas y puntos de dolor de los usuarios Plantear distintas oportunidades de mejora Entender cómo realizar un User Flow Utilizar IA para generar escenarios y User Journeys básicos",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender la utilidad del User Journey para reconocer expectativas y puntos de dolor de los usuarios Plantear distintas oportunidades de mejora Entender cómo realizar un User Flow Utilizar IA para generar escenarios y User Journeys básicos",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Accesibilidad y Ética UX",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Fundamentos de la Usabilidad",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Accesibilidad en UX Ética en UX Dark Patterns: identificación y soluciones"
+      ],
+      "skills": [
+        "Accesibilidad web Uso de IA"
+      ],
+      "learningGoals": [
+        "Conocer los conceptos de ética y accesibilidad UX y la importancia de ambos Reconocer malas prácticas y cómo solucionarlas Revisar la accesibilidad de una interfaz con el apoyo de IA, identificando problemas de contraste, lenguaje y patrones oscuros"
+      ],
+      "finalProduct": "Conocer los conceptos de ética y accesibilidad UX y la importancia de ambos Reconocer malas prácticas y cómo solucionarlas Revisar la accesibilidad de una interfaz con el apoyo de IA, identificando problemas de contraste, lenguaje y patrones oscuros",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Conocer los conceptos de ética y accesibilidad UX y la importancia de ambos Reconocer malas prácticas y cómo solucionarlas Revisar la accesibilidad de una interfaz con el apoyo de IA, identificando problemas de contraste, lenguaje y patrones oscuros",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "UI Kits",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Diseño UI",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Moodboard: concepto y construcción UI Kits: componentes, patrones y estilos"
+      ],
+      "skills": [
+        "Diseño visual"
+      ],
+      "learningGoals": [
+        "Comprender la función de un UI Kit en el diseño de interfaces Familiarizarse con componentes, patrones y estilos visuales estandarizados Construir un UI Kit para mantener coherencia visual en un diseño Explorar cómo la IA puede apoyar la creación de moodboards, paletas y combinaciones tipográficas accesibles"
+      ],
+      "finalProduct": "Comprender la función de un UI Kit en el diseño de interfaces Familiarizarse con componentes, patrones y estilos visuales estandarizados Construir un UI Kit para mantener coherencia visual en un diseño Explorar cómo la IA puede apoyar la creación de moodboards, paletas y combinaciones tipográficas accesibles",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender la función de un UI Kit en el diseño de interfaces Familiarizarse con componentes, patrones y estilos visuales estandarizados Construir un UI Kit para mantener coherencia visual en un diseño Explorar cómo la IA puede apoyar la creación de moodboards, paletas y combinaciones tipográficas accesibles",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "Wireframes",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Diseño UI",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Prototipo y sus diferentes fidelidades Wireframes: estructura y jerarquía visual"
+      ],
+      "skills": [
+        "Wireframing"
+      ],
+      "learningGoals": [
+        "Conocer la finalidad y características de un wireframe Explorar niveles de fidelidad y cuándo conviene usar cada uno Crear wireframes claros que representen la estructura y jerarquía de la interfaz"
+      ],
+      "finalProduct": "Conocer la finalidad y características de un wireframe Explorar niveles de fidelidad y cuándo conviene usar cada uno Crear wireframes claros que representen la estructura y jerarquía de la interfaz",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Conocer la finalidad y características de un wireframe Explorar niveles de fidelidad y cuándo conviene usar cada uno Crear wireframes claros que representen la estructura y jerarquía de la interfaz",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 21,
+      "classTitle": "Prototipo Funcional",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Diseño UI",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Wireframe navegable: principios y construcción IA aplicada a microinteracciones y variaciones de flujo"
+      ],
+      "skills": [
+        "Prototipado Uso de IA generativa"
+      ],
+      "learningGoals": [
+        "Entender los principios de un prototipo navegable Construir un prototipo que permita validar interacciones clave Aplicar criterios de testeo temprano a partir del prototipo Explorar cómo la IA puede sugerir microinteracciones, llamadas a la acción y variaciones de flujo"
+      ],
+      "finalProduct": "Entender los principios de un prototipo navegable Construir un prototipo que permita validar interacciones clave Aplicar criterios de testeo temprano a partir del prototipo Explorar cómo la IA puede sugerir microinteracciones, llamadas a la acción y variaciones de flujo",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Entender los principios de un prototipo navegable Construir un prototipo que permita validar interacciones clave Aplicar criterios de testeo temprano a partir del prototipo Explorar cómo la IA puede sugerir microinteracciones, llamadas a la acción y variaciones de flujo",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 22,
+      "classTitle": "Últimas Pruebas de Usabilidad",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Diseño UI",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Pruebas de usabilidad: ronda final y análisis de hallazgos"
+      ],
+      "skills": [
+        "Experiencia de Usuario (UX)"
+      ],
+      "learningGoals": [
+        "Planificar y ejecutar una ronda final de pruebas de usabilidad Identificar hallazgos críticos y oportunidades de mejora inmediatas"
+      ],
+      "finalProduct": "Planificar y ejecutar una ronda final de pruebas de usabilidad Identificar hallazgos críticos y oportunidades de mejora inmediatas",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Planificar y ejecutar una ronda final de pruebas de usabilidad Identificar hallazgos críticos y oportunidades de mejora inmediatas",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 23,
+      "classTitle": "Reporte UX/UI",
+      "sourceCourse": "Interfaz y Usabilidad",
+      "sourceModule": "Diseño UI",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Reporte UX/UI: estructura, hallazgos y recomendaciones IA aplicada a la organización y redacción de informes"
+      ],
+      "skills": [
+        "Comunicación efectiva  Uso de IA generativa"
+      ],
+      "learningGoals": [
+        "Organizar hallazgos en un reporte claro y accionable Comunicar resultados de investigación y decisiones de diseño Presentar recomendaciones basadas en evidencia y criterios UX/UI Utilizar IA para estructurar borradores de informes e identificar hallazgos clave"
+      ],
+      "finalProduct": "Organizar hallazgos en un reporte claro y accionable Comunicar resultados de investigación y decisiones de diseño Presentar recomendaciones basadas en evidencia y criterios UX/UI Utilizar IA para estructurar borradores de informes e identificar hallazgos clave",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Organizar hallazgos en un reporte claro y accionable Comunicar resultados de investigación y decisiones de diseño Presentar recomendaciones basadas en evidencia y criterios UX/UI Utilizar IA para estructurar borradores de informes e identificar hallazgos clave",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 24,
+      "classTitle": "Introducción",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marketing Digital: definición y diferencias con el marketing tradicional Omnichannel (Omnicanal): concepto e importancia"
+      ],
+      "skills": [
+        "Marketing de contenido  SEO/SEM básico"
+      ],
+      "learningGoals": [
+        "Reconocer e identificar qué es el Marketing Digital y sus diferencias con el Marketing Tradicional Familiarizarse con el concepto de Omnichannel (Omnicanal) y entender su importancia"
+      ],
+      "finalProduct": "Reconocer e identificar qué es el Marketing Digital y sus diferencias con el Marketing Tradicional Familiarizarse con el concepto de Omnichannel (Omnicanal) y entender su importancia",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Reconocer e identificar qué es el Marketing Digital y sus diferencias con el Marketing Tradicional Familiarizarse con el concepto de Omnichannel (Omnicanal) y entender su importancia",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 25,
+      "classTitle": "Objetivos, Estrategias y Medios",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Objetivos SMART Funnel de conversión Modelo Flywheel Medios en el entorno digital"
+      ],
+      "skills": [
+        "Pensamiento estratégico  Alfabetización en IA"
+      ],
+      "learningGoals": [
+        "Comprender qué son los objetivos SMART y cada etapa de las estrategias (funnel y flywheel) Identificar los diferentes tipos de medios que existen en el entorno digital Utilizar asistentes digitales para formular objetivos SMART, estructurar funnels y generar propuestas iniciales de KPI"
+      ],
+      "finalProduct": "Comprender qué son los objetivos SMART y cada etapa de las estrategias (funnel y flywheel) Identificar los diferentes tipos de medios que existen en el entorno digital Utilizar asistentes digitales para formular objetivos SMART, estructurar funnels y generar propuestas iniciales de KPI",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender qué son los objetivos SMART y cada etapa de las estrategias (funnel y flywheel) Identificar los diferentes tipos de medios que existen en el entorno digital Utilizar asistentes digitales para formular objetivos SMART, estructurar funnels y generar propuestas iniciales de KPI",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 26,
+      "classTitle": "Audiencia, Segmentos y Público Objetivo",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Audiencias y segmentos Público objetivo Customer Persona Entorno Digital"
+      ],
+      "skills": [
+        "Marketing de contenido  IA generativa"
+      ],
+      "learningGoals": [
+        "Identificar la diferencia entre audiencia, segmento, público objetivo y customer persona Entender la importancia de saber a quién se está comunicando y cuál es su entorno digital Generar perfiles de usuario a partir de comportamientos y señales digitales usando IA como apoyo"
+      ],
+      "finalProduct": "Identificar la diferencia entre audiencia, segmento, público objetivo y customer persona Entender la importancia de saber a quién se está comunicando y cuál es su entorno digital Generar perfiles de usuario a partir de comportamientos y señales digitales usando IA como apoyo",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Identificar la diferencia entre audiencia, segmento, público objetivo y customer persona Entender la importancia de saber a quién se está comunicando y cuál es su entorno digital Generar perfiles de usuario a partir de comportamientos y señales digitales usando IA como apoyo",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 27,
+      "classTitle": "Customer Journey Map",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Customer Journey Map Touch Points Pain Points"
+      ],
+      "skills": [
+        "Pensamiento estratégico  IA generativa"
+      ],
+      "learningGoals": [
+        "Entender por qué es importante definir un Customer Journey Map Obtener un primer borrador de un Customer Journey Map con etapas, motivaciones y puntos de dolor mediante IA"
+      ],
+      "finalProduct": "Entender por qué es importante definir un Customer Journey Map Obtener un primer borrador de un Customer Journey Map con etapas, motivaciones y puntos de dolor mediante IA",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Entender por qué es importante definir un Customer Journey Map Obtener un primer borrador de un Customer Journey Map con etapas, motivaciones y puntos de dolor mediante IA",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 28,
+      "classTitle": "Territorios y Humanización de la Marca",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marca y personalidad de marca Territorio y sub-territorio de contenido"
+      ],
+      "skills": [
+        "Identidad de marca IA generativa"
+      ],
+      "learningGoals": [
+        "Entender la diferencia entre la marca y la personalidad Comprender el concepto de territorio y subterritorio para una mejor gestión del contenido Explorar personalidades, tonos y estilos de marca generados por IA y analizar su coherencia con el posicionamiento buscado"
+      ],
+      "finalProduct": "Entender la diferencia entre la marca y la personalidad Comprender el concepto de territorio y subterritorio para una mejor gestión del contenido Explorar personalidades, tonos y estilos de marca generados por IA y analizar su coherencia con el posicionamiento buscado",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Entender la diferencia entre la marca y la personalidad Comprender el concepto de territorio y subterritorio para una mejor gestión del contenido Explorar personalidades, tonos y estilos de marca generados por IA y analizar su coherencia con el posicionamiento buscado",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 29,
+      "classTitle": "Marketing de Contenido",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marketing de contenido Storytelling"
+      ],
+      "skills": [
+        "Marketing de contenido  IA generativa"
+      ],
+      "learningGoals": [
+        "Identificar qué es el marketing de contenido y los puntos clave para desarrollar material interesante Generar borradores de storytelling, titulares y variaciones de contenido para distintos objetivos comunicacionales con IA"
+      ],
+      "finalProduct": "Identificar qué es el marketing de contenido y los puntos clave para desarrollar material interesante Generar borradores de storytelling, titulares y variaciones de contenido para distintos objetivos comunicacionales con IA",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Identificar qué es el marketing de contenido y los puntos clave para desarrollar material interesante Generar borradores de storytelling, titulares y variaciones de contenido para distintos objetivos comunicacionales con IA",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 30,
+      "classTitle": "Cuadrícula de Contenido",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Cuadrícula de contenido: estructura, frecuencia, formatos y CTAs"
+      ],
+      "skills": [
+        "Marketing de contenido  IA generativa"
+      ],
+      "learningGoals": [
+        "Comprender qué es y cómo se crea una cuadrícula de contenido Crear una cuadrícula básica de contenido con frecuencia, formatos y CTAs sugeridos por IA"
+      ],
+      "finalProduct": "Comprender qué es y cómo se crea una cuadrícula de contenido Crear una cuadrícula básica de contenido con frecuencia, formatos y CTAs sugeridos por IA",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Comprender qué es y cómo se crea una cuadrícula de contenido Crear una cuadrícula básica de contenido con frecuencia, formatos y CTAs sugeridos por IA",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    },
+    {
+      "classNumber": 31,
+      "classTitle": "Presentación del Proyecto",
+      "sourceCourse": "Marketing Digital",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación de la estrategia de marketing digital creada"
+      ],
+      "skills": [
+        "Comunicación efectiva"
+      ],
+      "learningGoals": [
+        "Compartir entre todos los proyectos finales, identificando cada etapa de la estrategia creada"
+      ],
+      "finalProduct": "Compartir entre todos los proyectos finales, identificando cada etapa de la estrategia creada",
+      "materials": [
+        "Documento del proyecto y herramientas de diseño y colaboración: Trello y Figma."
+      ],
+      "theory": [
+        {
+          "title": "Objetivos",
+          "explanation": "Compartir entre todos los proyectos finales, identificando cada etapa de la estrategia creada",
+          "example": ""
+        }
+      ],
+      "teacherPrep": [
+        "Revisar los objetivos y contenidos de la clase y preparar los recursos del proyecto."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se aplica lo aprendido al diseño y la comunicación de una solución centrada en el usuario?"
+      ],
+      "commonDifficulties": [],
+      "evidence": [],
+      "differentiation": [],
+      "extension": ""
+    }
+  ]
+}

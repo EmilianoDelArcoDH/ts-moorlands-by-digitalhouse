@@ -1,0 +1,1663 @@
+{
+  "id": "kick-off-3",
+  "name": "Kick Off 3",
+  "levelTitle": "Bloques e Inteligencia Artificial",
+  "theme": "kick-off-teacher-site",
+  "purpose": "Comprender en qué se diferencian las reglas programadas del aprendizaje con datos y dar los primeros pasos desde los bloques hacia los lenguajes web. El nivel combina inteligencia artificial, Scratch, HTML y JavaScript.",
+  "outcome": "Un asistente virtual, una explicación de las diferencias entre reglas y datos, y funciones que relacionan bloques con HTML y JavaScript. Según los proyectos opcionales, un modelo entrenado en Scratch y una página web con bloques.",
+  "learningGoals": [
+    "Distinguir reglas programadas de aprendizaje con datos y explicar cómo responde un asistente virtual.",
+    "Entrenar y probar modelos de IA con muestras diversas, reconociendo errores y sesgos.",
+    "Relacionar la programación en bloques con HTML y JavaScript.",
+    "Construir páginas con estructura semántica, estilos, eventos, formularios y funciones."
+  ],
+  "stageLabel": "Curso",
+  "stages": [
+    "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+    "MACHINE LEARNING EN SCRATCH",
+    "LENGUAJES VS. BLOQUES",
+    "PÁGINAS WEB CON BLOQUES"
+  ],
+  "boundaries": [
+    0,
+    6,
+    14,
+    17,
+    24
+  ],
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "Repaso de Scratch",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "Scratch y los Límites de la Programación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Presentación del curso y los proyectos a trabajar",
+        "Interfaz de Scratch: inicio de sesión, creación de proyectos y opciones de compartir",
+        "Objetos y fondos"
+      ],
+      "skills": [
+        "Programación en bloques"
+      ],
+      "finalProduct": "Retoman la interfaz de Scratch, crean un proyecto, exploran cómo compartirlo y repasan la modificación de objetos y escenarios.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Conocer los contenidos y los proyectos a trabajar en el curso",
+        "Familiarizarse con la interfaz de Scratch y sus diferentes secciones",
+        "Explorar las opciones de compartir proyectos en Scratch",
+        "Recordar cómo se modifican objetos y escenarios"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Cómo prepararías y compartirías un proyecto con los objetos y escenarios que necesitas?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "Asistente Virtual",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "Scratch y los Límites de la Programación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Repaso de variables, condicionales y bucles en Scratch",
+        "Planificación y diseño de un asistente virtual con programación clásica"
+      ],
+      "skills": [
+        "Programación en bloques",
+        "Pensamiento algorítmico"
+      ],
+      "finalProduct": "Repasan variables, condicionales y bucles y planifican las funciones de un asistente virtual construido con programación clásica.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Recordar los conceptos básicos de la programación clásica, como variables, condicionales y bucles",
+        "Diseñar y planificar la funcionalidad de un asistente virtual que se pueda desarrollar con la programación clásica"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué funciones podrá cumplir tu asistente usando variables, condiciones y bucles?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "Programación Clásica y sus Límites",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "Scratch y los Límites de la Programación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Qué es la programación clásica y cómo difiere de la programación en bloques",
+        "Programación de un asistente virtual con programación clásica en Scratch",
+        "Limitaciones de la programación clásica para tareas complejas"
+      ],
+      "skills": [
+        "Programación en bloques",
+        "Pensamiento crítico"
+      ],
+      "finalProduct": "Crean un asistente que realiza tareas específicas y analizan las ventajas y los límites de programar su comportamiento mediante reglas.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender qué es la programación clásica y en qué se diferencia de programar con bloques en Scratch",
+        "Desarrollar un programa utilizando un lenguaje de programación clásica con bloques en Scratch para crear un asistente virtual que realice tareas específicas"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué puede resolver tu asistente con reglas y qué situaciones quedan fuera de ellas?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "¿Qué es la IA?",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "¿Cómo Entender la Inteligencia Artificial?",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Definición de Inteligencia Artificial y sus características",
+        "Tipos de IA: predictiva, generativa y procesamiento del lenguaje natural",
+        "Ejemplos concretos de aplicaciones de IA"
+      ],
+      "skills": [
+        "Inteligencia Artificial",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Identifican características de la IA y distinguen IA predictiva, generativa y procesamiento del lenguaje natural con ejemplos cotidianos.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender qué es la Inteligencia Artificial (IA) y sus características",
+        "Identificar los principales tipos de IA, como la IA predictiva, la generativa y de procesamiento de lenguaje natural",
+        "Analizar ejemplos concretos de aplicaciones de IA"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué tipo de IA reconoces en este ejemplo y qué tarea realiza?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "¿Para Qué Sirve la IA?",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "¿Cómo Entender la Inteligencia Artificial?",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Usos de la IA en distintos sectores e industrias",
+        "Desafíos éticos de la IA: privacidad, discriminación y toma de decisiones automatizada",
+        "Principios éticos en IA: transparencia, equidad y responsabilidad"
+      ],
+      "skills": [
+        "Inteligencia Artificial",
+        "Ética de IA"
+      ],
+      "finalProduct": "Analizan usos de IA en distintos sectores y debaten privacidad, discriminación y decisiones automatizadas desde principios de transparencia, equidad y responsabilidad.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Identificar sectores en los que se utiliza la IA",
+        "Analizar casos concretos que demuestren cómo la IA ha transformado diferentes industrias",
+        "Comprender los desafíos éticos asociados con la implementación de la IA",
+        "Explorar principios éticos clave en el desarrollo y uso de la IA"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué riesgo ético presenta este uso de IA y cómo podrías abordarlo?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "¿Cómo Funciona la IA?",
+      "sourceCourse": "FUNDAMENTOS DE PROGRAMACIÓN E IA",
+      "sourceModule": "¿Cómo Entender la Inteligencia Artificial?",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Etapas clave del entrenamiento de IA: preparación de datos, selección de algoritmo y pruebas",
+        "Aprendizaje automático: fundamentos y tipos"
+      ],
+      "skills": [
+        "Machine Learning",
+        "Inteligencia Artificial"
+      ],
+      "finalProduct": "Conocen tipos de aprendizaje automático y recorren las etapas de preparación de datos, selección de algoritmos y pruebas de un modelo.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Familiarizarse con las etapas clave del entrenamiento de un algoritmo de IA, incluyendo la preparación de datos, la selección de algoritmos y las pruebas",
+        "Comprender los fundamentos del aprendizaje automático"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué datos y pruebas necesitas para saber si un modelo aprendió?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un asistente virtual y una explicación de las diferencias entre reglas programadas y aprendizaje con datos."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Introducción a Teachable Machine",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "Modelos de Aprendizaje",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Teachable Machine: descripción general e interfaz",
+        "Tipos de modelos: imagen, sonido y pose",
+        "Pruebas con modelos pre-entrenados y análisis de resultados"
+      ],
+      "skills": [
+        "Machine Learning"
+      ],
+      "finalProduct": "Recorren Teachable Machine, identifican modelos de imagen, sonido y pose y prueban modelos ya entrenados para analizar sus respuestas.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Identificar los diferentes tipos de modelos que se pueden entrenar en Teachable Machine, como modelos de imagen, de sonido y de pose",
+        "Realizar pruebas con modelos previamente entrenados en Teachable Machine y analizar los resultados obtenidos"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué reconoce este modelo y cómo cambia su respuesta ante distintos ejemplos?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "Entrenando tus Propios Modelos",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "Modelos de Aprendizaje",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Modelos de reconocimiento de imagen, sonido y pose",
+        "Entrenamiento de modelos con conjuntos de datos apropiados",
+        "Evaluación y refinamiento de modelos para mejorar la precisión"
+      ],
+      "skills": [
+        "Machine Learning"
+      ],
+      "finalProduct": "Entrenan modelos de imagen, sonido y pose con datos apropiados, evalúan sus resultados y los ajustan para reconocer ejemplos nuevos.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Entrenar distintos modelos utilizando conjuntos de datos apropiados",
+        "Evaluar y afinar modelos de reconocimiento para mejorar su precisión y capacidad de generalización"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué ejemplos nuevos necesitas probar y qué datos mejorarían el reconocimiento?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "Asistente Virtual 2.0",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "Modelos de Aprendizaje",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Entrenamiento de un modelo en Teachable Machine",
+        "Programación de un asistente virtual usando Inteligencia Artificial"
+      ],
+      "skills": [
+        "Machine Learning",
+        "Programación en bloques"
+      ],
+      "finalProduct": "Entrenan un modelo en Teachable Machine y lo integran al asistente virtual para que responda al reconocimiento de imágenes, sonidos o poses.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Entrenar un modelo en Teachable Machine",
+        "Aplicar el modelo entrenado en la programación del asistente virtual"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se transforma lo que reconoce el modelo en una respuesta de tu asistente?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "IA en Scratch: Introducción al Proyecto",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "IA en Scratch",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación del proyecto IA en Scratch",
+        "Alcance, objetivos, recursos y herramientas del proyecto",
+        "Ideación del proyecto"
+      ],
+      "skills": [
+        "Planificación de proyectos"
+      ],
+      "finalProduct": "Idean un proyecto de IA en Scratch y definen su alcance, objetivos, recursos y herramientas antes de comenzar a desarrollarlo.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Conocer el proyecto final del tramo",
+        "Definir el alcance y los objetivos del proyecto, así como los recursos y herramientas necesarios para su implementación"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué reconocerá la IA de tu proyecto y qué recursos necesitas para realizarlo?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Escenario y Personajes",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "IA en Scratch",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Planificación y diseño de fondos, personajes y sus movimientos"
+      ],
+      "skills": [
+        "Diseño de juegos",
+        "Programación en bloques"
+      ],
+      "finalProduct": "Planifican y diseñan los fondos, los personajes y sus movimientos para preparar la base visual del proyecto de IA.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Planificar y diseñar los personajes y escenarios necesarios para el proyecto"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué fondos, personajes y movimientos necesita la idea que planificaste?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Entrenar el Modelo",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "IA en Scratch",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Entrenamiento del modelo en Teachable Machine para el proyecto"
+      ],
+      "skills": [
+        "Machine Learning"
+      ],
+      "finalProduct": "Preparan ejemplos para el modelo de su proyecto, lo entrenan en Teachable Machine y lo prueban y ajustan antes de incorporarlo a Scratch.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Entrenar el modelo necesario para el proyecto, usando Teachable Machine"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿El modelo distingue los ejemplos de tu proyecto con suficiente confiabilidad?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Incorporar el Modelo",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "IA en Scratch",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Extensiones de Teachable Machine en Scratch",
+        "Incorporación del modelo entrenado al proyecto",
+        "Programación del comportamiento de los personajes usando IA"
+      ],
+      "skills": [
+        "Machine Learning",
+        "Programación en bloques"
+      ],
+      "finalProduct": "Exploran la extensión de Teachable Machine en Scratch, incorporan el modelo entrenado y programan las reacciones de los personajes.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Conocer el entorno de Scratch en el que se trabajará",
+        "Familiarizarse con los bloques de las extensiones que permite usar Scratch para incorporar IA en los proyectos",
+        "Incorporar el modelo entrenado y programar el comportamiento de los personajes"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué bloque conecta el resultado del modelo con la acción del personaje?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "IA en Scratch: Cierre del Proyecto",
+      "sourceCourse": "MACHINE LEARNING EN SCRATCH",
+      "sourceModule": "IA en Scratch",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación de proyectos terminados",
+        "Pruebas del proyecto y retroalimentación entre pares"
+      ],
+      "skills": [
+        "Comunicación efectiva",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Presentan y prueban sus proyectos de IA en Scratch y comparten retroalimentación para reconocer logros y proponer mejoras.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Presentar los proyectos finalizados y hacer una puesta en común de cada uno para reconocer posibles mejoras y destacar los puntos más logrados"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué prueba muestra el logro del proyecto y qué mejora sugieren tus compañeros?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Un proyecto en Scratch que incorpora un modelo entrenado y probado con muestras nuevas."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "Introducción a los Lenguajes Web",
+      "sourceCourse": "LENGUAJES VS. BLOQUES",
+      "sourceModule": "Lenguajes vs. Bloques",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Algoritmos, lenguajes de programación y código binario",
+        "Programación textual vs. programación en bloques",
+        "Internet, arquitectura cliente-servidor y tipos de archivos",
+        "Lenguajes de desarrollo web: HTML, CSS y JavaScript"
+      ],
+      "skills": [
+        "Pensamiento computacional",
+        "Alfabetización digital"
+      ],
+      "finalProduct": "Comparan programación textual y en bloques, repasan algoritmos y código binario y reconocen cliente-servidor, HTML, CSS y JavaScript en la web.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Repasar los conceptos básicos del lenguaje de programación y cómo se traducen las instrucciones humanas a código de máquina",
+        "Identificar los lenguajes de programación utilizados en el desarrollo web",
+        "Analizar las diferencias entre la programación con bloques, como Scratch, y la programación textual"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué función cumple cada lenguaje web y cómo se diferencia del trabajo con bloques?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página básica y funciones que relacionan bloques con HTML y JavaScript."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Bloques para JS",
+      "sourceCourse": "LENGUAJES VS. BLOQUES",
+      "sourceModule": "Lenguajes vs. Bloques",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "JavaScript como lenguaje de comportamiento web",
+        "Funciones: concepto, ejecución y sintaxis",
+        "Parámetros en funciones",
+        "Vinculación de archivos JavaScript con HTML mediante etiquetas <script>"
+      ],
+      "skills": [
+        "JavaScript",
+        "Funciones"
+      ],
+      "finalProduct": "Relacionan JavaScript con HTML mediante script y ejecutan funciones simples y con parámetros usando bloques de JavaScript.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender los conceptos fundamentales de las funciones en la programación y su importancia en la organización del código",
+        "Ejecutar funciones simples y con parámetros utilizando actividades de programación con bloques de JavaScript"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambia al ejecutar una función con distintos parámetros?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página básica y funciones que relacionan bloques con HTML y JavaScript."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "Bloques para HTML",
+      "sourceCourse": "LENGUAJES VS. BLOQUES",
+      "sourceModule": "Lenguajes vs. Bloques",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "HTML como lenguaje de marcado de hipertexto",
+        "Estructura básica de un documento HTML: configuración y contenido",
+        "Etiquetas HTML: apertura, cierre y contenido",
+        "Elementos básicos: <html>, <head>, <body>, <title>, <h1> y <p>"
+      ],
+      "skills": [
+        "HTML"
+      ],
+      "finalProduct": "Construyen con bloques una estructura HTML con html, head y body e incorporan title, un encabezado h1 y párrafos p.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender los conceptos básicos de la estructura de un documento HTML",
+        "Crear una estructura básica de HTML con los elementos <html>, <head> y <body>",
+        "Utilizar bloques HTML para crear encabezados principales y párrafos (<h1>, <p>) en una página web"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué elementos van en head y cuáles deben aparecer dentro de body?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página básica y funciones que relacionan bloques con HTML y JavaScript."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Botones y Eventos",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "Procesamiento de Información",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Botones como elementos de interacción en páginas web",
+        "Eventos y el evento onclick",
+        "Interfaz de usuario y elementos de interacción",
+        "Integración de HTML y JavaScript para crear interactividad"
+      ],
+      "skills": [
+        "JavaScript",
+        "Eventos"
+      ],
+      "finalProduct": "Crean un botón con bloques y le asocian un evento onclick para integrar HTML y JavaScript y dar interactividad a la página.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender el propósito y la importancia de los botones en la interfaz de usuario",
+        "Crear un botón y asociarle un evento onclick utilizando bloques"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué acción debe ejecutar la página cuando se hace clic en tu botón?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "Funciones",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "Procesamiento de Información",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Definición de funciones personalizadas en JavaScript",
+        "Estructura de una función: nombre y pasos a realizar",
+        "Modularización del código mediante funciones",
+        "Diferencia entre definir y ejecutar una función"
+      ],
+      "skills": [
+        "JavaScript",
+        "Funciones"
+      ],
+      "finalProduct": "Definen funciones personalizadas con nombre y pasos usando bloques y distinguen entre crear una función y ejecutarla.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender el concepto de funciones en programación, su utilidad en la modularización del código y su estructura",
+        "Crear funciones personalizadas que realizan tareas específicas utilizando la programación con bloques"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Dónde defines tu función y desde qué parte del programa la ejecutas?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "Diálogos del Navegador",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "Procesamiento de Información",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Modelo IPO: Entrada, Procesamiento, Salida y Almacenamiento",
+        "Diálogos del navegador: alert() y prompt()",
+        "Variables para almacenar información",
+        "Concatenación de texto para procesar datos"
+      ],
+      "skills": [
+        "JavaScript",
+        "Variables y tipos de datos"
+      ],
+      "finalProduct": "Piden datos con prompt(), los guardan en variables, concatenan textos y muestran el resultado con alert() para recorrer el modelo IPO.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Repasar el concepto de modelo IPO (Entrada, Proceso, Salida) y cómo se aplica en la programación",
+        "Utilizar funciones (alert y prompt) para manejar la entrada y salida de información y procesarla en un programa"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué dato entra por prompt(), cómo se procesa y qué muestra alert()?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 21,
+      "classTitle": "Formularios",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "Procesamiento de Información",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Formularios HTML como método de ingreso de datos",
+        "Tipos de campos de entrada: texto, número, email, contraseña, fecha y menú desplegable",
+        "Procesamiento de datos del formulario con variables",
+        "Modificación dinámica del contenido HTML para mostrar resultados"
+      ],
+      "skills": [
+        "HTML",
+        "Formularios web"
+      ],
+      "finalProduct": "Crean formularios con distintos campos, procesan los datos ingresados mediante variables y modifican el HTML para mostrar los resultados.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender los formularios HTML como método para el ingreso de datos del usuario",
+        "Reconocer distintos tipos de campos de entrada (texto, número, email, contraseña, fecha y menú desplegable)",
+        "Procesar los datos ingresados en un formulario utilizando variables",
+        "Modificar dinámicamente el contenido HTML para mostrar los resultados obtenidos"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Cómo pasan los datos del formulario a las variables y al resultado visible en la página?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 22,
+      "classTitle": "Bloques para CSS",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "¿Y el Diseño?",
+      "condition": "Opcional",
+      "sourceContents": [
+        "CSS como lenguaje de estilos para páginas web",
+        "Reglas CSS: selector, propiedad y valor",
+        "Propiedades de color: color de fuente y color de fondo",
+        "Propiedades de borde: grosor, tipo y color"
+      ],
+      "skills": [
+        "CSS"
+      ],
+      "finalProduct": "Usan bloques CSS para cambiar colores de fondo y texto y definir grosor, tipo y color de los bordes con reglas de selector, propiedad y valor.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender la importancia de la presentación visual en el diseño web",
+        "Cambiar el color de fondo y letra de un elemento web utilizando bloques",
+        "Comprender los conceptos de estilos de bordes y su aplicación en elementos HTML"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué selector, propiedad y valor necesitas para cambiar este color o borde?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 23,
+      "classTitle": "Header, Main, Footer y Listas",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "¿Y el Diseño?",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Etiquetas semánticas en HTML: concepto e importancia",
+        "Estructura semántica: <header>, <main> y <footer>",
+        "Listas ordenadas (<ol>) y listas desordenadas (<ul>)",
+        "Elementos anidados y estructura de cajas en HTML"
+      ],
+      "skills": [
+        "HTML semántico"
+      ],
+      "finalProduct": "Organizan una página con header, main y footer y crean listas ordenadas y desordenadas con ol, ul y li, reconociendo el anidamiento de elementos.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Comprender la importancia de las etiquetas semánticas en HTML para la estructura y accesibilidad de las páginas web",
+        "Utilizar etiquetas semánticas como <header>, <main> y <footer> para estructurar el contenido de una página web",
+        "Identificar cómo se pueden crear listas ordenadas (<ol>) y desordenadas (<ul>) junto al uso de ítems de listas (<li>) en HTML"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Qué contenido corresponde a header, main y footer y cómo se anidan los ítems de una lista?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    },
+    {
+      "classNumber": 24,
+      "classTitle": "Proyecto: Bloques Web",
+      "sourceCourse": "PÁGINAS WEB CON BLOQUES",
+      "sourceModule": "¿Y el Diseño?",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Integración de estructura, estilo e interactividad",
+        "Diseño y construcción de una página web completa usando bloques"
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Planifican y comienzan a construir una página web personal de temática libre integrando estructura HTML, estilos CSS e interactividad con JavaScript mediante bloques.",
+      "materials": [
+        "Computadora por estudiante o pareja con acceso a Scratch y un navegador actualizado.",
+        "Cuaderno o documento digital para algoritmos, storyboard, pruebas y portafolio.",
+        "Acceso docente a Playground, Piskel, Google Forms, Google Sites y Google Drive según la etapa elegida.",
+        "Para el tramo opcional de aprendizaje automático: Teachable Machine y un entorno compatible para incorporar modelos en Scratch.",
+        "Cámara o micrófono solo cuando el proyecto elegido requiera imágenes o sonidos; ofrecer muestras alternativas."
+      ],
+      "learningGoals": [
+        "Conocer la temática del proyecto final del tramo",
+        "Comenzar la planificación y desarrollo de una página web personal con temática libre aplicando los conocimientos adquiridos durante el curso"
+      ],
+      "theory": [],
+      "teacherPrep": [
+        "Revisar accesos, permisos, guardado de proyectos y disponibilidad de las herramientas antes de comenzar.",
+        "Preparar un ejemplo inicial y un registro de pruebas para comparar predicciones con resultados.",
+        "Definir las extensiones opcionales según los intereses del grupo y el tiempo disponible."
+      ],
+      "guidingQuestions": [
+        "¿Cómo integrarás estructura, estilos e interactividad en tu página personal?",
+        "¿Qué esperabas que ocurriera y qué mostró la prueba?",
+        "¿Cómo podrías explicar y mejorar tu proyecto para otra persona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El programa ejecuta acciones en un orden inesperado.",
+          "intervention": "Recorrer los bloques paso a paso y revisar el evento que inicia cada secuencia."
+        },
+        {
+          "problem": "Se repiten instrucciones sin reconocer un patrón.",
+          "intervention": "Señalar qué cambia y qué se mantiene antes de introducir un bucle."
+        },
+        {
+          "problem": "La producción no responde a las necesidades del usuario.",
+          "intervention": "Volver a la investigación, contrastar el prototipo con los datos y probar con un compañero."
+        },
+        {
+          "problem": "El modelo de IA falla con muestras nuevas.",
+          "intervention": "Revisar diversidad de datos, etiquetas y condiciones de prueba. Separar ejemplos de entrenamiento de los usados para evaluar."
+        }
+      ],
+      "evidence": [
+        "Una página que integra estructura semántica, estilos, eventos, formularios y funciones."
+      ],
+      "differentiation": [
+        "Ofrecer secuencias incompletas, diagramas y ejemplos para quienes necesitan apoyo.",
+        "Alternar roles de programación y revisión en parejas y permitir explicar antes de escribir.",
+        "Usar los proyectos opcionales para ampliar el recorrido sin reemplazar el núcleo obligatorio."
+      ],
+      "extension": "Adaptar un proyecto a otro usuario o contexto y justificar los cambios usando pruebas y criterios de diseño.",
+      "careNote": "Trabajar con cuentas y permisos definidos por la institución, datos ficticios y recursos con autorización de uso. Evitar datos personales en encuestas, formularios y proyectos públicos. Para entrenar modelos, usar objetos, dibujos o muestras autorizadas; ofrecer alternativas a cámara y micrófono. Verificar las respuestas de IA y conversar sobre sesgos y errores antes de compartir resultados."
+    }
+  ],
+  "program": {
+    "id": "kick-off",
+    "name": "Kick Off",
+    "levels": [
+      {
+        "id": "kick-off-1",
+        "label": "Kick Off 1",
+        "title": "Fundamentos y Lógica con Bloques"
+      },
+      {
+        "id": "kick-off-2",
+        "label": "Kick Off 2",
+        "title": "Creación de Juegos con Bloques"
+      },
+      {
+        "id": "kick-off-3",
+        "label": "Kick Off 3",
+        "title": "Bloques e Inteligencia Artificial"
+      }
+    ]
+  },
+  "summary": "24 clases en 4 cursos: 9 obligatorias y 15 complementarias. El nivel certifica por curso completado. El certificado detalla los cursos completados al 100% en la plataforma."
+}

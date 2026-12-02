@@ -1,0 +1,2501 @@
+{
+  "id": "senior-tracks-javascript-1",
+  "name": "Senior Track 1",
+  "levelTitle": "Datos, JavaScript y Gestión de Proyectos",
+  "theme": "office-teacher-site",
+  "purpose": "Integrar programación, datos y digital mindset para construir una base común del recorrido avanzado. En JavaScript se trabaja con estructuras de datos y métodos básicos; en datos, con hojas de cálculo; y de manera transversal, con metodologías ágiles para desarrollar proyectos digitales.",
+  "outcome": "Una estrategia de medición, hojas de cálculo con tablas dinámicas y gráficos, y programas en JavaScript que organizan información con arrays y objetos. Según los cursos opcionales, un datatón, un buscador simple y un proyecto ágil documentado.",
+  "learningGoals": [
+    "Distinguir datos de información y definir métricas, KPIs y OKRs para una estrategia de medición.",
+    "Organizar y resumir datos en hojas de cálculo con agregaciones, tablas dinámicas y gráficos.",
+    "Aplicar funciones, condicionales y DOM para modificar una interfaz según la interacción del usuario.",
+    "Organizar y manipular información con arrays, objetos y estructuras combinadas.",
+    "Planificar y desarrollar proyectos digitales con metodologías ágiles."
+  ],
+  "stageLabel": "Curso",
+  "stages": [
+    "INTRODUCCIÓN A DATA ANALYTICS",
+    "HOJAS DE CÁLCULO",
+    "DATATÓN",
+    "JS: REPASO",
+    "JS: ESTRUCTURAS DE DATOS",
+    "JS: PROYECTO BUSCADOR SIMPLE",
+    "DIGITAL MINDSET"
+  ],
+  "boundaries": [
+    0,
+    4,
+    11,
+    12,
+    15,
+    21,
+    24,
+    31
+  ],
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "¿Qué es Data Analytics?",
+      "sourceCourse": "INTRODUCCIÓN A DATA ANALYTICS",
+      "sourceModule": "Introducción a Analytics",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "El mundo de Data Analytics y su importancia en las disciplinas digitales",
+        "Datos, información y valor agregado",
+        "Jerarquía DIKW y Data Analytics Journey"
+      ],
+      "skills": [
+        "Alfabetización de datos",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Distinguen datos de información, recorren la jerarquía DIKW y el Data Analytics Journey y analizan el aporte de la IA a las decisiones basadas en evidencia.",
+      "learningGoals": [
+        "Presentar los aspectos principales del recorrido",
+        "Comparar los procesos de Data Analytics con métodos de aprendizaje de otras disciplinas",
+        "Verificar la diferencia entre 'Datos' e 'Información' y su valor añadido",
+        "Analizar cómo la IA procesa grandes volúmenes de datos, identifica patrones y respalda decisiones basadas en evidencia"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué transformación convierte estos datos en información útil para decidir?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de medición con indicadores, visualizaciones y explicaciones basadas en datos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "KPIs y OKRs",
+      "sourceCourse": "INTRODUCCIÓN A DATA ANALYTICS",
+      "sourceModule": "Introducción a Analytics",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Estrategias de medición y selección de indicadores relevantes",
+        "Indicadores Clave de Performance (KPI): el caso de las Redes Sociales",
+        "Objetivos SMART y el marco de OKRs"
+      ],
+      "skills": [
+        "Alfabetización de datos",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Comparan métricas, KPIs y OKRs con campañas en redes sociales, formulan objetivos SMART y usan IA para revisar la claridad de los indicadores.",
+      "learningGoals": [
+        "Distinguir los conceptos de métrica, KPI y OKR identificando las claves para su correcta implementación",
+        "Diferenciar ejemplos de campañas en Redes Sociales",
+        "Comprender el rol de KPIs y OKRs en la evaluación del desempeño y utilizar IA para revisar y mejorar su claridad y coherencia"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Este indicador permite comprobar el objetivo o solo describe una actividad?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de medición con indicadores, visualizaciones y explicaciones basadas en datos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "Visualización de Datos",
+      "sourceCourse": "INTRODUCCIÓN A DATA ANALYTICS",
+      "sourceModule": "Introducción a Analytics",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Data Visualization y Storytelling",
+        "Diferencias entre datos continuos, discretos y categóricos",
+        "Tipos de gráfico, su lectura y adecuación a lo que se quiere representar",
+        "Interpretación del apilamiento en gráficos de barra y área"
+      ],
+      "skills": [
+        "Visualización de datos",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Clasifican datos continuos, discretos y categóricos e interpretan gráficos y apilamientos, comparando la lectura humana con la asistida por IA.",
+      "learningGoals": [
+        "Determinar la importancia de la visualización y del storytelling aplicado a Data Visualization",
+        "Diferenciar tipos de gráficos, su lectura e interpretación y los tipos de datos que representan",
+        "Entender cómo los gráficos permiten comunicar hallazgos y cómo la IA puede generar o interpretar visualizaciones",
+        "Comparar la interpretación humana y la automatizada para fortalecer el pensamiento visual"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué tipo de gráfico permite comunicar mejor estos datos y qué muestra su apilamiento?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de medición con indicadores, visualizaciones y explicaciones basadas en datos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "Manipulación de Datos",
+      "sourceCourse": "INTRODUCCIÓN A DATA ANALYTICS",
+      "sourceModule": "Introducción a Analytics",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Data Analytics Journey",
+        "Problemas en los datos fuente",
+        "Hojas de cálculo: introducción y fórmulas básicas"
+      ],
+      "skills": [
+        "Alfabetización de datos",
+        "Excel/Sheets",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Detectan inconsistencias en datos, realizan operaciones básicas en hojas de cálculo y exploran funciones asistidas por IA para organizar y resumir información.",
+      "learningGoals": [
+        "Comprender el concepto de procesamiento de datos y las etapas de Data Manipulation",
+        "Detectar problemas e inconsistencias en ejemplos de datos provistos",
+        "Aplicar fórmulas para cálculos simples en Hojas de Cálculo",
+        "Organizar y transformar datos con IA integrada para cálculos, fórmulas y resúmenes"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué inconsistencia debes corregir antes de calcular o resumir estos datos?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de medición con indicadores, visualizaciones y explicaciones basadas en datos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "Gráficos Simples",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Fundamentos de Hojas de Cálculo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Creación de gráficos simples en hojas de cálculo",
+        "Gráfico de líneas, barras y torta",
+        "Gráfico de dos líneas"
+      ],
+      "skills": [
+        "Excel/Sheets",
+        "Visualización de datos",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Crean columnas calculadas y gráficos de líneas, barras, torta y áreas, eligiendo la representación adecuada para cada serie de datos.",
+      "learningGoals": [
+        "Crear gráficos simples en hojas de cálculo: líneas, barras, torta, áreas, de una o más series de datos",
+        "Crear columnas calculadas a partir de operaciones simples",
+        "Elegir adecuadamente el tipo de gráfico y realizar inferencias a partir de la visualización",
+        "Seleccionar el tipo de visualización adecuado según la naturaleza de los datos y aprovechar la IA para mejorar la presentación gráfica"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué comparación necesitas mostrar y qué gráfico la hace más clara?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "Recuentos Simples",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Fundamentos de Hojas de Cálculo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Funciones de agregación simples en hojas de cálculo: CONTARA(), SUMA(), PROMEDIO(), MAX(), MIN(), UNIQUE(), COUNTUNIQUE()"
+      ],
+      "skills": [
+        "Excel/Sheets"
+      ],
+      "finalProduct": "Aplican CONTARA, SUMA, PROMEDIO, MAX, MIN, UNIQUE y COUNTUNIQUE para resumir datos y distinguir conteos de sumas, revisando posibles errores.",
+      "learningGoals": [
+        "Identificar casos de uso apropiados y aplicar las funciones CONTARA(), SUMA(), PROMEDIO(), MAX(), MIN(), UNIQUE(), COUNTUNIQUE()",
+        "Verificar la diferencia entre recuentos y sumas",
+        "Interpretar indicadores obtenidos y detectar errores"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Necesitas contar registros, sumar valores o contar elementos distintos?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Recuentos Condicionales",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Fundamentos de Hojas de Cálculo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Recuento y promedio condicional: CONTAR.SI(), SUMAR.SI(), PROMEDIO.SI()"
+      ],
+      "skills": [
+        "Excel/Sheets"
+      ],
+      "finalProduct": "Segmentan datos mediante CONTAR.SI, SUMAR.SI y PROMEDIO.SI y comparan cómo cambia una métrica al aplicar distintos criterios.",
+      "learningGoals": [
+        "Identificar casos de uso apropiados y necesarios",
+        "Aplicar las fórmulas CONTAR.SI(), SUMAR.SI() y PROMEDIO.SI()"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué criterio selecciona los registros que deben entrar en este cálculo?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "Explorando un Dashboard",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Tablas Dinámicas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Repaso de funciones en hojas de cálculo (agregación simple y condicional)",
+        "Dashboards: componentes y elementos interactivos",
+        "Presentación de la propuesta del trayecto"
+      ],
+      "skills": [
+        "Dashboards",
+        "Alfabetización de datos"
+      ],
+      "finalProduct": "Repasan agregaciones simples y condicionales y exploran un dashboard de Looker Studio identificando métricas, dimensiones, filtros y segmentaciones.",
+      "learningGoals": [
+        "Repasar los contenidos abordados en el trayecto de DATA anterior",
+        "Interactuar con un Dashboard en Google Looker Studio: filtrar, segmentar, alternar métricas y reordenar visualizaciones",
+        "Reconocer métricas y dimensiones en un Dashboard y en gráficos puntuales"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué métrica cambia al aplicar un filtro y qué dimensión organiza sus resultados?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "Filas, Columnas y Valores",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Tablas Dinámicas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Las dimensiones de una tabla dinámica: filas y columnas",
+        "Los valores de una tabla dinámica y las funciones de agregación"
+      ],
+      "skills": [
+        "Excel/Sheets",
+        "Tablas dinámicas"
+      ],
+      "finalProduct": "Construyen tablas dinámicas simples, colocan dimensiones en filas y columnas y eligen agregaciones para resumir los valores.",
+      "learningGoals": [
+        "Crear tablas dinámicas simples (un único valor, un único desglose por columnas y filas)"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué dimensión debe ir en filas y qué función resume los valores?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "Jerarquías y Filtros Internos",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Tablas Dinámicas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Tablas dinámicas jerarquizadas (varias dimensiones) y de múltiples valores",
+        "Filtros de tablas dinámicas"
+      ],
+      "skills": [
+        "Excel/Sheets",
+        "Tablas dinámicas"
+      ],
+      "finalProduct": "Amplían tablas dinámicas con jerarquías, varios valores, totales y filtros internos y analizan rutas de conversión y puntos de abandono.",
+      "learningGoals": [
+        "Crear tablas dinámicas jerarquizadas (más de un valor, varios desgloses por columnas y/o filas)",
+        "Configurar cálculo de totales y subtotales a lo largo de filas/columnas",
+        "Filtrar la información a mostrar en las tablas dinámicas",
+        "Interpretar rutas de navegación y puntos de abandono de un funnel utilizando insights automáticos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué nivel de desglose permite localizar el punto de abandono del funnel?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Gráficos",
+      "sourceCourse": "HOJAS DE CÁLCULO",
+      "sourceModule": "Data: Tablas Dinámicas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Gráficos en hojas de cálculo creados desde tablas dinámicas",
+        "Looker Studio: visualizaciones e insights automáticos"
+      ],
+      "skills": [
+        "Visualización de datos",
+        "Dashboards"
+      ],
+      "finalProduct": "Generan gráficos desde tablas dinámicas, conectan los datos con Looker Studio y evalúan si las visualizaciones e insights automáticos aportan al análisis.",
+      "learningGoals": [
+        "Crear gráficos a partir de tablas dinámicas configuradas estratégicamente",
+        "Generar visualizaciones e insights automáticos con Looker Studio y evaluar qué información aporta valor real al análisis"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La visualización automática responde a tu pregunta o necesita ajustes?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una hoja de cálculo con agregaciones, recuentos condicionales, tablas dinámicas y gráficos interpretados."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Datatón",
+      "sourceCourse": "DATATÓN",
+      "sourceModule": "Datatón",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Dataset (conjunto de datos): exploración, análisis y presentación de insights"
+      ],
+      "skills": [
+        "Alfabetización de datos",
+        "Trabajo bajo presión",
+        "Colaboración en equipo"
+      ],
+      "finalProduct": "Trabajan en equipos sobre un dataset con tiempo limitado, siguen el Data Analytics Journey y presentan hallazgos y conclusiones en una exposición ejecutiva.",
+      "learningGoals": [
+        "Realizar una inmersión en un modelo de datos basándose en el Proceso de Data Analytics",
+        "Crear una presentación para desarrollar los Insights obtenidos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué hallazgo puede sostener tu equipo con los datos y cómo lo comunicará?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Una presentación de hallazgos obtenidos al explorar y analizar un conjunto de datos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Funciones",
+      "sourceCourse": "JS: REPASO",
+      "sourceModule": "Repaso de JavaScript",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Declaración y llamada de funciones."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Funciones"
+      ],
+      "finalProduct": "Declaran y llaman funciones en JavaScript, resuelven ejercicios de modularización y revisan cómo reutilizar la lógica sin repetir instrucciones.",
+      "learningGoals": [
+        "Comprender la estructura y propósito de una función.",
+        "Aplicar funciones para modularizar y reutilizar lógica."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué instrucciones conviene agrupar y desde dónde se llama a la función?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Funciones y condicionales que modifican la interfaz mediante el DOM según la interacción del usuario."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "Condicionales",
+      "sourceCourse": "JS: REPASO",
+      "sourceModule": "Repaso de JavaScript",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "if, else if, else.",
+        "Operadores lógicos y comparaciones.",
+        "Flujo de decisión."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Lógica condicional"
+      ],
+      "finalProduct": "Implementan decisiones con if, else if y else y operadores de comparación y lógicos, probando distintos escenarios de ejecución.",
+      "learningGoals": [
+        "Comprender cómo funcionan las estructuras condicionales.",
+        "Implementar decisiones lógicas según distintas condiciones."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué condición activa cada rama y qué pasa cuando ninguna se cumple?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Funciones y condicionales que modifican la interfaz mediante el DOM según la interacción del usuario."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "DOM y Condicionales",
+      "sourceCourse": "JS: REPASO",
+      "sourceModule": "Repaso de JavaScript",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Selección de elementos del DOM.",
+        "Manipulación básica: innerHTML, classList, estilos.",
+        "Condiciones aplicadas a interacciones en pantalla."
+      ],
+      "skills": [
+        "Uso del DOM",
+        "Uso de JavaScript"
+      ],
+      "finalProduct": "Seleccionan elementos del DOM y combinan condicionales con innerHTML, classList y estilos para que la interfaz responda a las acciones del usuario.",
+      "learningGoals": [
+        "Manipular elementos del DOM utilizando condicionales para cambiar el estado de la interfaz.",
+        "Integrar lógica dinámica según la interacción del usuario."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué condición del usuario determina el contenido o estilo que debe cambiar?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Funciones y condicionales que modifican la interfaz mediante el DOM según la interacción del usuario."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Introducción a las Estructuras de Datos",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras de Datos Simples",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Concepto de estructura de datos en JavaScript."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Estructuras de datos"
+      ],
+      "finalProduct": "Analizan qué es una estructura de datos y comparan casos de uso para elegir cómo organizar la información de un problema en JavaScript.",
+      "learningGoals": [
+        "Familiarizarse con las principales estructuras de datos en JavaScript."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La información necesita una colección ordenada o propiedades que describan una entidad?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "Arrays",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras de Datos Simples",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Declaración de arrays.",
+        "Acceso por índice.",
+        "Métodos básicos: length."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Arrays y objetos"
+      ],
+      "finalProduct": "Declaran arrays, consultan length y practican cómo agregar, acceder y modificar elementos mediante índices en colecciones ordenadas.",
+      "learningGoals": [
+        "Comprender la estructura y funcionamiento de un array.",
+        "Utilizar métodos básicos para agregar, acceder y modificar elementos."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué índice corresponde al elemento que buscas y cómo cambia length al agregar datos?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Objetos",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras de Datos Simples",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Propiedades y valores.",
+        "Acceso por punto y corchetes.",
+        "Modificación de propiedades."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Arrays y objetos"
+      ],
+      "finalProduct": "Crean objetos para representar entidades y leen y modifican sus propiedades con notación de punto y corchetes.",
+      "learningGoals": [
+        "Comprender cómo se estructuran los datos en forma de objetos.",
+        "Crear y manipular objetos para representar información más compleja."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué propiedad representa cada dato y cómo accedes a su valor?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "Estructuras Combinadas 1",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras Combinadas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Arrays dentro de objetos.",
+        "Objetos con arrays."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Arrays y objetos"
+      ],
+      "finalProduct": "Combinan arrays dentro de objetos y objetos dentro de arrays y practican el acceso y la actualización de datos anidados.",
+      "learningGoals": [
+        "Comprender cómo combinar arrays y objetos en una misma estructura.",
+        "Identificar ventajas y usos comunes de estructuras anidadas."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué niveles de array y objeto debes atravesar para llegar al dato?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "Estructuras Combinadas 2",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras Combinadas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Manipulación de estructuras combinadas: acceso, modificación e iteración."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Arrays y objetos"
+      ],
+      "finalProduct": "Profundizan el recorrido y la transformación de estructuras anidadas, resuelven problemas de actualización y comparan las estrategias utilizadas.",
+      "learningGoals": [
+        "Profundizar en el acceso y modificación de estructuras anidadas.",
+        "Resolver problemas que requieran recorrer y actualizar datos combinados."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Cómo actualizarás la información anidada sin modificar otros datos de la estructura?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 21,
+      "classTitle": "Método Find",
+      "sourceCourse": "JS: ESTRUCTURAS DE DATOS",
+      "sourceModule": "Estructuras Combinadas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método .find(): sintaxis y casos de uso."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Arrays y objetos"
+      ],
+      "finalProduct": "Aplican find() sobre arrays para recuperar un elemento que cumple una condición y comparan su comportamiento con otras formas de búsqueda.",
+      "learningGoals": [
+        "Comprender el funcionamiento del método find() sobre arrays.",
+        "Aplicar find() para recuperar elementos según una condición específica."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué condición identifica el elemento y qué devuelve find() si no hay coincidencias?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Programas que representan información con arrays, objetos y estructuras combinadas, y recuperan elementos con find()."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 22,
+      "classTitle": "Introducción al Proyecto",
+      "sourceCourse": "JS: PROYECTO BUSCADOR SIMPLE",
+      "sourceModule": "Proyecto Buscador Simple",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación del proyecto integrador: Buscador Simple."
+      ],
+      "skills": [
+        "Planificación de proyectos"
+      ],
+      "finalProduct": "Conocen los requisitos del Buscador Simple, planifican su alcance y descomponen el desarrollo en tareas individuales y de equipo.",
+      "learningGoals": [
+        "Identificar el objetivo general y los requisitos del proyecto."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué datos buscará el usuario y qué tareas necesitas completar para mostrar el resultado?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un buscador interactivo que integra datos, condicionales y DOM, validado y entregado."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 23,
+      "classTitle": "Desarrollo del Buscador",
+      "sourceCourse": "JS: PROYECTO BUSCADOR SIMPLE",
+      "sourceModule": "Proyecto Buscador Simple",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Lógica del buscador: integración de datos, condicionales y DOM."
+      ],
+      "skills": [
+        "Uso de JavaScript",
+        "Uso del DOM",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Desarrollan el Buscador Simple combinando datos, condicionales y DOM y prueban búsquedas para revisar las respuestas de la interfaz.",
+      "learningGoals": [
+        "Implementar la lógica principal de un buscador interactivo.",
+        "Integrar datos y condicionales para obtener resultados relevantes."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La búsqueda conecta el dato ingresado con el registro correcto y su resultado en pantalla?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un buscador interactivo que integra datos, condicionales y DOM, validado y entregado."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 24,
+      "classTitle": "Cierre del Proyecto",
+      "sourceCourse": "JS: PROYECTO BUSCADOR SIMPLE",
+      "sourceModule": "Proyecto Buscador Simple",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Integración final del buscador: validación, ajustes y entrega."
+      ],
+      "skills": [
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Integran y validan el buscador, depuran errores, ajustan la experiencia de uso y presentan el proyecto terminado al grupo.",
+      "learningGoals": [
+        "Integrar todas las funcionalidades desarrolladas en un producto final.",
+        "Validar el funcionamiento y realizar los ajustes necesarios."
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué prueba final demuestra que el buscador responde correctamente a los casos previstos?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un buscador interactivo que integra datos, condicionales y DOM, validado y entregado."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 25,
+      "classTitle": "Digital Mindset",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Mentalidad Ágil",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Metodologías Ágiles",
+        "Contexto y mundo digital",
+        "Digital Mindset (Mentalidad digital) y valores digitales",
+        "Factor humano y habilidades necesarias para la transformación digital"
+      ],
+      "skills": [
+        "Transformación digital",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Exploran Digital Mindset y metodologías ágiles y usan IA como apoyo para definir y mejorar el brief o elevator pitch de un proyecto.",
+      "learningGoals": [
+        "Conocer una nueva manera de administrar, planificar y ejecutar un proyecto",
+        "Debatir y analizar el contexto de la cuarta revolución industrial",
+        "Comprender cómo las IA creativas pueden asistir en la generación de ideas y en la planificación de proyectos digitales",
+        "Aplicar herramientas de IA para definir un brief o elevator pitch que sintetice la propuesta de un proyecto digital"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿El brief comunica con claridad el problema y la propuesta del equipo?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 26,
+      "classTitle": "Transformación Digital",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Mentalidad Ágil",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Dimensiones de la transformación digital",
+        "Análisis e ideas del proyecto",
+        "Trello: gestión de tareas del proyecto"
+      ],
+      "skills": [
+        "Transformación digital",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Analizan casos de transformación digital y priorizan tareas en un tablero de Trello con apoyo de IA, revisando las decisiones del equipo.",
+      "learningGoals": [
+        "Conocer las principales dimensiones de la transformación digital",
+        "Analizar casos de éxito",
+        "Familiarizarse con la herramienta de trabajo Trello y armar la lista de tareas del proyecto",
+        "Analizar qué implica la transformación digital y de qué manera la IA impulsa cambios significativos en distintos sectores",
+        "Utilizar IA para priorizar información según impacto, desarrollando una mirada crítica y analítica"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué criterio justifica el orden de prioridad de las tareas del tablero?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 27,
+      "classTitle": "Scrum, Backlog y Sprint",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Scrum",
+        "Backlog",
+        "Sprint"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Desglosan el proyecto en historias de usuario e ítems de backlog y los organizan en sprints de Trello definiendo roles de trabajo.",
+      "learningGoals": [
+        "Introducir y practicar metodologías ágiles aplicando Scrum",
+        "Analizar y reformular los lineamientos del proyecto grupal",
+        "Etiquetar y organizar las tareas en Trello en Sprints",
+        "Explorar cómo la IA puede facilitar la organización de tareas, objetivos y categorías de trabajo",
+        "Emplear herramientas de IA para organizar un backlog en sprints"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué historia de usuario resuelve cada tarea y en qué sprint puede completarse?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 28,
+      "classTitle": "Daily y Sprint 1",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Daily (evento): definición y dinámica",
+        "Primer Sprint: planificación y ejecución"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)",
+        "Comunicación efectiva"
+      ],
+      "finalProduct": "Simulan una daily, ejecutan el primer sprint y documentan acuerdos y avances con minutas asistidas por IA para revisar la comunicación del equipo.",
+      "learningGoals": [
+        "Repasar la metodología Scrum y profundizar en la ceremonia Daily",
+        "Realizar la primera Daily y el primer Sprint",
+        "Reconocer la importancia de la comunicación breve y estructurada en entornos ágiles",
+        "Utilizar IA para generar una minuta a partir de una reunión simulada"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué avance, próximo paso y bloqueo necesita comunicar cada integrante en la daily?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 29,
+      "classTitle": "Sprint 2",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Práctica: segundo sprint del proyecto"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)",
+        "Colaboración en equipo"
+      ],
+      "finalProduct": "Revisan el backlog, acuerdan los objetivos del segundo sprint, avanzan en las entregas y actualizan el estado de las tareas en el tablero.",
+      "learningGoals": [
+        "Realizar el segundo sprint del proyecto grupal"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué entrega debe completarse en el segundo sprint y qué tarea está bloqueada?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 30,
+      "classTitle": "Sprint 3",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Práctica: tercer sprint del proyecto"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)",
+        "Colaboración en equipo"
+      ],
+      "finalProduct": "Ejecutan el tercer sprint, resuelven imprevistos e integran los entregables finales, cerrando tareas antes de la presentación del proyecto.",
+      "learningGoals": [
+        "Realizar el tercer sprint del proyecto grupal"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué falta integrar para que el equipo pueda presentar una entrega completa?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    },
+    {
+      "classNumber": 31,
+      "classTitle": "Retrospectiva Final",
+      "sourceCourse": "DIGITAL MINDSET",
+      "sourceModule": "Metodología Scrum",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación de proyectos",
+        "Retrospectiva: aprendizajes, desafíos y ajustes del proceso"
+      ],
+      "skills": [
+        "Metodologías ágiles (Scrum, Kanban)",
+        "Comunicación efectiva",
+        "Pensamiento crítico"
+      ],
+      "finalProduct": "Presentan los proyectos y realizan una retrospectiva con autoevaluación y devolución formativa para identificar aprendizajes y mejoras del trabajo en equipo.",
+      "learningGoals": [
+        "Analizar y reflexionar en retrospectiva sobre el trabajo de todos los proyectos realizados en grupo",
+        "Presentar el proyecto",
+        "Reflexionar sobre el proceso de trabajo para identificar aprendizajes, desafíos y oportunidades de mejora",
+        "Utilizar IA como herramienta de autocrítica y evaluación del propio desempeño"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja con navegador actualizado y editor de HTML, CSS y JavaScript.",
+        "Hojas de cálculo, Looker Studio y datasets ficticios o públicos adecuados a cada proyecto.",
+        "Consola del navegador y APIs de prueba para los cursos de DOM y APIs.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, dashboards, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el editor, las hojas de cálculo, Looker Studio, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de código, cálculos, gráficos y prototipos.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué práctica conservarían y cuál cambiarían en el próximo proyecto?",
+        "¿Qué estructura de datos representa mejor la información de la aplicación?",
+        "¿Qué esperabas que mostrara la consola, la hoja o el dashboard, y qué mostró?",
+        "¿Qué evidencia sostiene la conclusión o la decisión de diseño?",
+        "¿Qué parte del trabajo apoyó la IA y qué decisiones quedaron a cargo del equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o graficar."
+        },
+        {
+          "problem": "Se confunde el acceso a arrays y objetos anidados.",
+          "intervention": "Dibujar la estructura, mostrarla en consola y acceder nivel por nivel antes de escribir la expresión completa."
+        },
+        {
+          "problem": "Los elementos creados no aparecen en la página.",
+          "intervention": "Comprobar que el elemento se agregó con append() al contenedor correcto y que el selector encuentra ese contenedor."
+        },
+        {
+          "problem": "La solicitud a la API falla o devuelve datos inesperados.",
+          "intervention": "Revisar la URL, los parámetros y la pestaña de red; mostrar la respuesta antes de recorrerla y usarla en el DOM."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se acepta una propuesta generada con IA sin revisarla.",
+          "intervention": "Contrastar con evidencia, revisar sesgos y documentar qué se conservó, qué se cambió y por qué."
+        }
+      ],
+      "evidence": [
+        "Un proyecto colaborativo con backlog, sprints, comunicación y retrospectiva documentada."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis, diseño y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante los proyectos y cursos opcionales de JavaScript, marketing, diseño o usabilidad."
+      ],
+      "extension": "Aplicar el análisis, el sitio o el prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados y APIs de prueba. No publicar claves, contraseñas ni datos personales en el código, los repositorios, las hojas de cálculo o los dashboards. Mantener la revisión humana de los contenidos generados con IA y de las conclusiones."
+    }
+  ],
+  "program": {
+    "id": "senior-tracks-javascript",
+    "name": "Senior Tracks Mixtos",
+    "levels": [
+      {
+        "id": "senior-tracks-javascript-1",
+        "label": "Senior Track 1",
+        "title": "Datos, JavaScript y Gestión de Proyectos"
+      },
+      {
+        "id": "senior-tracks-javascript-2",
+        "label": "Senior Track 2",
+        "title": "Interfaces Interactivas, Marketing y Datos"
+      },
+      {
+        "id": "senior-tracks-javascript-3",
+        "label": "Senior Track 3",
+        "title": "Interfaz, APIs y BI"
+      }
+    ]
+  },
+  "summary": "31 clases en 7 cursos: 20 obligatorias y 11 complementarias. El certificado detalla los cursos completados al 100% en la plataforma."
+}

@@ -1,0 +1,4195 @@
+{
+  "id": "ofimatica",
+  "name": "Herramientas Profesionales",
+  "theme": "office-teacher-site",
+  "purpose": "Desarrollar autonomía para organizar información, producir documentos, analizar datos y coordinar entregas. El curso integra accesibilidad, seguridad, verificación de IA y automatización con herramientas transferibles.",
+  "outcome": "Un portafolio de entregas digitales y un proyecto integrador con documentos, datos, coordinación y evidencia de controles de calidad.",
+  "stages": [
+    "Base de trabajo digital",
+    "Comunicar y entregar",
+    "Coordinar y proteger",
+    "Trabajo preparado para el futuro"
+  ],
+  "boundaries": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "stageLabel": "Módulo",
+  "summary": "20 clases obligatorias de 40 minutos, organizadas en 4 módulos. El certificado requiere completar al 100% los recursos obligatorios del curso en la plataforma.",
+  "units": [
+    {
+      "levelId": "archivos-en-orden",
+      "classNumber": 1,
+      "whyThisClass": "Encontrar, nombrar y versionar archivos es una habilidad invisible que sostiene todo el trabajo digital. Sin un sistema compartido, los equipos repiten tareas, envían copias equivocadas y pierden tiempo buscando.",
+      "finalProduct": "Una carpeta de proyecto con cinco archivos ubicados, renombrados, versionados y comprobados mediante búsqueda.",
+      "optionalDemoMaterials": [
+        "Cinco tarjetas con nombres ambiguos: final, final2, nuevo, cosas y copia.",
+        "Cuatro sobres que representen carpetas por tipo.",
+        "Una tarjeta v01, v02 y v03 para ordenar versiones."
+      ],
+      "careNote": "Usar únicamente archivos ficticios. No mostrar rutas, nombres de usuario, documentos personales ni carpetas reales del dispositivo docente.",
+      "learningGoals": [
+        "Distinguir archivo, carpeta, extensión y versión",
+        "Aplicar un patrón común de nombres",
+        "Conservar versiones que permitan volver atrás",
+        "Comprobar que otra persona puede encontrar la entrega vigente"
+      ],
+      "theory": [
+        {
+          "title": "Estructura",
+          "explanation": "Las carpetas agrupan archivos mediante una regla que el equipo comparte.",
+          "example": "Documentos, Datos, Imágenes y Presentaciones."
+        },
+        {
+          "title": "Nombre descriptivo",
+          "explanation": "Un buen nombre anticipa tema, contenido y fecha sin abrir el archivo.",
+          "example": "feria_agenda_2026-09-08_v03.doc"
+        },
+        {
+          "title": "Versión",
+          "explanation": "El número registra el orden de las revisiones y evita finales ambiguos.",
+          "example": "v03 es posterior a v02; ambas pueden conservarse."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Extensión",
+          "meaning": "Parte final que indica el tipo de archivo."
+        },
+        {
+          "term": "Convención",
+          "meaning": "Regla compartida para nombrar u ordenar."
+        },
+        {
+          "term": "Versión",
+          "meaning": "Estado numerado de un trabajo."
+        },
+        {
+          "term": "Ruta",
+          "meaning": "Ubicación de un archivo dentro de carpetas."
+        }
+      ],
+      "teacherPrep": [
+        "Probar el organizador y su búsqueda.",
+        "Escribir el patrón tema_tipo_fecha_versión.extensión.",
+        "Preparar un contraejemplo con dos “finales”.",
+        "Acordar que no se borran versiones durante la simulación."
+      ],
+      "guidingQuestions": [
+        "¿Cómo guardamos un trabajo para que cualquiera pueda encontrar la versión correcta?",
+        "¿Qué podrías saber sin abrir el archivo?",
+        "¿Dos personas ordenarían estos nombres de la misma forma?",
+        "¿Qué dato distingue una revisión de otra?",
+        "¿Cómo comprobarías que el sistema funciona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Agregan muchos datos pero sin patrón.",
+          "intervention": "Pide que repitan siempre el mismo orden de partes."
+        },
+        {
+          "problem": "Borran la versión anterior.",
+          "intervention": "Simula que el último cambio tenía un error y pregunta cómo volverían."
+        },
+        {
+          "problem": "Confunden carpeta contigopo de archivo.",
+          "intervention": "Usa sobres: una carpeta puede contener varios archivos relacionados."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Evidencias: cinco archivos en la carpeta correcta; nombres con tema, tipo, fecha y versión, sin espacios ni palabras ambiguas; y una única agenda vigente encontrada mediante búsqueda",
+        "Ubica los cinco archivos en la carpeta correcta.",
+        "Usa tema, tipo, fecha y versión en todos los nombres.",
+        "Evita espacios y palabras ambiguas.",
+        "Encuentra una única agenda vigente mediante búsqueda."
+      ],
+      "differentiation": [
+        "Apoyo: entregar el patrón con colores para cada parte.",
+        "Parejas: una persona nombra y otra controla el patrón.",
+        "Profundización: proponer una regla para archivos de distintos años."
+      ],
+      "extension": "Crear una breve guía de nombres para que se incorpore una nueva persona al equipo.",
+      "exitTicket": [
+        "¿Qué cuatro partes usaste en cada nombre?",
+        "¿Para qué sirve conservar una versión anterior?",
+        "¿Cómo sabes que tu orden funciona?"
+      ],
+      "worksheet": {
+        "prediction": "La palabra “final” alcanza / no alcanza porque…",
+        "tableHeaders": [
+          "Archivo recibido",
+          "Carpeta",
+          "Nombre nuevo",
+          "Motivo"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi regla permite encontrar archivos porque __________."
+      },
+      "launch": "En grupos reciben tarjetas llamadas “final”, “final2” y “ahora sí”. Intentan elegir la vigente y anotan qué información falta.",
+      "practice": "Organizan los cinco archivos con la convención propuesta y verifican el resultado mediante búsqueda.",
+      "practiceSupport": "Señala una parte del patrón por vez y pide que el grupo detecte la diferencia entre nombres.",
+      "compare": "Intercambian la regla con otra pareja e intentan encontrar un archivo sin explicación oral.",
+      "compareSupport": "Observa si el sistema se entiende por sí mismo; registra qué aclaraciones todavía fueron necesarias.",
+      "classTitle": "Encuentra cualquier archivo en segundos",
+      "drivingQuestion": "¿Cómo guardamos un trabajo para que cualquiera pueda encontrar la versión correcta?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "En grupos reciben tarjetas llamadas “final”, “final2” y “ahora sí”. Intentan elegir la vigente y anotan qué información falta.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Organizan los cinco archivos con la convención propuesta y verifican el resultado mediante búsqueda.",
+          "teacher": "Señala una parte del patrón por vez y pide que el grupo detecte la diferencia entre nombres."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Intercambian la regla con otra pareja e intentan encontrar un archivo sin explicación oral.",
+          "teacher": "Observa si el sistema se entiende por sí mismo; registra qué aclaraciones todavía fueron necesarias."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Base de trabajo digital",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Estructura de carpetas",
+        "Nombres descriptivos y convenciones",
+        "Extensiones",
+        "Control de versiones"
+      ],
+      "skills": [
+        "Organización de la información",
+        "Trabajo colaborativo"
+      ],
+      "studentActivity": "Organizan cinco archivos con nombres de tema, tipo, fecha y versión y comprueban mediante búsqueda e intercambio que la entrega vigente sea fácil de encontrar."
+    },
+    {
+      "levelId": "documento-claro",
+      "classNumber": 2,
+      "whyThisClass": "En el trabajo, un documento permite continuar una conversación sin que todas las personas estén presentes. La claridad, la jerarquía y las acciones explícitas reducen preguntas y tareas olvidadas.",
+      "finalProduct": "Una minuta con título, resumen, subtítulo y tres acciones que indiquen responsable, tarea y fecha.",
+      "optionalDemoMaterials": [
+        "Una nota desordenada impresa.",
+        "Marcadores de tres colores: tema, decisión y acción.",
+        "Dos versiones de una página: pared de texto y estructura clara."
+      ],
+      "careNote": "No pedir actas, nombres ni comunicaciones reales. El caso y las direcciones usadas son ficticios.",
+      "learningGoals": [
+        "Estructurar un documento con títulos, párrafos breves y listas para facilitar su lectura",
+        "Aplicar estilos y criterios de escritura accesible"
+      ],
+      "theory": [
+        {
+          "title": "Jerarquía",
+          "explanation": "Los niveles de texto muestran qué información es principal y cuál depende de ella.",
+          "example": "Título del tema → subtítulo de acciones → lista de tareas."
+        },
+        {
+          "title": "Texto accionable",
+          "explanation": "Una acción permite saber quién hace qué y para cuándo.",
+          "example": "Camila confirma el salón antes del viernes."
+        },
+        {
+          "title": "Accesibilidad",
+          "explanation": "Los estilos reales de encabezado ayudan a recorrer un documento con teclado o lector.",
+          "example": "Un texto agrandado no reemplaza un encabezado estructurado."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Jerarquía",
+          "meaning": "Orden visible de importancia y relación."
+        },
+        {
+          "term": "Minuta",
+          "meaning": "Registro breve de una reunión."
+        },
+        {
+          "term": "Encabezado",
+          "meaning": "Título estructural de una sección."
+        },
+        {
+          "term": "Accionable",
+          "meaning": "Que indica qué debe hacerse."
+        }
+      ],
+      "teacherPrep": [
+        "Probar la barra de formato y la vista de lectura.",
+        "Preparar tres acciones incompletas.",
+        "Modelar una mejora sin reescribir toda la minuta.",
+        "Mostrar que menos formato puede producir más claridad."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesita un documento para guiar a alguien que no estuvo presente?",
+        "¿Qué necesita encontrar primero quien faltó?",
+        "¿Esta oración permite actuar?",
+        "¿Para qué usaste este formato?",
+        "¿Qué podrías quitar sin perder información?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden decorar con estructurar.",
+          "intervention": "Pide explicar la función de cada cambio visual."
+        },
+        {
+          "problem": "Escriben acciones sin responsable.",
+          "intervention": "Usa la fórmula quién + verbo + plazo."
+        },
+        {
+          "problem": "Copian todo en el resumen.",
+          "intervention": "Limita el resumen a dos decisiones principales."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Incluye título y resumen comprensibles.",
+        "Crea un subtítulo real y una lista.",
+        "Escribe tres acciones completas.",
+        "Supera el control de lectura."
+      ],
+      "differentiation": [
+        "Apoyo: ofrecer inicios de oración para las acciones.",
+        "Parejas: una persona redacta y otra representa a quien faltó.",
+        "Profundización: reducir el resumen a 45 palabras sin perder decisiones."
+      ],
+      "extension": "Agregar una sección “Temas pendientes” con una pregunta concreta para la próxima reunión.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre título y subtítulo?",
+        "¿Qué tres datos necesita una acción?",
+        "¿Qué formato quitaste y por qué?"
+      ],
+      "worksheet": {
+        "prediction": "Si todo está en negrita, la lectura…",
+        "tableHeaders": [
+          "Parte",
+          "Contenido",
+          "Formato",
+          "Función"
+        ],
+        "tableRows": [
+          [
+            "Título",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Resumen",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Acción 1",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Acción 2",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El cambio que más claridad agregó fue __________ porque __________."
+      },
+      "launch": "Subrayan en una nota desordenada tema, decisión y acción usando tres colores.",
+      "practice": "Transforman las notas en una minuta y pasan la vista de lectura.",
+      "practiceSupport": "Pregunta qué debería poder hacer quien lea cada fragmento.",
+      "compare": "Una pareja lee la minuta de otra y marca una acción que podría ejecutar sin preguntar.",
+      "compareSupport": "Pide evidencia textual; evita comentarios sobre gusto estético.",
+      "classTitle": "Escribe un documento que se entienda",
+      "drivingQuestion": "¿Qué necesita un documento para guiar a alguien que no estuvo presente?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Subrayan en una nota desordenada tema, decisión y acción usando tres colores.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Transforman las notas en una minuta y pasan la vista de lectura.",
+          "teacher": "Pregunta qué debería poder hacer quien lea cada fragmento."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Una pareja lee la minuta de otra y marca una acción que podría ejecutar sin preguntar.",
+          "teacher": "Pide evidencia textual; evita comentarios sobre gusto estético."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Base de trabajo digital",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Jerarquía de títulos y estilos",
+        "Escritura clara y accesible",
+        "Formato del documento"
+      ],
+      "skills": [
+        "Comunicación escrita",
+        "Accesibilidad"
+      ],
+      "studentActivity": "Reorganizan un documento ficticio con títulos, párrafos breves, listas y estilos y comprueban si otra persona encuentra la información clave."
+    },
+    {
+      "levelId": "revision-en-equipo",
+      "classNumber": 3,
+      "whyThisClass": "El trabajo compartido exige mejorar contenidos sin borrar huellas ni deteriorar vínculos. Comentarios y sugerencias permiten discutir el producto con precisión y conservar decisiones.",
+      "finalProduct": "Tres devoluciones profesionales, dos mejoras aceptadas y una pregunta abierta en el historial.",
+      "optionalDemoMaterials": [
+        "Un párrafo con una fecha ambigua.",
+        "Tarjetas “comentario”, “sugerencia” y “aceptar”.",
+        "Dos ejemplos de devolución: juicio personal y criterio concreto."
+      ],
+      "careNote": "Trabajar con textos ficticios. No proyectar devoluciones reales del grupo ni asociar errores con nombres de estudiantes.",
+      "learningGoals": [
+        "Revisar un documento compartido con comentarios y sugerencias de cambio",
+        "Aceptar o rechazar cambios justificando cada decisión"
+      ],
+      "theory": [
+        {
+          "title": "Comentario",
+          "explanation": "Abre una pregunta o explica un problema sin cambiar el texto.",
+          "example": "¿Podemos agregar el año para evitar dudas?"
+        },
+        {
+          "title": "Sugerencia",
+          "explanation": "Propone una redacción alternativa que el equipo puede aceptar o rechazar.",
+          "example": "Reemplazar “el martes” por “martes 18 de septiembre”."
+        },
+        {
+          "title": "Historial",
+          "explanation": "Registra cambios y decisiones para poder revisarlos o recuperarlos.",
+          "example": "La versión 4 muestra quién aceptó la fecha completa."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Sugerencia",
+          "meaning": "Cambio propuesto que todavía debe revisarse."
+        },
+        {
+          "term": "Comentario",
+          "meaning": "Nota vinculada a un fragmento."
+        },
+        {
+          "term": "Historial",
+          "meaning": "Registro ordenado de cambios."
+        },
+        {
+          "term": "Retroalimentación",
+          "meaning": "Información que ayuda a mejorar un trabajo."
+        }
+      ],
+      "teacherPrep": [
+        "Acordar una estructura de devolución: fragmento + efecto + propuesta.",
+        "Probar los tres paneles de revisión.",
+        "Preparar una frase poco respetuosa para transformarla.",
+        "Recordar que no todo comentario necesita resolverse de inmediato."
+      ],
+      "guidingQuestions": [
+        "¿Cómo mejoramos un trabajo compartido sin perder cambios ni atacar a la persona?",
+        "¿Estás hablando del texto o de la persona?",
+        "¿Qué efecto produce en quien lee?",
+        "¿Tu propuesta se puede ejecutar?",
+        "¿Conviene decidir esto con el equipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Escriben “está mal”.",
+          "intervention": "Pide señalar qué se confunde y una mejora concreta."
+        },
+        {
+          "problem": "Aceptan todo sin leer.",
+          "intervention": "Exige explicar el efecto antes de marcar aceptar."
+        },
+        {
+          "problem": "Usan comentarios para reescribir.",
+          "intervention": "Pregunta si necesitan conversar o proponer palabras exactas."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Detecta fecha, extensión e instrucción ambigua.",
+        "Redacta tres devoluciones accionables.",
+        "Acepta dos mejoras con criterio.",
+        "Deja una pregunta abierta para una decisión compartida."
+      ],
+      "differentiation": [
+        "Apoyo: usar la plantilla “Cuando leo…, puede pasar…; propongo…”.",
+        "Parejas: alternar autor y revisor.",
+        "Profundización: responder una devolución justificando aceptar o rechazar."
+      ],
+      "extension": "Crear una guía de cinco frases útiles para revisar trabajos en equipo.",
+      "exitTicket": [
+        "¿Cuándo usarías comentario?",
+        "¿Cuándo usarías sugerencia?",
+        "¿Qué vuelve profesional a una devolución?"
+      ],
+      "worksheet": {
+        "prediction": "Reemplazar sin avisar ayuda / no ayuda porque…",
+        "tableHeaders": [
+          "Fragmento",
+          "Problema",
+          "Tipo",
+          "Devolución"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Una devolución útil debe __________ y evitar __________."
+      },
+      "launch": "Comparan “no se entiende nada” con una devolución específica y anticipan cuál permite actuar.",
+      "practice": "Revisan tres fragmentos, eligen herramienta y completan el historial.",
+      "practiceSupport": "Pide que cada intervención nombre un efecto concreto en la lectura.",
+      "compare": "Intercambian una devolución y la mejoran hasta que pueda aplicarse sin explicación extra.",
+      "compareSupport": "Modela desacuerdo respetuoso y diferencia intención de impacto.",
+      "classTitle": "Mejora un texto sin pisar el trabajo ajeno",
+      "drivingQuestion": "¿Cómo mejoramos un trabajo compartido sin perder cambios ni atacar a la persona?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Comparan “no se entiende nada” con una devolución específica y anticipan cuál permite actuar.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Revisan tres fragmentos, eligen herramienta y completan el historial.",
+          "teacher": "Pide que cada intervención nombre un efecto concreto en la lectura."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Intercambian una devolución y la mejoran hasta que pueda aplicarse sin explicación extra.",
+          "teacher": "Modela desacuerdo respetuoso y diferencia intención de impacto."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Base de trabajo digital",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Comentarios",
+        "Sugerencias y control de cambios",
+        "Revisión colaborativa"
+      ],
+      "skills": [
+        "Trabajo colaborativo",
+        "Comunicación escrita"
+      ],
+      "studentActivity": "Proponen cambios mediante comentarios y sugerencias, intercambian roles y justifican cuáles aceptan sin modificar directamente el original ajeno."
+    },
+    {
+      "levelId": "planilla-esencial",
+      "classNumber": 4,
+      "whyThisClass": "Las hojas de cálculo están presentes en inventarios, presupuestos y seguimientos. Comprender referencias y fórmulas permite automatizar cuentas y detectar errores en lugar de copiar resultados sin saber de dónde salen.",
+      "finalProduct": "Una tabla con tres subtotales, total y promedio que se recalculan cuando cambia una cantidad.",
+      "optionalDemoMaterials": [
+        "Cuadrícula grande con letras de columna y números de fila.",
+        "Tarjetas B2, C2 y D2 para construir una fórmula.",
+        "Calculadora para comprobar un resultado."
+      ],
+      "careNote": "Los precios son ficticios. No ingresar datos económicos, compras ni identificadores reales.",
+      "learningGoals": [
+        "Organizar datos en filas y columnas con encabezados claros",
+        "Usar fórmulas y funciones básicas con referencias a celdas"
+      ],
+      "theory": [
+        {
+          "title": "Referencia",
+          "explanation": "La dirección combina columna y fila para ubicar un dato.",
+          "example": "B2 es columna B, fila 2."
+        },
+        {
+          "title": "Fórmula",
+          "explanation": "Una expresión que empieza con = y calcula usando valores o referencias.",
+          "example": "=B2*C2 multiplica cantidad por precio."
+        },
+        {
+          "title": "Rango",
+          "explanation": "Un conjunto continuo de celdas indicado entre dos puntos.",
+          "example": "D2:D4 reúne tres subtotales."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Celda",
+          "meaning": "Intersección de una fila y una columna."
+        },
+        {
+          "term": "Referencia",
+          "meaning": "Dirección de una celda."
+        },
+        {
+          "term": "Fórmula",
+          "meaning": "Instrucción de cálculo."
+        },
+        {
+          "term": "Rango",
+          "meaning": "Grupo de celdas."
+        }
+      ],
+      "teacherPrep": [
+        "Probar las cinco fórmulas.",
+        "Escribir =B2*C2 y señalar cada referencia.",
+        "Preparar errores de paréntesis y rango.",
+        "Comprobar el cambio de cantidad a 6."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos una tabla en una herramienta que se actualiza sola?",
+        "¿Qué representa cada referencia?",
+        "¿Por qué empieza con igual?",
+        "¿Qué celdas incluye este rango?",
+        "¿Cómo comprobarías el resultado?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Escriben el resultado en lugar de la fórmula.",
+          "intervention": "Cambia un dato y compara qué celda responde."
+        },
+        {
+          "problem": "Intercambian fila y columna.",
+          "intervention": "Leer siempre letra primero, número después."
+        },
+        {
+          "problem": "Copian una fórmula con referencias incorrectas.",
+          "intervention": "Pide narrar la cuenta antes de escribirla."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Construye tres multiplicaciones con referencias correctas.",
+        "Usa SUM y AVERAGE sobre D2:D4.",
+        "Cambia la cantidad a 6.",
+        "Comprueba que los resultados se recalculan."
+      ],
+      "differentiation": [
+        "Apoyo: colorear B, C y D en fórmula y tabla.",
+        "Parejas: una persona narra y otra escribe.",
+        "Profundización: anticipar el nuevo total antes de recalcular."
+      ],
+      "extension": "Agregar una cuarta fila ficticia y proponer cómo deberían cambiar los rangos.",
+      "exitTicket": [
+        "¿Qué indica B2?",
+        "¿Por qué una fórmula es mejor que un resultado fijo?",
+        "¿Qué función calcula el promedio?"
+      ],
+      "worksheet": {
+        "prediction": "Si cambia B2, el subtotal…",
+        "tableHeaders": [
+          "Celda",
+          "Fórmula",
+          "Qué calcula",
+          "Resultado"
+        ],
+        "tableRows": [
+          [
+            "D2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "D3",
+            "",
+            "",
+            ""
+          ],
+          [
+            "D4",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La fórmula __________ se actualiza porque __________."
+      },
+      "launch": "Ubican tres tarjetas en una cuadrícula y leen sus direcciones.",
+      "practice": "Completan las fórmulas y prueban un cambio de cantidad.",
+      "practiceSupport": "No dicta la sintaxis completa: pide nombrar primero los datos que intervienen.",
+      "compare": "Comprueban un resultado mediante cálculo manual y explican cualquier diferencia.",
+      "compareSupport": "Valora la estrategia de verificación, no solo el número final.",
+      "classTitle": "Haz que una hoja de cálculo calcule por ti",
+      "drivingQuestion": "¿Cómo convertimos una tabla en una herramienta que se actualiza sola?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Ubican tres tarjetas en una cuadrícula y leen sus direcciones.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Completan las fórmulas y prueban un cambio de cantidad.",
+          "teacher": "No dicta la sintaxis completa: pide nombrar primero los datos que intervienen."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Comprueban un resultado mediante cálculo manual y explican cualquier diferencia.",
+          "teacher": "Valora la estrategia de verificación, no solo el número final."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Base de trabajo digital",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Celdas, filas y columnas",
+        "Fórmulas y referencias",
+        "Funciones básicas"
+      ],
+      "skills": [
+        "Hojas de cálculo",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Calculan un pedido ficticio a mano y luego con fórmulas y referencias; cambian un dato y comprueban la actualización automática."
+    },
+    {
+      "levelId": "planilla-que-decide",
+      "classNumber": 5,
+      "whyThisClass": "Una tabla puede parecer profesional y aun así conducir a decisiones equivocadas. Esta clase agrega control de calidad, filtros y reglas visibles antes de usar datos para priorizar trabajo.",
+      "finalProduct": "Una tabla sin duplicados ni faltantes, filtrada mediante una regla de prioridad y una decisión justificada.",
+      "optionalDemoMaterials": [
+        "Cuatro fichas de pedidos, una repetida.",
+        "Tarjeta transparente que represente un filtro.",
+        "Lista de control: faltantes, duplicados, formatos, regla."
+      ],
+      "careNote": "Usar registros ficticios. No ingresar listas de asistencia, datos de contacto ni información institucional real.",
+      "learningGoals": [
+        "Detectar y corregir errores en un conjunto de datos: duplicados, formatos y celdas vacías",
+        "Ordenar, filtrar y aplicar condiciones para identificar prioridades"
+      ],
+      "theory": [
+        {
+          "title": "Calidad",
+          "explanation": "Los datos deben ser completos, consistentes y adecuados para la pregunta.",
+          "example": "Una fecha faltante impide ordenar correctamente."
+        },
+        {
+          "title": "Filtro",
+          "explanation": "Muestra temporalmente solo los registros que cumplen una condición.",
+          "example": "Ver únicamente prioridad alta."
+        },
+        {
+          "title": "Regla",
+          "explanation": "Criterio explícito que puede aplicarse de la misma forma a todos los casos.",
+          "example": "Alta si vence en dos días y no está resuelto."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Duplicado",
+          "meaning": "Registro repetido del mismo caso."
+        },
+        {
+          "term": "Faltante",
+          "meaning": "Dato necesario que no fue cargado."
+        },
+        {
+          "term": "Filtro",
+          "meaning": "Condición que limita la vista."
+        },
+        {
+          "term": "Criterio",
+          "meaning": "Regla usada para evaluar o decidir."
+        }
+      ],
+      "teacherPrep": [
+        "Probar los tres controles de limpieza.",
+        "Definir la fecha de referencia del caso.",
+        "Preparar un ejemplo donde ordenar no corrige.",
+        "Recordar que una regla puede revisarse."
+      ],
+      "guidingQuestions": [
+        "¿Qué debemos revisar antes de tomar una decisión con una hoja de cálculo?",
+        "¿Este dato falta o realmente no existe?",
+        "¿Qué cambia si el duplicado queda?",
+        "¿Qué filas oculta el filtro?",
+        "¿La regla se aplicó igual a todos?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Borran filas para filtrar.",
+          "intervention": "Compara ocultar temporalmente con eliminar información."
+        },
+        {
+          "problem": "Eligen por intuición.",
+          "intervention": "Pide citar fecha y estado de la fila."
+        },
+        {
+          "problem": "Corrigen un formato pero no los demás.",
+          "intervention": "Construyan una lista de valores permitidos."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Resuelve duplicado, fecha y estados.",
+        "Activa la regla de prioridad.",
+        "Filtra sin borrar registros.",
+        "Elige el pedido 102 con justificación."
+      ],
+      "differentiation": [
+        "Apoyo: lista de control visible junto a la tabla.",
+        "Parejas: responsable de calidad y responsable de decisión.",
+        "Profundización: proponer otra regla y analizar qué cambia."
+      ],
+      "extension": "Diseñar una regla de prioridad que incluya impacto además de vencimiento.",
+      "exitTicket": [
+        "¿Qué revisas antes de calcular?",
+        "¿Qué diferencia hay entre filtrar y borrar?",
+        "¿Qué dato justificó tu prioridad?"
+      ],
+      "worksheet": {
+        "prediction": "Ordenar una tabla corrige / no corrige porque…",
+        "tableHeaders": [
+          "Problema",
+          "Cómo lo detecté",
+          "Corrección",
+          "Efecto"
+        ],
+        "tableRows": [
+          [
+            "Duplicado",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Faltante",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Formato",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Confío más en la decisión porque __________."
+      },
+      "launch": "Detectan en tarjetas un pedido repetido y una fecha ausente antes de ordenarlas.",
+      "practice": "Limpian la tabla, filtran y seleccionan una prioridad.",
+      "practiceSupport": "Hace que completen la lista de calidad antes de discutir qué atender.",
+      "compare": "Comparan la decisión con la regla y prueban qué cambiaría con otro vencimiento.",
+      "compareSupport": "Separa datos observados de criterios decididos por el equipo.",
+      "classTitle": "Limpia datos y encuentra prioridades",
+      "drivingQuestion": "¿Qué debemos revisar antes de tomar una decisión con una hoja de cálculo?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Detectan en tarjetas un pedido repetido y una fecha ausente antes de ordenarlas.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Limpian la tabla, filtran y seleccionan una prioridad.",
+          "teacher": "Hace que completen la lista de calidad antes de discutir qué atender."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Comparan la decisión con la regla y prueban qué cambiaría con otro vencimiento.",
+          "teacher": "Separa datos observados de criterios decididos por el equipo."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Base de trabajo digital",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Limpieza de datos",
+        "Orden y filtros",
+        "Funciones condicionales y formato condicional"
+      ],
+      "skills": [
+        "Hojas de cálculo",
+        "Análisis y visualización de datos"
+      ],
+      "studentActivity": "Detectan y corrigen errores de una tabla ficticia, aplican orden y filtros y justifican qué casos priorizar a partir de datos limpios."
+    },
+    {
+      "levelId": "datos-que-se-entienden",
+      "classNumber": 6,
+      "whyThisClass": "Los gráficos aceleran decisiones, pero también pueden ocultar contexto o exagerar. Elegir el tipo, mantener una escala honesta y describir la visualización son habilidades de comunicación y ciudadanía digital.",
+      "finalProduct": "Un gráfico temporal con título, etiquetas, descripción accesible, conclusión y límite.",
+      "optionalDemoMaterials": [
+        "Los mismos datos representados como línea, barras y sectores.",
+        "Una regla para comparar escalas.",
+        "Tarjetas “muestra”, “sugiere” y “no demuestra”."
+      ],
+      "careNote": "Los datos son ficticios. Evitar representar calificaciones o información sensible del grupo.",
+      "learningGoals": [
+        "Elegir el tipo de gráfico adecuado según lo que se quiere mostrar",
+        "Diseñar gráficos claros, con títulos, etiquetas y escalas correctas"
+      ],
+      "theory": [
+        {
+          "title": "Tipo de gráfico",
+          "explanation": "La forma debe corresponder a la relación que se quiere mostrar.",
+          "example": "Línea para evolución; barras para categorías."
+        },
+        {
+          "title": "Contexto",
+          "explanation": "Título, período, unidades y fuente permiten interpretar la imagen.",
+          "example": "Consultas por mes, enero–junio."
+        },
+        {
+          "title": "Descripción",
+          "explanation": "Resume la tendencia y datos clave sin depender de la vista o del color.",
+          "example": "Sube de 24 a 51; el mayor salto ocurre en mayo."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Tendencia",
+          "meaning": "Dirección general de un cambio."
+        },
+        {
+          "term": "Escala",
+          "meaning": "Relación entre valores y posición visual."
+        },
+        {
+          "term": "Etiqueta",
+          "meaning": "Texto que identifica datos o ejes."
+        },
+        {
+          "term": "Descripción accesible",
+          "meaning": "Alternativa textual de la información visual."
+        }
+      ],
+      "teacherPrep": [
+        "Probar tipos, etiquetas y campos de texto.",
+        "Mostrar una conclusión exagerada.",
+        "Preparar una descripción de ejemplo.",
+        "Revisar que el color no sea el único indicador."
+      ],
+      "guidingQuestions": [
+        "¿Cómo elegimos una visualización que ayude a entender y no a confundir?",
+        "¿Qué comparación necesita la pregunta?",
+        "¿Qué falta para interpretar este eje?",
+        "¿Qué puede saber alguien sin ver el gráfico?",
+        "¿Qué no muestran estos datos?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Eligen por estética.",
+          "intervention": "Vuelve a la relación: tiempo, categorías o partes."
+        },
+        {
+          "problem": "Describen colores.",
+          "intervention": "Pide tendencia, período y valores."
+        },
+        {
+          "problem": "Predicen el futuro como certeza.",
+          "intervention": "Limita la conclusión al período observado."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Selecciona línea para evolución mensual.",
+        "Incluye título y etiquetas.",
+        "Describe 24 y 51 con el período.",
+        "Escribe conclusión y límite válidos."
+      ],
+      "differentiation": [
+        "Apoyo: plantilla “Entre… y… cambia de… a…”.",
+        "Parejas: una persona ve el gráfico y otra solo escucha la descripción.",
+        "Profundización: comparar la misma serie con una escala engañosa."
+      ],
+      "extension": "Escribir una pregunta nueva que requeriría otros datos para responderse.",
+      "exitTicket": [
+        "¿Por qué elegiste línea?",
+        "¿Qué debe incluir una descripción?",
+        "¿Qué no puedes afirmar?"
+      ],
+      "worksheet": {
+        "prediction": "Para mostrar meses elegiría…",
+        "tableHeaders": [
+          "Elemento",
+          "Decisión",
+          "Dato usado",
+          "Motivo"
+        ],
+        "tableRows": [
+          [
+            "Tipo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Título",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Descripción",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Conclusión",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El gráfico muestra __________ pero no permite saber __________."
+      },
+      "launch": "Miran tres gráficos del mismo conjunto y eligen cuál responde mejor a “cómo cambió”.",
+      "practice": "Construyen el gráfico, su alternativa textual y una conclusión.",
+      "practiceSupport": "Pide justificar cada elemento por la pregunta y no por preferencia.",
+      "compare": "Una persona explica el gráfico sin mostrarlo; otra dibuja la tendencia que entendió.",
+      "compareSupport": "Detecta qué datos faltaron en la descripción y modela precisión.",
+      "classTitle": "Convierte números en una historia visible",
+      "drivingQuestion": "¿Cómo elegimos una visualización que ayude a entender y no a confundir?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Miran tres gráficos del mismo conjunto y eligen cuál responde mejor a “cómo cambió”.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen el gráfico, su alternativa textual y una conclusión.",
+          "teacher": "Pide justificar cada elemento por la pregunta y no por preferencia."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Una persona explica el gráfico sin mostrarlo; otra dibuja la tendencia que entendió.",
+          "teacher": "Detecta qué datos faltaron en la descripción y modela precisión."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Comunicar y entregar",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Tipos de gráficos y sus usos",
+        "Títulos, ejes y etiquetas",
+        "Gráficos engañosos"
+      ],
+      "skills": [
+        "Análisis y visualización de datos",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Comparan gráficos de los mismos datos, eligen el adecuado para una pregunta y escriben en una oración la conclusión que comunica."
+    },
+    {
+      "levelId": "presentacion-con-historia",
+      "classNumber": 7,
+      "whyThisClass": "Las presentaciones son herramientas para conducir atención y conversación. Aprender a secuenciar, sintetizar y usar notas evita paredes de texto y fortalece la exposición oral.",
+      "finalProduct": "Un guion de cinco diapositivas con apertura, problema, evidencia, propuesta y cierre.",
+      "optionalDemoMaterials": [
+        "Cinco tarjetas con funciones de diapositiva.",
+        "Una diapositiva cargada y otra sintética.",
+        "Cronómetro para ensayos de 40 segundos."
+      ],
+      "careNote": "No exigir exposición individual si eso contradice acuerdos de accesibilidad o cuidado; se puede ensayar en pareja o grabar audio sin datos personales.",
+      "learningGoals": [
+        "Organizar una presentación con un mensaje principal por diapositiva",
+        "Aplicar criterios de diseño y accesibilidad: poco texto, contraste y jerarquía visual"
+      ],
+      "theory": [
+        {
+          "title": "Secuencia",
+          "explanation": "Cada diapositiva cumple una función dentro de un recorrido.",
+          "example": "Problema antes de propuesta; evidencia antes de decisión."
+        },
+        {
+          "title": "Síntesis",
+          "explanation": "La pantalla conserva la idea y la evidencia necesaria; el detalle se explica.",
+          "example": "Título afirmativo + un gráfico, no el informe completo."
+        },
+        {
+          "title": "Consistencia",
+          "explanation": "Repetir estilos y posiciones reduce el esfuerzo de orientación.",
+          "example": "Mismo lugar para títulos y misma jerarquía."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Diapositiva",
+          "meaning": "Pantalla dentro de una secuencia."
+        },
+        {
+          "term": "Guion",
+          "meaning": "Plan ordenado de lo que se comunica."
+        },
+        {
+          "term": "Contraste",
+          "meaning": "Diferencia visual que permite distinguir."
+        },
+        {
+          "term": "Notas",
+          "meaning": "Apoyo privado para quien presenta."
+        }
+      ],
+      "teacherPrep": [
+        "Probar orden, títulos, diseño y modo presentación.",
+        "Preparar un párrafo para sintetizar.",
+        "Modelar un título temático y uno afirmativo.",
+        "Definir opciones de ensayo accesibles."
+      ],
+      "guidingQuestions": [
+        "¿Cómo hacemos para que una presentación acompañe una explicación en vez de competir con ella?",
+        "¿Qué debe entender la audiencia ahora?",
+        "¿Qué función cumple esta pantalla?",
+        "¿Podría decirlo el título?",
+        "¿Qué detalle puede ir a notas?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Copian párrafos.",
+          "intervention": "Pide conservar una sola afirmación y una evidencia."
+        },
+        {
+          "problem": "Ordenan por estética.",
+          "intervention": "Nombra el problema lógico: ¿qué necesita saber antes?"
+        },
+        {
+          "problem": "Usan títulos “Datos” o “Tema”.",
+          "intervention": "Convierte el dato principal en una oración."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Ordena las cinco funciones.",
+        "Escribe títulos comprensibles.",
+        "Elige un diseño consistente.",
+        "Revisa cada pantalla en modo presentación."
+      ],
+      "differentiation": [
+        "Apoyo: entregar las cinco funciones ya enumeradas.",
+        "Parejas: guionista y controlador de audiencia.",
+        "Profundización: crear notas de 30 segundos para una pantalla."
+      ],
+      "extension": "Diseñar una sexta diapositiva de preguntas que indique cómo participar.",
+      "exitTicket": [
+        "¿Qué función cumple la diapositiva 3?",
+        "¿Qué diferencia hay entre pantalla y notas?",
+        "¿Qué título mejoraste?"
+      ],
+      "worksheet": {
+        "prediction": "Copiar un informe completo ayuda / no ayuda porque…",
+        "tableHeaders": [
+          "Nº",
+          "Función",
+          "Título",
+          "Qué diré"
+        ],
+        "tableRows": [
+          [
+            "1",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Saqué __________ de la pantalla y lo llevé a notas porque __________."
+      },
+      "launch": "Ordenan cinco tarjetas narrativas y justifican qué necesita conocer primero una audiencia.",
+      "practice": "Construyen la secuencia y la ensayan en modo presentación.",
+      "practiceSupport": "Pregunta por la función de cada pantalla antes de revisar el diseño.",
+      "compare": "En parejas cuentan la secuencia leyendo solo los títulos.",
+      "compareSupport": "Si el recorrido no se entiende, ayuda a convertir títulos de tema en afirmaciones.",
+      "classTitle": "Diseña una presentación que avance",
+      "drivingQuestion": "¿Cómo hacemos para que una presentación acompañe una explicación en vez de competir con ella?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Ordenan cinco tarjetas narrativas y justifican qué necesita conocer primero una audiencia.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen la secuencia y la ensayan en modo presentación.",
+          "teacher": "Pregunta por la función de cada pantalla antes de revisar el diseño."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "En parejas cuentan la secuencia leyendo solo los títulos.",
+          "teacher": "Si el recorrido no se entiende, ayuda a convertir títulos de tema en afirmaciones."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Comunicar y entregar",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Estructura de una presentación",
+        "Una idea por diapositiva",
+        "Diseño y accesibilidad de diapositivas"
+      ],
+      "skills": [
+        "Comunicación efectiva",
+        "Accesibilidad"
+      ],
+      "studentActivity": "Reestructuran una presentación con un mensaje por diapositiva, títulos informativos y criterios de legibilidad y verifican el recorrido leyendo sus títulos."
+    },
+    {
+      "levelId": "presentar-con-datos",
+      "classNumber": 8,
+      "whyThisClass": "En una reunión laboral no alcanza con mostrar un gráfico: hay que conectarlo con una conclusión, reconocer límites y proponer una acción medible. Esta clase integra datos, accesibilidad y exposición.",
+      "finalProduct": "Una diapositiva verificable y un ensayo de 60 segundos con dato, límite y acción.",
+      "optionalDemoMaterials": [
+        "Tarjetas “dato”, “interpretación”, “límite” y “acción”.",
+        "Cronómetro visible.",
+        "Una diapositiva con fuente y otra sin fuente."
+      ],
+      "careNote": "Permitir ensayo oral, escrito o grabado según necesidades. No publicar grabaciones ni evaluarlas por acento o estilo personal.",
+      "learningGoals": [
+        "Construir un argumento que conecte una propuesta con evidencia",
+        "Integrar gráficos en una presentación y explicar lo que muestran"
+      ],
+      "theory": [
+        {
+          "title": "Evidencia",
+          "explanation": "Dato relevante que sostiene una afirmación y puede verificarse.",
+          "example": "Registro mensual: 24 a 51 consultas."
+        },
+        {
+          "title": "Límite",
+          "explanation": "Aclara qué no puede probar el dato disponible.",
+          "example": "El aumento no demuestra por sí solo la causa."
+        },
+        {
+          "title": "Acción medible",
+          "explanation": "Propone una prueba con plazo e indicador de revisión.",
+          "example": "Dos semanas y comparar tiempo de espera."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Evidencia",
+          "meaning": "Información que sostiene una afirmación."
+        },
+        {
+          "term": "Fuente",
+          "meaning": "Origen verificable del dato."
+        },
+        {
+          "term": "Causalidad",
+          "meaning": "Relación donde un factor produce otro."
+        },
+        {
+          "term": "Indicador",
+          "meaning": "Dato usado para seguir un resultado."
+        }
+      ],
+      "teacherPrep": [
+        "Probar todos los campos y el ensayo.",
+        "Preparar ejemplos de relación y causa.",
+        "Modelar una fuente breve.",
+        "Recordar que la evaluación mira claridad, no actuación."
+      ],
+      "guidingQuestions": [
+        "¿Qué hace que un dato sea convincente sin dejar de ser honesto?",
+        "¿Qué parte es dato?",
+        "¿Qué interpretación agregaste?",
+        "¿Qué no sabes todavía?",
+        "¿Cómo comprobarías si la acción funciona?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Presentan la recomendación como certeza.",
+          "intervention": "Transforma la promesa en prueba con indicador."
+        },
+        {
+          "problem": "Citan “internet”.",
+          "intervention": "Pide nombre del registro, responsable y período."
+        },
+        {
+          "problem": "Leen palabra por palabra.",
+          "intervention": "Usa tres tarjetas: dato, límite, acción."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Incluye conclusión, fuente y descripción.",
+        "Formula una acción acotada.",
+        "Reconoce el límite causal.",
+        "Registra un ensayo con los tres puntos."
+      ],
+      "differentiation": [
+        "Apoyo: guion de tres oraciones.",
+        "Parejas: presentador y verificador de evidencia.",
+        "Profundización: anticipar una pregunta crítica y responderla."
+      ],
+      "extension": "Agregar una segunda medida que permitiría evaluar mejor la prueba.",
+      "exitTicket": [
+        "¿Qué dato usaste?",
+        "¿Qué límite nombraste?",
+        "¿Cómo se medirá la acción?"
+      ],
+      "worksheet": {
+        "prediction": "Un aumento demuestra / no demuestra la causa porque…",
+        "tableHeaders": [
+          "Parte",
+          "Contenido",
+          "Evidencia",
+          "Límite"
+        ],
+        "tableRows": [
+          [
+            "Conclusión",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Fuente",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Acción",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Recomiendo __________ durante __________ y mediría __________."
+      },
+      "launch": "Separan en una frase qué es dato, qué es interpretación y qué es propuesta.",
+      "practice": "Construyen la diapositiva y ensayan dato, límite y acción.",
+      "practiceSupport": "Cronometra sin apurar y ofrece reformular promesas como pruebas.",
+      "compare": "Una pareja escucha y levanta una tarjeta cada vez que identifica dato, límite o acción.",
+      "compareSupport": "Pide un ajuste si una de las tres partes no aparece.",
+      "classTitle": "Defiende una propuesta con datos",
+      "drivingQuestion": "¿Qué hace que un dato sea convincente sin dejar de ser honesto?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Separan en una frase qué es dato, qué es interpretación y qué es propuesta.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen la diapositiva y ensayan dato, límite y acción.",
+          "teacher": "Cronometra sin apurar y ofrece reformular promesas como pruebas."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Una pareja escucha y levanta una tarjeta cada vez que identifica dato, límite o acción.",
+          "teacher": "Pide un ajuste si una de las tres partes no aparece."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Comunicar y entregar",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Argumentación con datos",
+        "Gráficos en presentaciones",
+        "Exposición oral breve"
+      ],
+      "skills": [
+        "Comunicación efectiva",
+        "Análisis y visualización de datos"
+      ],
+      "studentActivity": "Elaboran una propuesta con datos ficticios, incorporan gráficos a una presentación breve y responden preguntas de otra pareja sobre la evidencia."
+    },
+    {
+      "levelId": "correo-profesional",
+      "classNumber": 9,
+      "whyThisClass": "El correo organiza trabajo asincrónico, pero los mensajes incompletos generan demoras y los engaños explotan urgencia y confianza. La clase combina redacción profesional con una rutina de seguridad.",
+      "finalProduct": "Un correo con destinatarios, asunto, pedido, plazo y adjunto correctos, revisado mediante seis controles.",
+      "optionalDemoMaterials": [
+        "Un sobre por campo: Para, CC, CCO y asunto.",
+        "Dos correos ficticios: accionable y ambiguo.",
+        "Tarjetas con señales de phishing sin enlaces reales."
+      ],
+      "careNote": "No usar direcciones, mensajes, capturas ni contraseñas reales. Si surge un incidente real, detener la exposición pública y seguir el protocolo de la institución.",
+      "learningGoals": [
+        "Redactar un correo profesional con asunto claro, pedido concreto y tono adecuado",
+        "Reconocer señales de correos fraudulentos (phishing) y responder con seguridad"
+      ],
+      "theory": [
+        {
+          "title": "Destinatarios",
+          "explanation": "Para reúne a quienes deben actuar; CC informa; CCO protege direcciones en envíos amplios.",
+          "example": "Coordinación en Para y equipo en CC."
+        },
+        {
+          "title": "Acción",
+          "explanation": "El cuerpo explica contexto, pedido, plazo y forma de respuesta.",
+          "example": "Revisar el adjunto y responder antes del jueves."
+        },
+        {
+          "title": "Verificación",
+          "explanation": "Ante un pedido inesperado, no se usa el enlace y se confirma por un canal conocido.",
+          "example": "Abrir el sitio oficial por separado; nunca compartir contraseñas."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Asunto",
+          "meaning": "Resumen del tema y acción del mensaje."
+        },
+        {
+          "term": "CC",
+          "meaning": "Copia visible para mantener informada a una persona."
+        },
+        {
+          "term": "CCO",
+          "meaning": "Copia que oculta direcciones entre destinatarios."
+        },
+        {
+          "term": "Phishing",
+          "meaning": "Engaño que busca datos, acceso o dinero."
+        }
+      ],
+      "teacherPrep": [
+        "Probar campos, adjunto y lista de control.",
+        "Preparar un asunto débil para mejorarlo.",
+        "Usar solo dominios ficticios.",
+        "Revisar el protocolo institucional de incidentes."
+      ],
+      "guidingQuestions": [
+        "¿Cómo logramos que un correo sea claro, respetuoso y seguro?",
+        "¿Quién debe actuar?",
+        "¿El asunto permite priorizar?",
+        "¿Qué respuesta esperas y para cuándo?",
+        "¿Cómo verificarías sin usar el mensaje?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Ponen a todos en Para.",
+          "intervention": "Asigna roles: actuar, estar informado, recibir difusión."
+        },
+        {
+          "problem": "Olvidan adjuntar.",
+          "intervention": "Relaciona el texto “adjunto” con el control final."
+        },
+        {
+          "problem": "Confían por tono o logo.",
+          "intervention": "Pide verificar remitente, contexto y canal independiente."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Usa Para y CC correctamente.",
+        "Escribe asunto, pedido y plazo.",
+        "Adjunta la versión correcta.",
+        "Completa seis controles y elige respuesta segura."
+      ],
+      "differentiation": [
+        "Apoyo: plantilla saludo-contexto-pedido-plazo-cierre.",
+        "Parejas: redactor y responsable de control.",
+        "Profundización: decidir cuándo usar CCO en un envío amplio."
+      ],
+      "extension": "Reescribir el mismo pedido para un mensaje breve de seguimiento sin perder contexto.",
+      "exitTicket": [
+        "¿Quién va en Para?",
+        "¿Qué informa el asunto?",
+        "¿Qué haces ante un enlace inesperado?"
+      ],
+      "worksheet": {
+        "prediction": "La persona responsable va en…",
+        "tableHeaders": [
+          "Control",
+          "Mi decisión",
+          "Motivo",
+          "¿Revisado?"
+        ],
+        "tableRows": [
+          [
+            "Destinatarios",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Asunto",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pedido y plazo",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Adjunto",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Antes de enviar siempre voy a revisar __________ y __________."
+      },
+      "launch": "Reciben un mensaje “Te paso esto” y anotan todas las preguntas que deja abiertas.",
+      "practice": "Componen el correo, adjuntan y completan el control.",
+      "practiceSupport": "Hace que lean asunto y pedido desde la mirada del destinatario.",
+      "compare": "Intercambian solo asunto y primera oración; la pareja anticipa qué acción se espera.",
+      "compareSupport": "Señala cualquier exposición de direcciones o dato secreto.",
+      "classTitle": "Escribe un correo claro y seguro",
+      "drivingQuestion": "¿Cómo logramos que un correo sea claro, respetuoso y seguro?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Reciben un mensaje “Te paso esto” y anotan todas las preguntas que deja abiertas.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Componen el correo, adjuntan y completan el control.",
+          "teacher": "Hace que lean asunto y pedido desde la mirada del destinatario."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Intercambian solo asunto y primera oración; la pareja anticipa qué acción se espera.",
+          "teacher": "Señala cualquier exposición de direcciones o dato secreto."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Comunicar y entregar",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Estructura de un correo profesional",
+        "Destinatarios, copia y copia oculta",
+        "Adjuntos",
+        "Phishing"
+      ],
+      "skills": [
+        "Comunicación escrita",
+        "Seguridad de la información"
+      ],
+      "studentActivity": "Reescriben un correo con asunto y pedido claros y analizan una bandeja simulada para identificar mensajes sospechosos y respuestas seguras."
+    },
+    {
+      "levelId": "encargo-integrado",
+      "classNumber": 10,
+      "whyThisClass": "El trabajo de oficina rara vez termina dentro de una sola herramienta. La clase integra organización, datos, documento, presentación y correo en un flujo que deja evidencia y permite que otra persona continúe.",
+      "finalProduct": "Un paquete consistente con análisis, informe, diapositiva y entrega simulada para una decisión de equipo.",
+      "optionalDemoMaterials": [
+        "Sobre de encargo con producto, plazo y destinatario.",
+        "Tablero de seis etapas del flujo.",
+        "Lista de control integral en formato de cartel."
+      ],
+      "careNote": "Todo el caso es ficticio. La evaluación se concentra en el proceso y la coherencia, no en velocidad de tipeo ni familiaridad previa con una suite.",
+      "learningGoals": [
+        "Resolver un encargo que combine archivos, documento, hoja de cálculo, presentación y correo",
+        "Planificar el trabajo y verificar la entrega antes de enviarla"
+      ],
+      "theory": [
+        {
+          "title": "Flujo",
+          "explanation": "Secuencia repetible desde aclarar hasta entregar.",
+          "example": "Aclarar → organizar → analizar → producir → revisar → entregar."
+        },
+        {
+          "title": "Trazabilidad",
+          "explanation": "Permite seguir un dato desde su fuente hasta la decisión.",
+          "example": "18 y 42 aparecen en hoja de cálculo, informe y diapositiva."
+        },
+        {
+          "title": "Control de calidad",
+          "explanation": "Criterios revisados antes de compartir una entrega.",
+          "example": "Datos, nombres, accesibilidad, destinatarios y adjuntos."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Encargo",
+          "meaning": "Trabajo solicitado con resultado y condiciones."
+        },
+        {
+          "term": "Flujo de trabajo",
+          "meaning": "Etapas conectadas para completar una tarea."
+        },
+        {
+          "term": "Trazabilidad",
+          "meaning": "Posibilidad de seguir origen y cambios."
+        },
+        {
+          "term": "Entrega",
+          "meaning": "Conjunto final preparado para otra persona."
+        }
+      ],
+      "teacherPrep": [
+        "Probar el paquete completo y sus validaciones.",
+        "Mostrar cómo leer el encargo antes de producir.",
+        "Preparar roles si se trabaja en parejas.",
+        "Explicar que la clase 10 cierra la etapa disponible, no las 20 clases."
+      ],
+      "guidingQuestions": [
+        "¿Cómo conectamos distintas herramientas para resolver un problema real de principio a fin?",
+        "¿Cuál es el resultado esperado?",
+        "¿Qué dato sostiene la recomendación?",
+        "¿Todas las piezas dicen lo mismo?",
+        "¿Otra persona puede continuar?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Saltan al diseño.",
+          "intervention": "Vuelve a resultado, destinatario y evidencia."
+        },
+        {
+          "problem": "Los números no coinciden.",
+          "intervention": "Sigue el dato desde la fuente por cada pieza."
+        },
+        {
+          "problem": "Revisan cada archivo aislado.",
+          "intervention": "Usa una lista transversal de coherencia."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Interpreta correctamente 18 a 42 minutos.",
+        "Nombra y completa ambas piezas.",
+        "Escribe una recomendación medible.",
+        "Supera seis controles y simula la entrega."
+      ],
+      "differentiation": [
+        "Apoyo: tablero con una etapa visible por vez.",
+        "Parejas: analista y responsable de entrega, con cambio de rol.",
+        "Profundización: registrar una mejora posible para la versión v02."
+      ],
+      "extension": "Redactar una respuesta que el destinatario podría enviar para aprobar la prueba y pedir un seguimiento.",
+      "exitTicket": [
+        "¿Qué etapa evitó un error?",
+        "¿Cómo demostras coherencia?",
+        "¿Qué habilidad llevarías a otra suite?"
+      ],
+      "worksheet": {
+        "prediction": "Antes de diseñar necesito…",
+        "tableHeaders": [
+          "Etapa",
+          "Evidencia",
+          "Control",
+          "Resultado"
+        ],
+        "tableRows": [
+          [
+            "Organizar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Analizar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Producir",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Entregar",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi entrega permite continuar porque __________. En una v02 mejoraría __________."
+      },
+      "launch": "Subrayan en el encargo resultado, plazo, destinatario y evidencia antes de abrir una herramienta.",
+      "practice": "Completan el paquete integrado y su lista de control.",
+      "practiceSupport": "Pide volver al flujo de trabajo ante cada decisión y ayuda a rastrear inconsistencias.",
+      "compare": "Una pareja recibe el paquete como destinataria y explica qué haría después.",
+      "compareSupport": "Evalúa si la entrega genera una acción clara sin explicación oral adicional.",
+      "classTitle": "Resuelve un encargo de oficina completo",
+      "drivingQuestion": "¿Cómo conectamos distintas herramientas para resolver un problema real de principio a fin?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Subrayan en el encargo resultado, plazo, destinatario y evidencia antes de abrir una herramienta.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Completan el paquete integrado y su lista de control.",
+          "teacher": "Pide volver al flujo de trabajo ante cada decisión y ayuda a rastrear inconsistencias."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Una pareja recibe el paquete como destinataria y explica qué haría después.",
+          "teacher": "Evalúa si la entrega genera una acción clara sin explicación oral adicional."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Comunicar y entregar",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Integración de herramientas",
+        "Planificación de una entrega",
+        "Control de calidad"
+      ],
+      "skills": [
+        "Organización de la información",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Planifican y resuelven un encargo ficticio con archivos, datos, documento o presentación y correo, revisando la entrega con una lista de control."
+    },
+    {
+      "levelId": "reunion-productiva",
+      "classNumber": 11,
+      "whyThisClass": "Coordinar no es llenar calendarios: es cuidar el tiempo compartido y lograr una decisión que no podría alcanzarse igual de bien de forma asincrónica.",
+      "finalProduct": "Una invitación de 35 minutos sin conflictos, con propósito, preparación, participantes, rol de facilitación y agenda cronometrada.",
+      "optionalDemoMaterials": [
+        "Tres calendarios impresos con horarios ocupados.",
+        "Tarjetas de agenda de 5, 10 y 20 minutos.",
+        "Ejemplo de invitación vaga y versión mejorada."
+      ],
+      "careNote": "Usar nombres, correos y calendarios ficticios. Recordar que las necesidades de accesibilidad, conectividad o cuidado pueden requerir otras formas de participación.",
+      "learningGoals": [
+        "Planificar una reunión con objetivo, agenda y participantes definidos",
+        "Registrar acuerdos, responsables y plazos en una minuta"
+      ],
+      "theory": [
+        {
+          "title": "Propósito",
+          "explanation": "Explica por qué hace falta reunir al equipo y qué debería quedar resuelto.",
+          "example": "Elegir uno de dos formatos para la jornada."
+        },
+        {
+          "title": "Agenda cronometrada",
+          "explanation": "Ordena temas y limita su duración para llegar al resultado.",
+          "example": "5 min contexto, 20 min comparación, 10 min decisión."
+        },
+        {
+          "title": "Cierre",
+          "explanation": "Registra decisión, responsables y próximos pasos.",
+          "example": "Alex confirma proveedor antes del jueves."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Agenda",
+          "meaning": "Secuencia de temas con un tiempo previsto."
+        },
+        {
+          "term": "Facilitación",
+          "meaning": "Cuidado del propósito, participación y tiempos."
+        },
+        {
+          "term": "Sincrónico",
+          "meaning": "Trabajo que ocurre al mismo tiempo."
+        },
+        {
+          "term": "Asincrónico",
+          "meaning": "Trabajo que puede realizarse en momentos distintos."
+        }
+      ],
+      "teacherPrep": [
+        "Probar horarios y validador de 35 minutos.",
+        "Preparar una decisión auténtica pero ficticia.",
+        "Modelar cómo decir que una reunión no hace falta.",
+        "Definir alternativa si una persona no puede participar en vivo."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesita una reunión para producir una decisión y no convertirse en tiempo perdido?",
+        "¿Qué debe quedar decidido?",
+        "¿Quién aporta información necesaria?",
+        "¿Qué puede leerse antes?",
+        "¿Cómo sabrán que la reunión terminó bien?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Usan un propósito muy general.",
+          "intervention": "Pide completar: “Al final podremos decidir…”"
+        },
+        {
+          "problem": "Agregan demasiados temas.",
+          "intervention": "Obliga a elegir lo que aporta a la única decisión."
+        },
+        {
+          "problem": "Confunden invitado con responsable.",
+          "intervention": "Diferencia participar, facilitar y ejecutar un próximo paso."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Selecciona el único horario común.",
+        "Formula una decisión concreta.",
+        "Los tiempos suman 35 minutos.",
+        "Completa cuatro controles y envía la invitación."
+      ],
+      "differentiation": [
+        "Apoyo: agenda contigoempos ya disponibles para ordenar.",
+        "Parejas: facilitador/a y responsable de registro.",
+        "Profundización: proponer alternativa asincrónica para una persona ausente."
+      ],
+      "extension": "Redactar una minuta de cinco líneas con decisión, motivo, responsable y plazo.",
+      "exitTicket": [
+        "¿Cuándo no hace falta una reunión?",
+        "¿Qué dato debe aparecer en una invitación?",
+        "¿Qué hace quien facilita?"
+      ],
+      "worksheet": {
+        "prediction": "Una reunión vale el tiempo si…",
+        "tableHeaders": [
+          "Tema",
+          "Objetivo",
+          "Minutos",
+          "Responsable"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El resultado esperado es __________ y se registrará mediante __________."
+      },
+      "launch": "Comparan una invitación titulada “Reunión importante” con tres calendarios y anotan todo lo que falta para poder participar.",
+      "practice": "Encuentran el horario común, construyen la agenda, asignan rol y pasan el control antes de enviar.",
+      "practiceSupport": "Ayuda a convertir temas en decisiones y pregunta cuánto tiempo real necesita cada punto.",
+      "compare": "Otra pareja lee la invitación y explica qué debe preparar y qué ocurrirá al final.",
+      "compareSupport": "Registra qué información se entiende sin explicación oral y qué debería corregirse.",
+      "classTitle": "Organiza una reunión que sirva",
+      "drivingQuestion": "¿Qué necesita una reunión para producir una decisión y no convertirse en tiempo perdido?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Comparan una invitación titulada “Reunión importante” con tres calendarios y anotan todo lo que falta para poder participar.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Encuentran el horario común, construyen la agenda, asignan rol y pasan el control antes de enviar.",
+          "teacher": "Ayuda a convertir temas en decisiones y pregunta cuánto tiempo real necesita cada punto."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Otra pareja lee la invitación y explica qué debe preparar y qué ocurrirá al final.",
+          "teacher": "Registra qué información se entiende sin explicación oral y qué debería corregirse."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Coordinar y proteger",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Convocatoria y agenda",
+        "Calendario compartido",
+        "Minuta de reunión"
+      ],
+      "skills": [
+        "Gestión del trabajo",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Preparan objetivo y agenda en un calendario simulado, representan una reunión y registran acuerdos, responsables y plazos en una minuta."
+    },
+    {
+      "levelId": "tareas-y-prioridades",
+      "classNumber": 12,
+      "whyThisClass": "En un trabajo real siempre compiten pedidos, plazos e interrupciones. Priorizar con criterios evita que gane quien insiste más y permite que el equipo termine lo importante.",
+      "finalProduct": "Un tablero con cuatro tareas clasificadas, una dependencia visible y una acción prioritaria con responsable y plazo.",
+      "optionalDemoMaterials": [
+        "Tarjetas con cuatro pedidos y distintos plazos.",
+        "Matriz importancia/urgencia en la pizarra.",
+        "Cinta para marcar tareas bloqueadas."
+      ],
+      "careNote": "No presentar la productividad como velocidad permanente. Incluye pausas, capacidad disponible y derecho a pedir ayuda o renegociar plazos.",
+      "learningGoals": [
+        "Transformar pedidos dispersos en tareas concretas con responsable y fecha",
+        "Priorizar tareas según urgencia e importancia"
+      ],
+      "theory": [
+        {
+          "title": "Prioridad",
+          "explanation": "Orden decidido con criterios de impacto, plazo y riesgo.",
+          "example": "Confirmar el salón antes de publicar."
+        },
+        {
+          "title": "Dependencia",
+          "explanation": "Relación en la que una tarea necesita el resultado de otra.",
+          "example": "La invitación depende del salón confirmado."
+        },
+        {
+          "title": "Trabajo en curso",
+          "explanation": "Cantidad de tareas abiertas al mismo tiempo.",
+          "example": "Terminar una tarea clave antes de abrir tres nuevas."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Responsable",
+          "meaning": "Persona que asegura el próximo paso."
+        },
+        {
+          "term": "Plazo",
+          "meaning": "Momento acordado para completar."
+        },
+        {
+          "term": "Bloqueo",
+          "meaning": "Condición que impide avanzar."
+        },
+        {
+          "term": "Estado",
+          "meaning": "Situación actual de una tarea."
+        }
+      ],
+      "teacherPrep": [
+        "Revisar la clasificación esperada.",
+        "Preparar ejemplos de urgente pero poco importante.",
+        "Acordar que responsable no significa hacer todo solo.",
+        "Mostrar cómo hacer visible un bloqueo."
+      ],
+      "guidingQuestions": [
+        "¿Cómo elegimos qué hacer primero cuando todo parece urgente?",
+        "¿Qué resultado se detén?",
+        "¿Qué vence primero?",
+        "¿Quién tiene la información para actuar?",
+        "¿Qué podemos dejar de hacer?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Marcan todo como urgente.",
+          "intervention": "Pregunta qué consecuencia concreta ocurre si espera."
+        },
+        {
+          "problem": "Asignan a varias personas.",
+          "intervention": "Pide una persona responsable, aunque colabore un equipo."
+        },
+        {
+          "problem": "Ignoran dependencias.",
+          "intervention": "Dibuja una flecha “necesita antes”."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Clasifica las cuatro tareas con criterio.",
+        "Elige salón como desbloqueo.",
+        "Asigna responsable y plazo.",
+        "Pasa los cuatro controles del tablero."
+      ],
+      "differentiation": [
+        "Apoyo: tarjetas con íconos de impacto y reloj.",
+        "Parejas: una prioriza y otra desafía el criterio.",
+        "Profundización: estimar capacidad y renegociar una fecha."
+      ],
+      "extension": "Agregar una quinta tarea inesperada y justificar si cambia o no el orden.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre urgente e importante?",
+        "¿Qué tarea desbloqueaba otra?",
+        "¿Qué dato vuelve accionable una tarea?"
+      ],
+      "worksheet": {
+        "prediction": "Cuando todo parece urgente, primero voy a mirar…",
+        "tableHeaders": [
+          "Tarea",
+          "Impacto",
+          "Plazo",
+          "Dependencia"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Haría primero __________ porque __________."
+      },
+      "launch": "Ordenan cuatro tarjetas solo por intuición; después reciben plazos y dependencias y comparan cómo cambia el orden.",
+      "practice": "Clasifican el tablero, asignan responsabilidad y plazo, e identifican el bloqueo principal.",
+      "practiceSupport": "Pide justificar cada movimiento con impacto, plazo o dependencia; no acepta “porque sí”.",
+      "compare": "Dos parejas comparan prioridades y buscan el criterio que explica sus diferencias.",
+      "compareSupport": "Destaca que puede haber decisiones distintas si son coherentes y hacen explícitos los supuestos.",
+      "classTitle": "Convierte pedidos en un plan de trabajo",
+      "drivingQuestion": "¿Cómo elegimos qué hacer primero cuando todo parece urgente?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Ordenan cuatro tarjetas solo por intuición; después reciben plazos y dependencias y comparan cómo cambia el orden.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Clasifican el tablero, asignan responsabilidad y plazo, e identifican el bloqueo principal.",
+          "teacher": "Pide justificar cada movimiento con impacto, plazo o dependencia; no acepta “porque sí”."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Dos parejas comparan prioridades y buscan el criterio que explica sus diferencias.",
+          "teacher": "Destaca que puede haber decisiones distintas si son coherentes y hacen explícitos los supuestos."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Coordinar y proteger",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Listas de tareas",
+        "Priorización por urgencia e importancia",
+        "Tableros de tareas"
+      ],
+      "skills": [
+        "Gestión del trabajo",
+        "Organización de la información"
+      ],
+      "studentActivity": "Transforman pedidos dispersos en tareas con responsable y fecha y las priorizan por urgencia e importancia en un tablero simulado."
+    },
+    {
+      "levelId": "formulario-que-sirve",
+      "classNumber": 13,
+      "whyThisClass": "Los datos desordenados muchas veces nacen en preguntas vagas. Diseñar formularios claros mejora la respuesta, la accesibilidad, la privacidad y el trabajo posterior.",
+      "finalProduct": "Un formulario de soporte con propósito informado, cinco campos correctos, instrucciones, validación, aviso de privacidad y confirmación.",
+      "optionalDemoMaterials": [
+        "Formulario impreso con etiquetas ambiguas.",
+        "Tarjetas de tipos de campo.",
+        "Ejemplos de mensajes de error útiles e inútiles."
+      ],
+      "careNote": "No pedir ni ingresar datos personales reales. Conversar sobre por qué una organización debe explicar el propósito y limitar la información que solicita.",
+      "learningGoals": [
+        "Diseñar un formulario con preguntas claras y tipos de respuesta adecuados",
+        "Aplicar criterios de accesibilidad y pedir solo los datos necesarios"
+      ],
+      "theory": [
+        {
+          "title": "Etiqueta",
+          "explanation": "Nombra de forma visible qué dato se espera.",
+          "example": "Correo de contacto."
+        },
+        {
+          "title": "Validación",
+          "explanation": "Comprueba formato o requisito y ayuda a corregir.",
+          "example": "Debe incluir @ y dominio."
+        },
+        {
+          "title": "Minimización",
+          "explanation": "Pide solo datos necesarios para el propósito.",
+          "example": "No solicitar documento si alcanza un correo."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Campo",
+          "meaning": "Control donde se ingresa o elige un dato."
+        },
+        {
+          "term": "Obligatorio",
+          "meaning": "Dato necesario para completar el proceso."
+        },
+        {
+          "term": "Validación",
+          "meaning": "Regla que comprueba una entrada."
+        },
+        {
+          "term": "Confirmación",
+          "meaning": "Mensaje que informa que la acción terminó."
+        }
+      ],
+      "teacherPrep": [
+        "Probar ambos estados del formulario.",
+        "Preparar un contraejemplo con diez campos innecesarios.",
+        "Explicar etiquetas sin depender de placeholders.",
+        "Revisar lenguaje de errores sin culpar."
+      ],
+      "guidingQuestions": [
+        "¿Cómo pedimos información útil sin confundir ni invadir a quien responde?",
+        "¿Para qué se usará este dato?",
+        "¿Qué tipo reduce errores?",
+        "¿Cómo sabrá la persona qué corregir?",
+        "¿Cómo confirmamos que terminó?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Eligen texto para todo.",
+          "intervention": "Compara variaciones libres con una lista controlada."
+        },
+        {
+          "problem": "Usan “inválido”.",
+          "intervention": "Pide indicar campo, problema y reparación."
+        },
+        {
+          "problem": "Piden datos por costumbre.",
+          "intervention": "Pregunta qué acción sería imposible sin ese dato."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "El propósito coincide con soporte.",
+        "Usa los cinco tipos correctos.",
+        "Incluye los cuatro apoyos.",
+        "Prueba error, corrección y confirmación."
+      ],
+      "differentiation": [
+        "Apoyo: unir tarjetas campo/tipo.",
+        "Parejas: quien diseña y quien prueba con lector crítico.",
+        "Profundización: dividir el formulario en pasos lógicos con indicador de avance."
+      ],
+      "extension": "Escribir una versión accesible del mensaje de confirmación que incluya número y próximo paso.",
+      "exitTicket": [
+        "¿Qué dato sacarías y por qué?",
+        "¿Qué debe explicar un error?",
+        "¿Cómo ayuda un tipo de campo?"
+      ],
+      "worksheet": {
+        "prediction": "Un formulario se vuelve difícil cuando…",
+        "tableHeaders": [
+          "Pregunta",
+          "Propósito",
+          "Tipo",
+          "¿Obligatoria?"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi formulario protege a quien responde porque __________."
+      },
+      "launch": "Intentan completar un formulario sin etiquetas y explican dónde dudaron, qué error cometieron y qué ayuda habría servido.",
+      "practice": "Construyen los campos, activan apoyos y ejecutan un caso inválido seguido por uno correcto.",
+      "practiceSupport": "Pide que cada decisión se justifique desde la experiencia de quien responde y el uso posterior del dato.",
+      "compare": "Intercambian formularios y una pareja intenta anticipar qué respuesta produciría cada campo.",
+      "compareSupport": "Señala etiquetas, ayudas y privacidad; evita centrar la revisión solo en estética.",
+      "classTitle": "Diseña un formulario fácil de completar",
+      "drivingQuestion": "¿Cómo pedimos información útil sin confundir ni invadir a quien responde?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Intentan completar un formulario sin etiquetas y explican dónde dudaron, qué error cometieron y qué ayuda habría servido.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen los campos, activan apoyos y ejecutan un caso inválido seguido por uno correcto.",
+          "teacher": "Pide que cada decisión se justifique desde la experiencia de quien responde y el uso posterior del dato."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Intercambian formularios y una pareja intenta anticipar qué respuesta produciría cada campo.",
+          "teacher": "Señala etiquetas, ayudas y privacidad; evita centrar la revisión solo en estética."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Coordinar y proteger",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Tipos de preguntas y respuestas",
+        "Validaciones",
+        "Accesibilidad de formularios",
+        "Datos mínimos necesarios"
+      ],
+      "skills": [
+        "Accesibilidad",
+        "Organización de la información"
+      ],
+      "studentActivity": "Rediseñan un formulario confuso con preguntas y campos adecuados, eliminan datos innecesarios y prueban si otra pareja lo completa sin ayuda."
+    },
+    {
+      "levelId": "versiones-y-colaboracion",
+      "classNumber": 14,
+      "whyThisClass": "El trabajo compartido necesita una referencia vigente y reglas de acceso. Sin ellas aparecen copias, cambios perdidos y personas con más permisos de los necesarios.",
+      "finalProduct": "Un espacio compartido con permisos por rol, v04 vigente, historial revisado, conflicto documentado y publicación controlada.",
+      "optionalDemoMaterials": [
+        "Tres sobres rotulados ver, comentar y editar.",
+        "Línea de tiempo v01 a v04.",
+        "Dos tarjetas con cambios que se contradicen."
+      ],
+      "careNote": "No abrir carpetas ni historiales reales. Recordar que el historial puede exponer nombres: usar identidades ficticias y explicar la responsabilidad de administrarlo.",
+      "learningGoals": [
+        "Editar un archivo compartido de forma coordinada",
+        "Usar el historial de versiones para recuperar un estado anterior"
+      ],
+      "theory": [
+        {
+          "title": "Fuente única",
+          "explanation": "Archivo acordado que concentra el trabajo vigente.",
+          "example": "v04 publicada; v03 queda en historial."
+        },
+        {
+          "title": "Mínimo acceso",
+          "explanation": "Cada persona recibe solo el permiso que necesita.",
+          "example": "Invitada puede ver, revisor puede comentar."
+        },
+        {
+          "title": "Historial",
+          "explanation": "Registro de cambios que permite comparar y recuperar.",
+          "example": "Volver a v03 si v04 introduce un error."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Permiso",
+          "meaning": "Acción autorizada sobre un recurso."
+        },
+        {
+          "term": "Conflicto",
+          "meaning": "Cambios incompatibles que requieren decisión."
+        },
+        {
+          "term": "Restaurar",
+          "meaning": "Volver a un estado anterior."
+        },
+        {
+          "term": "Publicar",
+          "meaning": "Marcar una versión para su uso compartido."
+        }
+      ],
+      "teacherPrep": [
+        "Probar roles y versión correcta.",
+        "Modelar un comentario sobre un conflicto.",
+        "Preparar ejemplo de copia duplicada.",
+        "Explicar cómo retirar accesos al terminar."
+      ],
+      "guidingQuestions": [
+        "¿Cómo colaboramos sobre un mismo trabajo sin crear copias, perder cambios ni exponer información?",
+        "¿Qué necesita hacer cada persona?",
+        "¿Cuál es la versión vigente y por qué?",
+        "¿Qué información preserva el historial?",
+        "¿Cómo registramos el acuerdo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Dan edición por comodidad.",
+          "intervention": "Pregunta qué acción concreta requiere modificar."
+        },
+        {
+          "problem": "Borran una versión.",
+          "intervention": "Simula que el cambio nuevo estaba equivocado."
+        },
+        {
+          "problem": "Resuelven sin registrar.",
+          "intervention": "Pide comentario con decisión y motivo."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Asigna ver, comentar y editar correctamente.",
+        "Selecciona v04.",
+        "Registra historial, comentario y conflicto.",
+        "Publica después de tres controles."
+      ],
+      "differentiation": [
+        "Apoyo: tabla rol/necesidad/permiso.",
+        "Parejas: responsable del contenido y responsable de acceso.",
+        "Profundización: diseñar una política para retirar permisos temporales."
+      ],
+      "extension": "Crear un mensaje de incorporación para una nueva persona que explique dónde trabajar y cómo revisar cambios.",
+      "exitTicket": [
+        "¿Por qué no todos necesitan editar?",
+        "¿Para qué sirve el historial?",
+        "¿Qué es una fuente única?"
+      ],
+      "worksheet": {
+        "prediction": "Dar edición a todos puede provocar…",
+        "tableHeaders": [
+          "Rol",
+          "Necesidad",
+          "Permiso",
+          "Motivo"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La versión vigente es __________ porque __________."
+      },
+      "launch": "Reciben tres archivos llamados final y tres roles; intentan decir cuál usar y quién debería modificarlo.",
+      "practice": "Configuran permisos, revisan el historial, resuelven el conflicto y publican la versión acordada.",
+      "practiceSupport": "Devuelve cada elección a la necesidad del rol y pide conservar evidencia de la decisión.",
+      "compare": "Otra pareja intenta incorporarse al espacio y encontrar la versión vigente sin ayuda.",
+      "compareSupport": "Evalúa continuidad: ubicación, permiso, versión y contexto del último cambio.",
+      "classTitle": "Trabaja en equipo sin perder cambios",
+      "drivingQuestion": "¿Cómo colaboramos sobre un mismo trabajo sin crear copias, perder cambios ni exponer información?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Reciben tres archivos llamados final y tres roles; intentan decir cuál usar y quién debería modificarlo.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Configuran permisos, revisan el historial, resuelven el conflicto y publican la versión acordada.",
+          "teacher": "Devuelve cada elección a la necesidad del rol y pide conservar evidencia de la decisión."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Otra pareja intenta incorporarse al espacio y encontrar la versión vigente sin ayuda.",
+          "teacher": "Evalúa continuidad: ubicación, permiso, versión y contexto del último cambio."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Coordinar y proteger",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Edición simultánea",
+        "Historial de versiones",
+        "Permisos de acceso"
+      ],
+      "skills": [
+        "Trabajo colaborativo",
+        "Organización de la información"
+      ],
+      "studentActivity": "Recuperan un cambio perdido mediante el historial del simulador, revisan permisos y acuerdan reglas para editar archivos en equipo."
+    },
+    {
+      "levelId": "seguridad-y-privacidad",
+      "classNumber": 15,
+      "whyThisClass": "Las tareas de oficina manejan cuentas, archivos y datos de otras personas. Hábitos simples y una respuesta calma ante el engaño reducen riesgos individuales y colectivos.",
+      "finalProduct": "Tres archivos clasificados, cuatro capas de protección activadas y un reporte simulado de mensaje sospechoso con evidencia segura.",
+      "optionalDemoMaterials": [
+        "Tarjetas pública, interna y confidencial.",
+        "Correo ficticio impreso con señales de urgencia.",
+        "Escudo de capas: gestor, MFA, actualización y permisos."
+      ],
+      "careNote": "No pedir relatos personales de fraude ni usar mensajes reales. Evitar culpar a quien fue engañado: reportar pronto es una conducta valiosa y debe recibir apoyo.",
+      "learningGoals": [
+        "Aplicar prácticas de seguridad como contraseñas robustas, verificación en dos pasos y actualizaciones",
+        "Distinguir información pública, interna y confidencial, y decidir cómo compartirla"
+      ],
+      "theory": [
+        {
+          "title": "Capas de defensa",
+          "explanation": "Controles distintos reducen el impacto si uno falla.",
+          "example": "Clave única más MFA más actualización."
+        },
+        {
+          "title": "Phishing",
+          "explanation": "Mensaje que busca provocar una acción para obtener acceso o datos.",
+          "example": "Urgencia, enlace extraño y pedido de contraseña."
+        },
+        {
+          "title": "Reporte",
+          "explanation": "Aviso por canal oficial con evidencia necesaria y segura.",
+          "example": "Remitente, hora y captura sin abrir el enlace."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "MFA",
+          "meaning": "Segundo factor para comprobar identidad."
+        },
+        {
+          "term": "Gestor",
+          "meaning": "Herramienta para guardar claves únicas."
+        },
+        {
+          "term": "Confidencial",
+          "meaning": "Información con acceso muy limitado."
+        },
+        {
+          "term": "Incidente",
+          "meaning": "Situación que puede afectar seguridad."
+        }
+      ],
+      "teacherPrep": [
+        "Probar clasificaciones y reporte.",
+        "Preparar señales visibles del mensaje ficticio.",
+        "Definir el canal institucional de ayuda.",
+        "Repetir que nunca se piden contraseñas."
+      ],
+      "guidingQuestions": [
+        "¿Cómo cuidamos información y cuentas sin frenar el trabajo del equipo?",
+        "¿Quién necesita ver este archivo?",
+        "¿Qué intenta que hagas el mensaje?",
+        "¿Cómo verificas sin usar el mismo enlace?",
+        "¿Qué evidencia ayuda sin exponer?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confían en el logo.",
+          "intervention": "Centra la revisión en remitente, pedido y canal."
+        },
+        {
+          "problem": "Reenvían a todo el grupo.",
+          "intervention": "Explica cómo amplía el alcance del riesgo."
+        },
+        {
+          "problem": "Sienten vergüenza de reportar.",
+          "intervention": "Modela una respuesta sin culpa y orientada a contener."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Clasifica los tres archivos.",
+        "Elige verificar y reportar.",
+        "Activa cuatro defensas.",
+        "Registra incidente con tres controles."
+      ],
+      "differentiation": [
+        "Apoyo: semáforo de sensibilidad.",
+        "Parejas: analista del mensaje y responsable de respuesta.",
+        "Profundización: comparar el impacto de perder una clave con y sin MFA."
+      ],
+      "extension": "Diseñar una tarjeta de bolsillo con tres pasos: frenar, verificar y reportar.",
+      "exitTicket": [
+        "¿Qué señal te haría frenar?",
+        "¿Por qué usar un canal distinto?",
+        "¿Qué capa activarías hoy?"
+      ],
+      "worksheet": {
+        "prediction": "Un mensaje puede ser sospechoso si…",
+        "tableHeaders": [
+          "Elemento",
+          "Señal",
+          "Riesgo",
+          "Acción segura"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Voy a proteger mi cuenta mediante __________ porque __________."
+      },
+      "launch": "Observan durante treinta segundos el mensaje ficticio sin tocarlo y anotan qué acción intenta provocar.",
+      "practice": "Clasifican documentos, configuran defensas y simulan la verificación y el reporte.",
+      "practiceSupport": "Mantiene el foco en acciones seguras y reconoce el reporte como parte de la solución.",
+      "compare": "Cada pareja explica a otra su secuencia de respuesta sin mostrar el enlace sospechoso.",
+      "compareSupport": "Comprueba que incluye frenar, verificar por otro canal y reportar.",
+      "classTitle": "Protege la información del trabajo",
+      "drivingQuestion": "¿Cómo cuidamos información y cuentas sin frenar el trabajo del equipo?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Observan durante treinta segundos el mensaje ficticio sin tocarlo y anotan qué acción intenta provocar.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Clasifican documentos, configuran defensas y simulan la verificación y el reporte.",
+          "teacher": "Mantiene el foco en acciones seguras y reconoce el reporte como parte de la solución."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Cada pareja explica a otra su secuencia de respuesta sin mostrar el enlace sospechoso.",
+          "teacher": "Comprueba que incluye frenar, verificar por otro canal y reportar."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Coordinar y proteger",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Contraseñas y verificación en dos pasos",
+        "Clasificación de la información",
+        "Privacidad y permisos"
+      ],
+      "skills": [
+        "Seguridad de la información",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Detectan riesgos en casos ficticios, clasifican información pública, interna y confidencial y ajustan permisos y hábitos de protección."
+    },
+    {
+      "levelId": "ia-asistente-verificable",
+      "classNumber": 16,
+      "whyThisClass": "La IA generativa ya aparece en entornos de estudio y trabajo. Prepararse implica usarla con propósito, proteger datos, detectar afirmaciones sin respaldo y asumir la decisión final.",
+      "finalProduct": "Una solicitud segura y verificable, una salida problemática detectada y un registro de revisión humana con cuatro controles.",
+      "optionalDemoMaterials": [
+        "Dos respuestas fluidas, una con dato inventado.",
+        "Tarjetas audiencia, producto, límite y verificación.",
+        "Lista de datos que no deben compartirse."
+      ],
+      "careNote": "El simulador no envía información a un modelo real. No pedir datos personales. Evitar presentar la IA como autoridad, persona o reemplazo automático del criterio profesional.",
+      "learningGoals": [
+        "Usar herramientas de IA para asistir una tarea de oficina con instrucciones claras",
+        "Verificar y corregir lo que produce la IA antes de usarlo"
+      ],
+      "theory": [
+        {
+          "title": "Instrucción",
+          "explanation": "Describe tarea, audiencia, formato y límites.",
+          "example": "90 palabras para familias, sin inventar cifras."
+        },
+        {
+          "title": "Verificación",
+          "explanation": "Contrasta una afirmación con evidencia confiable.",
+          "example": "Buscar el 72% en el informe original."
+        },
+        {
+          "title": "Supervisión humana",
+          "explanation": "Una persona revisa, corrige y responde por el uso final.",
+          "example": "Quitar una afirmación no respaldada."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "IA generativa",
+          "meaning": "Sistema que produce contenido a partir de patrones."
+        },
+        {
+          "term": "Alucinación",
+          "meaning": "Contenido inventado presentado como posible hecho."
+        },
+        {
+          "term": "Sesgo",
+          "meaning": "Patrón que puede producir resultados injustos o parciales."
+        },
+        {
+          "term": "Trazabilidad",
+          "meaning": "Registro de fuente, cambios y decisiones."
+        }
+      ],
+      "teacherPrep": [
+        "Probar solicitud y salida B.",
+        "Preparar una fuente ficticia breve.",
+        "Acordar una lista de datos sensibles.",
+        "Modelar “no tengo evidencia suficiente”."
+      ],
+      "guidingQuestions": [
+        "¿Cómo usamos una IA para avanzar sin confiar a ciegas ni compartir información sensible?",
+        "¿Qué dato puede verificarse?",
+        "¿Qué no deberías pegar?",
+        "¿La fuente existe y sostiene la frase?",
+        "¿Quién responde por el resultado?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Confunden fluidez con verdad.",
+          "intervention": "Pide señalar la línea exacta que respalda el dato."
+        },
+        {
+          "problem": "Escriben una orden mínima.",
+          "intervention": "Usa audiencia, producto, límite y control."
+        },
+        {
+          "problem": "Ocultan el uso de IA.",
+          "intervention": "Modela un registro breve y profesional de asistencia."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Usa contexto anónimo.",
+        "Incluye cuatro criterios en la solicitud.",
+        "Detecta la cifra inventada.",
+        "Registra los cuatro controles y la revisión."
+      ],
+      "differentiation": [
+        "Apoyo: plantilla de solicitud con espacios.",
+        "Parejas: operador/a y verificador/a con cambio de rol.",
+        "Profundización: buscar una formulación sesgada y reescribirla."
+      ],
+      "extension": "Construir una rúbrica de cinco preguntas para revisar cualquier salida generada.",
+      "exitTicket": [
+        "¿Qué no delegarías?",
+        "¿Cómo comprobaste un dato?",
+        "¿Qué registrarías sobre el uso de IA?"
+      ],
+      "worksheet": {
+        "prediction": "Una respuesta convincente no alcanza porque…",
+        "tableHeaders": [
+          "Afirmación",
+          "Fuente",
+          "Resultado",
+          "Decisión"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La responsabilidad final queda en __________ porque __________."
+      },
+      "launch": "Leen dos frases igualmente seguras; una contiene un número ausente en la fuente. Votan cuál usarían y justifican.",
+      "practice": "Redactan la solicitud, eligen contexto seguro, detectan la salida problemática y registran la revisión.",
+      "practiceSupport": "Pide evidencia para cada afirmación y reconoce cuando el estudiante decide no usar una salida.",
+      "compare": "Intercambian registros y comprueban si otra persona puede reconstruir qué hizo la IA y qué cambió el humano.",
+      "compareSupport": "Evalúa transparencia, evidencia y límites, no complejidad del vocabulario técnico.",
+      "classTitle": "Usa IA sin entregar tu criterio",
+      "drivingQuestion": "¿Cómo usamos una IA para avanzar sin confiar a ciegas ni compartir información sensible?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Leen dos frases igualmente seguras; una contiene un número ausente en la fuente. Votan cuál usarían y justifican.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Redactan la solicitud, eligen contexto seguro, detectan la salida problemática y registran la revisión.",
+          "teacher": "Pide evidencia para cada afirmación y reconoce cuando el estudiante decide no usar una salida."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Intercambian registros y comprueban si otra persona puede reconstruir qué hizo la IA y qué cambió el humano.",
+          "teacher": "Evalúa transparencia, evidencia y límites, no complejidad del vocabulario técnico."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Trabajo preparado para el futuro",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Instrucciones para herramientas de IA",
+        "Verificación de resultados",
+        "Datos que no deben compartirse con la IA"
+      ],
+      "skills": [
+        "Uso responsable de IA",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Comparan una respuesta de IA simulada con los datos originales, corrigen errores e invenciones y explican qué decisiones requieren criterio humano."
+    },
+    {
+      "levelId": "automatizacion-sin-codigo",
+      "classNumber": 17,
+      "whyThisClass": "Automatizar libera tiempo, pero también ejecuta errores a gran escala. Entender reglas, excepciones, pruebas y apagado prepara para herramientas actuales y futuras.",
+      "finalProduct": "Un flujo disparador-condición-acción-responsable con aprobación, registro y cuatro pruebas de comportamiento.",
+      "optionalDemoMaterials": [
+        "Tarjetas “cuando, si, entonces”.",
+        "Tres casos: urgente, normal y dato faltante.",
+        "Interruptor de pausa de cartón."
+      ],
+      "careNote": "No conectar servicios ni enviar mensajes reales. Reforzar que una automatización debe tener responsable y que las decisiones sensibles requieren revisión humana.",
+      "learningGoals": [
+        "Identificar tareas repetitivas que pueden automatizarse",
+        "Diseñar una automatización simple con reglas y controles para detectar errores"
+      ],
+      "theory": [
+        {
+          "title": "Disparador",
+          "explanation": "Evento que inicia el flujo.",
+          "example": "Se recibe un formulario."
+        },
+        {
+          "title": "Condición",
+          "explanation": "Regla que decide qué camino seguir.",
+          "example": "Si prioridad es urgente."
+        },
+        {
+          "title": "Excepción",
+          "explanation": "Caso que no debe seguir el camino normal.",
+          "example": "Dato faltante: detener y pedir revisión."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Flujo",
+          "meaning": "Secuencia conectada de pasos."
+        },
+        {
+          "term": "Registro",
+          "meaning": "Historial de ejecuciones y resultados."
+        },
+        {
+          "term": "Pausa",
+          "meaning": "Control que detiene nuevas acciones."
+        },
+        {
+          "term": "Caso de prueba",
+          "meaning": "Entrada preparada para observar el comportamiento."
+        }
+      ],
+      "teacherPrep": [
+        "Probar cuatro controles de revisión.",
+        "Dibujar el flujo esperado.",
+        "Preparar un contraejemplo sin excepción.",
+        "Definir qué acción externa necesita aprobación."
+      ],
+      "guidingQuestions": [
+        "¿Qué conviene automatizar y qué decisiones necesitan seguir en manos de una persona?",
+        "¿Qué inicia el proceso?",
+        "¿Qué ocurre si falta un dato?",
+        "¿Quién supervisa?",
+        "¿Cómo se detiene o vuelve atrás?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Solo prueban el caso correcto.",
+          "intervention": "Entrega la tarjeta “dato faltante”."
+        },
+        {
+          "problem": "Automatizan la promesa externa.",
+          "intervention": "Pregunta quién asume la consecuencia."
+        },
+        {
+          "problem": "No asignan responsable.",
+          "intervention": "Pide quién revisa el registro y apaga el flujo."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Configura cuatro piezas correctas.",
+        "Activa aprobación y registro.",
+        "Prueba urgente, normal y faltante.",
+        "Demuestra pausa y ejecución."
+      ],
+      "differentiation": [
+        "Apoyo: ordenar tarjetas antes de usar el simulador.",
+        "Parejas: diseñador/a y equipo de pruebas.",
+        "Profundización: agregar ruta de reintento con límite."
+      ],
+      "extension": "Dibujar un flujo para recordar vencimientos sin enviar información confidencial.",
+      "exitTicket": [
+        "¿Qué no automatizarías?",
+        "¿Qué caso reveló un problema?",
+        "¿Para qué sirve el registro?"
+      ],
+      "worksheet": {
+        "prediction": "Automatizar puede aumentar un error cuando…",
+        "tableHeaders": [
+          "Caso",
+          "Entrada",
+          "Resultado esperado",
+          "Resultado"
+        ],
+        "tableRows": [
+          [
+            "Urgente",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Normal",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dato faltante",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mantendría aprobación humana en __________ porque __________."
+      },
+      "launch": "Representan un proceso manual con tarjetas y marcan la tarea repetitiva y el punto donde una decisión puede dañar.",
+      "practice": "Construyen el flujo, activan controles y ejecutan los tres casos más la pausa.",
+      "practiceSupport": "Pide anticipar el resultado antes de cada prueba y comparar esperado con obtenido.",
+      "compare": "Un grupo intenta “romper” el flujo de otro con una entrada no prevista.",
+      "compareSupport": "Transforma el fallo en una mejora de regla, excepción o mensaje, sin penalizar la exploración.",
+      "classTitle": "Automatiza una tarea con controles",
+      "drivingQuestion": "¿Qué conviene automatizar y qué decisiones necesitan seguir en manos de una persona?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Representan un proceso manual con tarjetas y marcan la tarea repetitiva y el punto donde una decisión puede dañar.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen el flujo, activan controles y ejecutan los tres casos más la pausa.",
+          "teacher": "Pide anticipar el resultado antes de cada prueba y comparar esperado con obtenido."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Un grupo intenta “romper” el flujo de otro con una entrada no prevista.",
+          "teacher": "Transforma el fallo en una mejora de regla, excepción o mensaje, sin penalizar la exploración."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Trabajo preparado para el futuro",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Disparadores, condiciones y acciones",
+        "Controles y revisión humana"
+      ],
+      "skills": [
+        "Automatización",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Automatizan una tarea ficticia con disparador, condiciones y acciones, agregan revisión manual y prueban casos con datos correctos y erróneos."
+    },
+    {
+      "levelId": "tablero-de-seguimiento",
+      "classNumber": 18,
+      "whyThisClass": "Los equipos necesitan señales compartidas para decidir, no una acumulación de números. Elegir indicadores honestos evita confundir actividad con resultado.",
+      "finalProduct": "Un panel de 30 días con tres indicadores equilibrados, fuente, actualización, filtros, detalle y resumen que compara 18 h con una meta de 12 h.",
+      "optionalDemoMaterials": [
+        "Tarjetas de actividad, resultado y calidad.",
+        "Termómetro visual para meta y valor.",
+        "Panel impreso sin período ni fuente."
+      ],
+      "careNote": "No usar indicadores para etiquetar públicamente a estudiantes o personas. Los datos requieren contexto y no deben convertirse en vigilancia o castigo automático.",
+      "learningGoals": [
+        "Diseñar un tablero que muestre los indicadores clave de un proyecto",
+        "Elegir indicadores y visualizaciones que respondan preguntas concretas"
+      ],
+      "theory": [
+        {
+          "title": "Indicador",
+          "explanation": "Medida definida para observar un aspecto del trabajo.",
+          "example": "Tiempo medio de resolución."
+        },
+        {
+          "title": "Meta",
+          "explanation": "Valor deseado acordado, no una verdad natural.",
+          "example": "Resolver en 12 h o menos."
+        },
+        {
+          "title": "Profundización",
+          "explanation": "Acceso del resumen a casos o datos de detalle.",
+          "example": "Filtrar los casos de más de 24 h."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "KPI",
+          "meaning": "Indicador clave elegido para seguir un objetivo."
+        },
+        {
+          "term": "Umbral",
+          "meaning": "Límite que cambia el estado de una medida."
+        },
+        {
+          "term": "Filtro",
+          "meaning": "Regla para mostrar un subconjunto."
+        },
+        {
+          "term": "Actualización",
+          "meaning": "Fecha hasta la que llegan los datos."
+        }
+      ],
+      "teacherPrep": [
+        "Probar tres indicadores y período.",
+        "Preparar actividad vs resultado.",
+        "Definir por qué la meta es 12 h.",
+        "Mostrar cómo un promedio puede ocultar extremos."
+      ],
+      "guidingQuestions": [
+        "¿Qué datos necesita ver un equipo para saber si está avanzando y qué hacer después?",
+        "¿Qué pregunta responde este número?",
+        "¿Con qué se compara?",
+        "¿Hasta qué fecha está actualizado?",
+        "¿Qué detalle mirarías después?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Eligen tres medidas de volumen.",
+          "intervention": "Pide una de tiempo, una de cantidad y una de calidad."
+        },
+        {
+          "problem": "Cambian la meta para verse mejor.",
+          "intervention": "Pregunta quién acuerda la meta y por qué."
+        },
+        {
+          "problem": "Afirman una causa.",
+          "intervention": "Cambia “porque” por “conviene investigar”."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Elige los tres KPI correctos.",
+        "Configura 30 días.",
+        "Compara 18 h y 12 h.",
+        "Completa cuatro controles y actualiza."
+      ],
+      "differentiation": [
+        "Apoyo: menú de indicadores clasificados.",
+        "Parejas: analista y persona que decide.",
+        "Profundización: proponer mediana además de promedio."
+      ],
+      "extension": "Diseñar una alerta que no oculte contexto ni culpe automáticamente a una persona.",
+      "exitTicket": [
+        "¿Qué indicador mide resultado?",
+        "¿Para qué sirve la meta?",
+        "¿Qué investigarías desde el panel?"
+      ],
+      "worksheet": {
+        "prediction": "Un número aislado puede confundir porque…",
+        "tableHeaders": [
+          "Indicador",
+          "Definición",
+          "Fuente",
+          "Meta"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El tablero sugiere __________, pero antes necesito investigar __________."
+      },
+      "launch": "Eligen cuál de cinco números mostrarían a coordinación y descubren que faltan período, fuente, meta y definición.",
+      "practice": "Construyen el panel, interpretan la brecha y pasan controles de confianza.",
+      "practiceSupport": "Evita respuestas causales sin evidencia y pide un siguiente filtro o detalle.",
+      "compare": "Otra pareja recibe el tablero y dice qué decisión tomaría y qué pregunta aún no puede responder.",
+      "compareSupport": "Observa si la visualización orienta una acción sin esconder incertidumbre.",
+      "classTitle": "Crea un tablero que ayude a decidir",
+      "drivingQuestion": "¿Qué datos necesita ver un equipo para saber si está avanzando y qué hacer después?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Eligen cuál de cinco números mostrarían a coordinación y descubren que faltan período, fuente, meta y definición.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen el panel, interpretan la brecha y pasan controles de confianza.",
+          "teacher": "Evita respuestas causales sin evidencia y pide un siguiente filtro o detalle."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Otra pareja recibe el tablero y dice qué decisión tomaría y qué pregunta aún no puede responder.",
+          "teacher": "Observa si la visualización orienta una acción sin esconder incertidumbre."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Trabajo preparado para el futuro",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Indicadores clave",
+        "Tableros de seguimiento",
+        "Visualizaciones para decidir"
+      ],
+      "skills": [
+        "Análisis y visualización de datos",
+        "Gestión del trabajo"
+      ],
+      "studentActivity": "Definen preguntas e indicadores para un tablero, lo arman desde una hoja de cálculo y prueban si permite decidir en menos de un minuto."
+    },
+    {
+      "levelId": "resolver-problemas-digitales",
+      "classNumber": 19,
+      "whyThisClass": "Resolver problemas no es memorizar botones: es observar, probar de forma controlada y dejar evidencia para que otra persona pueda continuar.",
+      "finalProduct": "Una secuencia de diagnóstico ordenada, hipótesis de permisos y ticket seguro con E403, rol, esperado, prueba y próximos pasos.",
+      "optionalDemoMaterials": [
+        "Tarjetas de las cuatro etapas desordenadas.",
+        "Mensaje ficticio E403.",
+        "Ejemplo de ticket “no funciona” y otro reproducible."
+      ],
+      "careNote": "Nunca pedir contraseñas, códigos de acceso ni capturas con datos personales. Distinguir ayuda entre pares de acciones reservadas al soporte autorizado.",
+      "learningGoals": [
+        "Aplicar un método para diagnosticar problemas: describir, reproducir, aislar y probar",
+        "Documentar el problema y su solución"
+      ],
+      "theory": [
+        {
+          "title": "Síntoma",
+          "explanation": "Efecto observable del problema.",
+          "example": "Acceso denegado E403."
+        },
+        {
+          "title": "Hipótesis",
+          "explanation": "Explicación posible que puede ponerse a prueba.",
+          "example": "El rol Revisor no tiene permiso."
+        },
+        {
+          "title": "Reversible",
+          "explanation": "Cambio que puede deshacerse con poco riesgo.",
+          "example": "Probar el permiso en una cuenta ficticia."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Reproducir",
+          "meaning": "Lograr que el problema ocurra con pasos claros."
+        },
+        {
+          "term": "Aislar",
+          "meaning": "Separar una variable para observar su efecto."
+        },
+        {
+          "term": "Escalar",
+          "meaning": "Entregar el caso a quien tiene más acceso o conocimiento."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato observable que sostiene el diagnóstico."
+        }
+      ],
+      "teacherPrep": [
+        "Probar orden, hipótesis y ticket.",
+        "Preparar una cuenta o caso completamente ficticio.",
+        "Modelar cómo ocultar datos sensibles.",
+        "Definir criterios para escalar."
+      ],
+      "guidingQuestions": [
+        "¿Cómo encontramos la causa de un problema sin empeorarlo ni perder información?",
+        "¿Qué esperabas y qué ocurrió?",
+        "¿A quién afecta?",
+        "¿Qué variable cambia?",
+        "¿Puedes volver atrás?",
+        "¿Qué necesita quien sigue?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Saltan a una solución.",
+          "intervention": "Pide reproducir el síntoma primero."
+        },
+        {
+          "problem": "Cambian varias variables.",
+          "intervention": "Registra una hipótesis y una prueba."
+        },
+        {
+          "problem": "Escriben “no anda”.",
+          "intervention": "Usa esperado, obtenido, pasos y evidencia."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Ordena las cuatro etapas.",
+        "Elige hipótesis de permisos.",
+        "Incluye E403, Revisor y esperado.",
+        "Completa controles y guarda ticket."
+      ],
+      "differentiation": [
+        "Apoyo: plantilla esperado/obtenido.",
+        "Parejas: usuario/a y soporte, luego cambio.",
+        "Profundización: diseñar segunda hipótesis si la primera falla."
+      ],
+      "extension": "Crear una entrada para una base de conocimiento con síntoma, causa y solución verificada.",
+      "exitTicket": [
+        "¿Qué diferencia hay entre síntoma y causa?",
+        "¿Por qué cambiar una variable?",
+        "¿Qué nunca pondrías en un ticket?"
+      ],
+      "worksheet": {
+        "prediction": "Antes de cambiar una configuración necesito…",
+        "tableHeaders": [
+          "Paso",
+          "Evidencia",
+          "Hipótesis",
+          "Resultado"
+        ],
+        "tableRows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Escalaría el caso con __________ y sin incluir __________."
+      },
+      "launch": "Comparan “no funciona” con el caso E403 y enumeran qué información permite investigar sin adivinar.",
+      "practice": "Ordenan la secuencia, eligen hipótesis, redactan el ticket y pasan controles de escalamiento.",
+      "practiceSupport": "Pregunta después de cada paso qué aprendieron y qué variable sigue sin comprobar.",
+      "compare": "Otra pareja intenta reproducir el caso usando solo el ticket escrito.",
+      "compareSupport": "Valora continuidad, seguridad y claridad; pide corregir si hizo falta preguntar oralmente.",
+      "classTitle": "Diagnostica un problema antes de tocar todo",
+      "drivingQuestion": "¿Cómo encontramos la causa de un problema sin empeorarlo ni perder información?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Comparan “no funciona” con el caso E403 y enumeran qué información permite investigar sin adivinar.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Ordenan la secuencia, eligen hipótesis, redactan el ticket y pasan controles de escalamiento.",
+          "teacher": "Pregunta después de cada paso qué aprendieron y qué variable sigue sin comprobar."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Otra pareja intenta reproducir el caso usando solo el ticket escrito.",
+          "teacher": "Valora continuidad, seguridad y claridad; pide corregir si hizo falta preguntar oralmente."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Trabajo preparado para el futuro",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método de diagnóstico",
+        "Documentación de incidencias"
+      ],
+      "skills": [
+        "Resolución de problemas",
+        "Comunicación escrita"
+      ],
+      "studentActivity": "Describen y reproducen una falla ficticia, prueban una hipótesis por vez y documentan causa y solución antes de realizar cambios generales."
+    },
+    {
+      "levelId": "proyecto-final-oficina",
+      "classNumber": 20,
+      "whyThisClass": "La certificación debe mostrar que la persona puede conectar habilidades y explicar su proceso, no repetir un botón. El proyecto reúne un encargo completo con límites de tiempo realistas.",
+      "finalProduct": "Una operación integrada para 48 casos: prioridad, responsable, indicador, propuesta de 14 días, mensaje de entrega y ocho controles de calidad.",
+      "optionalDemoMaterials": [
+        "Sobre de encargo con plazo, destinatario y datos.",
+        "Mapa de siete etapas del trabajo.",
+        "Lista final de ocho controles en cartel."
+      ],
+      "careNote": "Todo el caso es ficticio y no usa datos personales. Permitir apoyos de lectura y tiempo sin reducir los criterios de comprensión, trazabilidad, seguridad y comunicación.",
+      "learningGoals": [
+        "Resolver una operación de oficina completa integrando las herramientas del trayecto",
+        "Coordinar tareas, controlar la calidad y presentar los resultados"
+      ],
+      "theory": [
+        {
+          "title": "Sistema de trabajo",
+          "explanation": "Conecta pedido, personas, datos, piezas, controles y entrega.",
+          "example": "Formulario → tarea → indicador → propuesta → correo."
+        },
+        {
+          "title": "Calidad",
+          "explanation": "Cumple propósito, permite verificar y cuida a la audiencia.",
+          "example": "Dato con fuente, texto claro y próximo paso."
+        },
+        {
+          "title": "Transferencia",
+          "explanation": "Aplica un criterio aprendido en una situación nueva.",
+          "example": "Usar trazabilidad en cualquier suite futura."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Operación",
+          "meaning": "Conjunto coordinado de tareas para un resultado."
+        },
+        {
+          "term": "Criterio",
+          "meaning": "Regla usada para decidir y revisar."
+        },
+        {
+          "term": "Evidencia de proceso",
+          "meaning": "Huella de pasos, pruebas y correcciones."
+        },
+        {
+          "term": "Certificación",
+          "meaning": "Reconocimiento de habilidades demostradas."
+        }
+      ],
+      "teacherPrep": [
+        "Probar el recorrido completo y evento final LMS.",
+        "Preparar roles para parejas si hace falta.",
+        "Revisar que 40 minutos alcancen con una demostración breve.",
+        "Explicar rúbrica antes de comenzar."
+      ],
+      "guidingQuestions": [
+        "¿Cómo demostramos que podemos llevar un trabajo digital desde el pedido hasta una entrega confiable?",
+        "¿Qué resultado debe recibir la otra persona?",
+        "¿Qué dato sostiene la propuesta?",
+        "¿Cómo se medirá la prueba?",
+        "¿Qué riesgo controlaste?",
+        "¿Puede alguien continuar?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Intentan usar todo.",
+          "intervention": "Vuelve a propósito y piezas necesarias."
+        },
+        {
+          "problem": "Prometen resolver para siempre.",
+          "intervention": "Pide prueba acotada, medida y revisión."
+        },
+        {
+          "problem": "Revisan al final con prisa.",
+          "intervention": "Reserva ocho minutos y usa los ocho controles."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Nivel en plataforma: aprobación con 70/100 (comprensión, proceso e intentos)",
+        "Define prioridad, responsable e indicador.",
+        "Conecta 48 casos, 12 h y 14 días.",
+        "Redacta entrega accionable.",
+        "Supera ocho controles, revisión y entrega."
+      ],
+      "differentiation": [
+        "Apoyo: mapa de etapas con una visible por vez.",
+        "Parejas: coordinación y control de calidad, con responsabilidades explícitas.",
+        "Profundización: diseñar seguimiento posterior a los 14 días."
+      ],
+      "extension": "Preparar una exposición de 90 segundos: problema, evidencia, propuesta, riesgo y cómo se medirá.",
+      "exitTicket": [
+        "¿Qué habilidad demostrarías en una entrevista?",
+        "¿Qué evidencia prueba tu proceso?",
+        "¿Qué aprenderías después?"
+      ],
+      "worksheet": {
+        "prediction": "Para completar un encargo sin perderme voy a…",
+        "tableHeaders": [
+          "Etapa",
+          "Decisión",
+          "Evidencia",
+          "Control"
+        ],
+        "tableRows": [
+          [
+            "Recibir",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Planificar",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Producir",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Entregar",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Estoy preparado/a para aprender nuevas herramientas porque sé __________."
+      },
+      "launch": "Subrayan resultado, destinatario, plazo, evidencia y restricciones antes de abrir cualquier herramienta.",
+      "practice": "Construyen la operación, justifican decisiones y reservan tiempo para los ocho controles.",
+      "practiceSupport": "Acompaña con preguntas de criterio; no indica qué botón usar salvo barrera de acceso.",
+      "compare": "Una pareja actúa como destinataria y explica si puede verificar, responder y continuar el trabajo.",
+      "compareSupport": "Cierra con evidencia de autonomía y una meta personal, no con velocidad de finalización.",
+      "classTitle": "Dirige una operación de oficina completa",
+      "drivingQuestion": "¿Cómo demostramos que podemos llevar un trabajo digital desde el pedido hasta una entrega confiable?",
+      "materials": [
+        "Una computadora o tablet con teclado y acceso al trayecto Herramientas Profesionales por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar predicciones, decisiones y conclusiones.",
+        "Proyector o pantalla para una demostración breve del simulador sin marcas comerciales.",
+        "Pizarra para construir criterios comunes y mostrar ejemplos sin datos personales."
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recibir el encargo",
+          "students": "Subrayan resultado, destinatario, plazo, evidencia y restricciones antes de abrir cualquier herramienta.",
+          "teacher": "Presenta una situación de oficina concreta, el producto esperado y la condición de éxito. Recupera experiencias sin asumir conocimientos previos."
+        },
+        {
+          "time": "5–10 min",
+          "minutes": 5,
+          "title": "Entender una idea",
+          "students": "Leen la teoría breve, explican el ejemplo con sus palabras y guardan una predicción.",
+          "teacher": "Modela el vocabulario indispensable y conecta la idea con una consecuencia real del trabajo."
+        },
+        {
+          "time": "10–14 min",
+          "minutes": 4,
+          "title": "Ver una estrategia",
+          "students": "Observan una demostración corta y nombran cada decisión, no solo los botones usados.",
+          "teacher": "Piensa en voz alta: propósito, dato, acción, control. Evita resolver el desafío completo."
+        },
+        {
+          "time": "14–27 min",
+          "minutes": 13,
+          "title": "Resolver en el simulador",
+          "students": "Construyen la operación, justifican decisiones y reservan tiempo para los ocho controles.",
+          "teacher": "Acompaña con preguntas de criterio; no indica qué botón usar salvo barrera de acceso."
+        },
+        {
+          "time": "27–33 min",
+          "minutes": 6,
+          "title": "Revisar con criterios",
+          "students": "Usan el control de la plataforma, leen los mensajes y corrigen hasta que la entrega cumpla.",
+          "teacher": "Diferencia error de pista. Pide explicar qué cambió y por qué funcionó."
+        },
+        {
+          "time": "33–37 min",
+          "minutes": 4,
+          "title": "Comparar y transferir",
+          "students": "Una pareja actúa como destinataria y explica si puede verificar, responder y continuar el trabajo.",
+          "teacher": "Cierra con evidencia de autonomía y una meta personal, no con velocidad de finalización."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cerrar la clase",
+          "students": "Completan el ticket de salida y leen la habilidad lograda.",
+          "teacher": "Conecta el logro con la próxima clase y registra quién necesita apoyo antes de desbloquearla."
+        }
+      ],
+      "sourceCourse": "Herramientas Profesionales",
+      "sourceModule": "Trabajo preparado para el futuro",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Proyecto integrador",
+        "Coordinación y control de calidad",
+        "Presentación de resultados"
+      ],
+      "skills": [
+        "Gestión del trabajo",
+        "Resolución de problemas",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Planifican una operación ficticia de oficina, reparten tareas e integran archivos, datos, comunicación, seguridad y automatización para presentar sus resultados."
+    }
+  ]
+}

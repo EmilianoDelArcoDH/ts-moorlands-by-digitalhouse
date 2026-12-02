@@ -1,0 +1,2959 @@
+{
+  "id": "senior-tracks-2",
+  "name": "Senior Track 2",
+  "levelTitle": "Marketing, Diseño y Modelado de Datos",
+  "theme": "senior-teacher-site",
+  "purpose": "Modelar y analizar datos con estadística y Pandas para obtener conclusiones reproducibles. El nivel ofrece cursos opcionales de marketing digital y design thinking.",
+  "outcome": "Análisis que combinan tablas, interpretan distribuciones y correlaciones, y procesan datos con Pandas y Matplotlib. Según los cursos opcionales, una estrategia de marketing y un prototipo centrado en usuarios.",
+  "learningGoals": [
+    "Combinar tablas e interpretar distribuciones, cuantiles y correlaciones.",
+    "Cargar, filtrar, agrupar y graficar datos con Pandas y Matplotlib.",
+    "Combinar DataFrames y construir tablas dinámicas para responder preguntas.",
+    "Distinguir asociación de causalidad y comunicar los límites de un análisis."
+  ],
+  "stageLabel": "Curso",
+  "stages": [
+    "MODELOS DE DATOS Y ESTADÍSTICA",
+    "FUNDAMENTOS DE PYTHON PANDAS",
+    "MANIPULACIÓN AVANZADA",
+    "MARKETING DIGITAL",
+    "DESIGN THINKING"
+  ],
+  "boundaries": [
+    0,
+    8,
+    15,
+    20,
+    28,
+    36
+  ],
+  "units": [
+    {
+      "classNumber": 1,
+      "classTitle": "Campos Condicionales",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Modelos de Datos",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "La fórmula SI() en Google Sheets para cálculos de campos sujetos a condiciones",
+        "Casos adecuados e inadecuados de utilización para la fórmula SI()"
+      ],
+      "skills": [
+        "Excel/Sheets"
+      ],
+      "finalProduct": "Aplican SI() para categorizar datos y calcular valores condicionales y revisan cómo el anidamiento excesivo afecta el mantenimiento del modelo.",
+      "learningGoals": [
+        "Identificar la necesidad del uso de cálculos sujetos a condiciones con la fórmula SI() en Google Sheets",
+        "Reconocer posibles errores, problemas de escalabilidad y consistencia en el uso excesivo de la fórmula SI()"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La fórmula condicional es clara o conviene reorganizar los datos para simplificarla?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 2,
+      "classTitle": "Aproximación a los Modelos de Datos",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Modelos de Datos",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Aproximación a los modelos de datos",
+        "Correspondencia entre entidades y tablas",
+        "Diagramas de entidad relación"
+      ],
+      "skills": [
+        "Modelado de datos"
+      ],
+      "finalProduct": "Separan tablas consolidadas en entidades, interpretan diagramas relacionales y distinguen claves primarias y foráneas para conectar información.",
+      "learningGoals": [
+        "Reconocer distintas entidades representadas en una misma tabla combinada",
+        "Identificar los campos que deben asociarse a cada entidad en un modelo dado",
+        "Abstraer relaciones entre tablas a partir de diagramas relacionales simplificados",
+        "Diferenciar entre claves primarias (PKs) y claves foráneas (FKs)"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué entidad representa cada tabla y qué claves establecen su relación?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 3,
+      "classTitle": "Combinación de Tablas",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Modelos de Datos",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Combinaciones entre tablas a partir de campos clave",
+        "Fórmula BUSCARV() en Google Sheets"
+      ],
+      "skills": [
+        "Excel/Sheets",
+        "Modelado de datos"
+      ],
+      "finalProduct": "Identifican campos clave entre tablas y usan BUSCARV() para incorporar información y responder preguntas que requieren combinar datos.",
+      "learningGoals": [
+        "Detectar campos clave entre dos tablas que permitan el cruce de datos",
+        "Aplicar la fórmula BUSCARV() en Google Sheets para combinar tablas"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué clave permite buscar el registro correcto sin mezclar entidades distintas?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 4,
+      "classTitle": "Proyecto Integrador",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Modelos de Datos",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Entrega del proyecto final del track",
+        "Presentación con los insights obtenidos en la actividad"
+      ],
+      "skills": [
+        "Integración de conocimientos",
+        "Excel/Sheets"
+      ],
+      "finalProduct": "Integran fórmulas, modelos de datos, tablas dinámicas y gráficos para elaborar un informe y presentar hallazgos del conjunto de datos analizado.",
+      "learningGoals": [
+        "Utilizar fórmulas y crear tablas dinámicas",
+        "Generar gráficos",
+        "Diseñar una presentación con los insights obtenidos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué combinación de tablas y cálculos sostiene el hallazgo principal del informe?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 5,
+      "classTitle": "Frecuencias e Histogramas",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Data: Fundamentos de Estadística",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Población y Muestra",
+        "Histograma",
+        "Nuevas fórmulas de agregación: MODA() y MEDIANA()"
+      ],
+      "skills": [
+        "Estadística",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Distinguen población y muestra, construyen frecuencias absolutas y relativas e histogramas y calculan moda y mediana para interpretar distribuciones.",
+      "learningGoals": [
+        "Diferenciar entre Población y Muestra",
+        "Construir tablas de frecuencia",
+        "Identificar gráficos de tipo Histograma",
+        "Interpretar distribuciones de datos con apoyo de IA, identificando picos, concentraciones o sesgos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué concentración muestra el histograma y cómo se relaciona con la moda y la mediana?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 6,
+      "classTitle": "Cuantiles y Boxplots",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Data: Fundamentos de Estadística",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Cuantiles y percentiles",
+        "Boxplot: construcción e interpretación"
+      ],
+      "skills": [
+        "Estadística"
+      ],
+      "finalProduct": "Calculan cuantiles y percentiles e interpretan boxplots para reconocer mediana, dispersión, rango intercuartílico y valores atípicos.",
+      "learningGoals": [
+        "Comprender el concepto de cuantiles y conocer los tipos que existen",
+        "Confeccionar gráficos de tipo boxplot y comprender la información que proporcionan"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué parte del boxplot muestra la variabilidad central y cuáles son los valores atípicos?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 7,
+      "classTitle": "Correlación y Dispersión",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Data: Fundamentos de Estadística",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Gráficos de dispersión",
+        "Línea de tendencia creada con regresión lineal",
+        "Coeficiente de Correlación de Pearson y tipos de correlación"
+      ],
+      "skills": [
+        "Estadística",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Construyen gráficos de dispersión y líneas de tendencia, calculan la correlación de Pearson y distinguen asociación de causalidad al interpretar patrones.",
+      "learningGoals": [
+        "Medir y describir la relación entre dos variables con gráficos",
+        "Detectar patrones y comprobar hipótesis",
+        "Identificar posibles correlaciones entre variables usando IA y comprender los límites del análisis automatizado"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué relación muestran las variables y qué no permite concluir la correlación?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 8,
+      "classTitle": "Proyecto Integrador",
+      "sourceCourse": "MODELOS DE DATOS Y ESTADÍSTICA",
+      "sourceModule": "Data: Fundamentos de Estadística",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Trabajo integrador: análisis estadístico aplicado"
+      ],
+      "skills": [
+        "Integración de conocimientos",
+        "Estadística"
+      ],
+      "finalProduct": "Resuelven un problema con agregaciones, distribuciones de frecuencia, boxplots y correlaciones y fundamentan sus conclusiones en evidencia estadística.",
+      "learningGoals": [
+        "Aplicar los conocimientos adquiridos a lo largo del módulo en un trabajo de análisis integrador"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué evidencia estadística respalda cada conclusión del proyecto?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis que combina tablas e interpreta distribuciones, cuantiles y correlaciones."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 9,
+      "classTitle": "Introducción al Procesamiento de Datos",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Introducción a Python Pandas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Sintaxis para importar módulos en Python: import, from...import, as",
+        "Introducción a clases orientadas a objetos"
+      ],
+      "skills": [
+        "Python",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Comparan import, from...import y alias con as, exploran la estructura interna de módulos de Python y revisan código con apoyo de Blackbox.",
+      "learningGoals": [
+        "Comprender cómo importar módulos en Python",
+        "Explorar el funcionamiento interno de los módulos y su estructura",
+        "Utilizar la herramienta BlackBox para asistir en la programación"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué forma de importación permite usar el recurso del módulo que necesitas?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 10,
+      "classTitle": "Primeros Pasos con Pandas",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Introducción a Python Pandas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Importación de Pandas y su sintaxis",
+        "Archivos CSV y función read_csv() de Pandas",
+        "Métodos generales de Pandas"
+      ],
+      "skills": [
+        "Pandas",
+        "Ciencia y análisis de datos"
+      ],
+      "finalProduct": "Importan Pandas, distinguen Series de DataFrames, cargan archivos CSV con read_csv() y consultan información resumida del conjunto de datos.",
+      "learningGoals": [
+        "Importar el módulo Pandas en proyectos de Python",
+        "Diferenciar entre Series y DataFrames, las estructuras principales para representar datos",
+        "Obtener información resumida sobre los datos aplicando métodos de Pandas"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué muestran las primeras consultas sobre columnas, tipos y tamaño del DataFrame?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 11,
+      "classTitle": "Funciones de Agregación",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Introducción a Python Pandas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Funciones de agregación: .mean(), .max(), .unique(), entre otras",
+        "Series o columnas de un DataFrame"
+      ],
+      "skills": [
+        "Pandas"
+      ],
+      "finalProduct": "Resumen columnas con mean(), max() y unique() y crean, reasignan o eliminan columnas, usando operaciones para generar nuevos campos.",
+      "learningGoals": [
+        "Aplicar funciones de agregación a una columna de un DataFrame",
+        "Crear, reasignar y eliminar columnas en un DataFrame",
+        "Utilizar operaciones aritméticas para generar nuevos campos a partir de datos existentes"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué agregación responde a tu pregunta y qué campo calculado necesitas crear?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 12,
+      "classTitle": "Filtros Simples",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Introducción a Python Pandas",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Filtros con máscaras",
+        "Operaciones lógicas: And (&) y Or (|)"
+      ],
+      "skills": [
+        "Pandas"
+      ],
+      "finalProduct": "Filtran DataFrames mediante máscaras y combinan condiciones con operadores AND y OR para seleccionar los registros que necesitan analizar.",
+      "learningGoals": [
+        "Aplicar filtros en un DataFrame para seleccionar datos específicos",
+        "Combinar múltiples filtros usando operadores lógicos (& para AND, | para OR)"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿El filtro debe exigir todas las condiciones o aceptar cualquiera de ellas?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 13,
+      "classTitle": "Primeros Gráficos con Matplotlib",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Gráficos en Matplotlib",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Columnas como series en Pandas",
+        "Método .value_counts() y serie de resultados",
+        "Sintaxis para configurar gráficos de torta y de barras usando Matplotlib"
+      ],
+      "skills": [
+        "Visualización de datos",
+        "Pandas"
+      ],
+      "finalProduct": "Cuentan categorías con value_counts(), identifican índices y valores de la serie resultante y crean gráficos de torta y barras con Matplotlib.",
+      "learningGoals": [
+        "Implementar el módulo Matplotlib en proyectos de Python",
+        "Crear gráficos de torta y de barras para representar datos",
+        "Identificar los índices y valores de una serie en Pandas para construir gráficos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué representan los índices y los valores que enviarás al gráfico?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 14,
+      "classTitle": "Distribución: Histogramas y Boxplot",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Gráficos en Matplotlib",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Métodos estadísticos .median() y .describe()",
+        "Boxplot e histograma",
+        "Cuartiles: Q1, Q2 y Q3"
+      ],
+      "skills": [
+        "Estadística",
+        "Visualización de datos"
+      ],
+      "finalProduct": "Exploran series numéricas con median() y describe() y construyen histogramas y boxplots para interpretar cuartiles, variabilidad y valores atípicos.",
+      "learningGoals": [
+        "Analizar la distribución de valores numéricos en una serie de Pandas",
+        "Crear gráficos de histograma y boxplot para representar la variabilidad de los datos",
+        "Identificar conceptos clave de estadística descriptiva: cuartiles, mediana y valores atípicos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué diferencia de distribución se ve mejor en el histograma y cuál en el boxplot?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 15,
+      "classTitle": "Correlación y Dispersión",
+      "sourceCourse": "FUNDAMENTOS DE PYTHON PANDAS",
+      "sourceModule": "Gráficos en Matplotlib",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Gráficos de dispersión",
+        "Línea de tendencia con regresión lineal",
+        "Coeficiente de Correlación de Pearson y tipos de correlación (positiva y negativa)"
+      ],
+      "skills": [
+        "Estadística",
+        "Visualización de datos"
+      ],
+      "finalProduct": "Analizan dos variables con dispersión, calculan su correlación de Pearson y trazan una regresión lineal para contrastar hipótesis sobre los datos.",
+      "learningGoals": [
+        "Medir y describir la relación entre dos variables utilizando gráficos",
+        "Detectar patrones y tendencias en conjuntos de datos",
+        "Comprobar hipótesis a través de la correlación y la regresión lineal"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La dirección y la fuerza de la correlación coinciden con el patrón visual?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis reproducible con carga de datos, agregaciones, filtros y gráficos con Pandas y Matplotlib."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 16,
+      "classTitle": "Método GroupBy",
+      "sourceCourse": "MANIPULACIÓN AVANZADA",
+      "sourceModule": "Agrupamiento y Pivoteo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método df.groupby()",
+        "Diferencias entre .value_counts() y .groupby()",
+        "Gráfico de líneas"
+      ],
+      "skills": [
+        "Pandas avanzado",
+        "Visualización de datos"
+      ],
+      "finalProduct": "Agrupan datos con groupby(), comparan sus resultados con value_counts() y agrupan fechas para representar series temporales con gráficos de líneas.",
+      "learningGoals": [
+        "Agrupar información de un DataFrame según alguna categoría o dimensión de análisis",
+        "Agrupar datos por fechas para crear series temporales",
+        "Visualizar tendencias en datos mediante gráficos de línea temporal"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué categoría o periodo de tiempo necesitas usar para agrupar la información?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis de autos y emisiones usando agrupamientos, tablas dinámicas y combinaciones de DataFrames."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 17,
+      "classTitle": "Multi-índices y Gráficos Apilados",
+      "sourceCourse": "MANIPULACIÓN AVANZADA",
+      "sourceModule": "Agrupamiento y Pivoteo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método .groupby() con múltiples columnas",
+        "Métodos .unstack(), .stack() y .swaplevel()",
+        "Gráfico de barras apiladas"
+      ],
+      "skills": [
+        "Pandas avanzado",
+        "Visualización de datos"
+      ],
+      "finalProduct": "Agrupan por varias columnas, reorganizan multiíndices con unstack(), stack() y swaplevel() y representan los datos jerárquicos en barras apiladas.",
+      "learningGoals": [
+        "Agrupar datos en un DataFrame utilizando múltiples niveles de índice",
+        "Manipular y reorganizar niveles de índices para facilitar el análisis",
+        "Visualizar datos jerárquicos con gráficos de barras apiladas"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué nivel del índice debe pasar a columnas para construir el gráfico apilado?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis de autos y emisiones usando agrupamientos, tablas dinámicas y combinaciones de DataFrames."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 18,
+      "classTitle": "Métodos Pivot_Table y Aggfunc",
+      "sourceCourse": "MANIPULACIÓN AVANZADA",
+      "sourceModule": "Agrupamiento y Pivoteo",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método pivot_table()",
+        "Función de agregación aplicada a tablas dinámicas en Pandas"
+      ],
+      "skills": [
+        "Pandas avanzado",
+        "Tablas dinámicas"
+      ],
+      "finalProduct": "Construyen tablas dinámicas con pivot_table(), índices de varios niveles y funciones de agregación y generan gráficos comparando el enfoque con groupby().",
+      "learningGoals": [
+        "Diferenciar los métodos groupby() y pivot_table() en la manipulación de datos",
+        "Crear tablas con multi-índices para resumir información",
+        "Generar gráficos a partir de pivot_table() en Pandas"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué índice, columnas y aggfunc necesitas para resumir esta pregunta?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis de autos y emisiones usando agrupamientos, tablas dinámicas y combinaciones de DataFrames."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 19,
+      "classTitle": "Modelos de Datos y Método Merge",
+      "sourceCourse": "MANIPULACIÓN AVANZADA",
+      "sourceModule": "Combinaciones de DataFrames",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Método .merge()",
+        "Tipos de unión de datos"
+      ],
+      "skills": [
+        "Pandas avanzado",
+        "Modelado de datos"
+      ],
+      "finalProduct": "Identifican columnas comunes, combinan tablas con merge(), comparan tipos de unión y filtran los DataFrames resultantes para responder preguntas.",
+      "learningGoals": [
+        "Identificar coincidencias en distintas tablas para combinarlas de manera efectiva",
+        "Unir distintos DataFrames utilizando el método merge()",
+        "Filtrar datos en DataFrames combinados"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué tipo de unión conserva los registros que necesitas y qué filas podrían perderse?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis de autos y emisiones usando agrupamientos, tablas dinámicas y combinaciones de DataFrames."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 20,
+      "classTitle": "Proyecto Integrador",
+      "sourceCourse": "MANIPULACIÓN AVANZADA",
+      "sourceModule": "Combinaciones de DataFrames",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Proyecto integrador: análisis de datos sobre autos y emisiones contaminantes con Pandas y Matplotlib"
+      ],
+      "skills": [
+        "Pandas avanzado",
+        "Integración de conocimientos"
+      ],
+      "finalProduct": "Analizan datos de autos y emisiones contaminantes con Pandas y Matplotlib, integrando manipulación, gráficos y conclusiones basadas en patrones observados.",
+      "learningGoals": [
+        "Desarrollar un análisis de datos sobre autos y sus emisiones contaminantes",
+        "Aplicar los conocimientos adquiridos en Pandas, Matplotlib y análisis de datos",
+        "Extraer conclusiones basadas en los patrones encontrados en los datos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué patrón relaciona los datos de los autos con sus emisiones y qué evidencia lo sostiene?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un análisis de autos y emisiones usando agrupamientos, tablas dinámicas y combinaciones de DataFrames."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 21,
+      "classTitle": "Introducción",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marketing Digital: definición y diferencias con el marketing tradicional",
+        "Omnichannel (Omnicanal): concepto e importancia"
+      ],
+      "skills": [
+        "Marketing de contenido",
+        "SEO/SEM básico"
+      ],
+      "finalProduct": "Comparan marketing digital y tradicional, analizan marcas y estrategias omnicanal e identifican nociones básicas de posicionamiento SEO y SEM.",
+      "learningGoals": [
+        "Reconocer e identificar qué es el Marketing Digital y sus diferencias con el Marketing Tradicional",
+        "Familiarizarse con el concepto de Omnichannel (Omnicanal) y entender su importancia"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se conectan los canales para ofrecer una experiencia coherente a la audiencia?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 22,
+      "classTitle": "Objetivos, Estrategias y Medios",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Objetivos SMART",
+        "Funnel de conversión",
+        "Modelo Flywheel",
+        "Medios en el entorno digital"
+      ],
+      "skills": [
+        "Pensamiento estratégico",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Formulan objetivos SMART con apoyo de IA, definen etapas de funnel o flywheel y seleccionan medios y KPIs para medir conversiones.",
+      "learningGoals": [
+        "Comprender qué son los objetivos SMART y cada etapa de las estrategias (funnel y flywheel)",
+        "Identificar los diferentes tipos de medios que existen en el entorno digital",
+        "Utilizar asistentes digitales para formular objetivos SMART, estructurar funnels y generar propuestas iniciales de KPI"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué KPI permite medir el objetivo en cada etapa de conversión?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 23,
+      "classTitle": "Audiencia, Segmentos y Público Objetivo",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Audiencias y segmentos",
+        "Público objetivo",
+        "Customer Persona",
+        "Entorno Digital"
+      ],
+      "skills": [
+        "Marketing de contenido",
+        "IA generativa"
+      ],
+      "finalProduct": "Distinguen audiencia, segmento, público objetivo y Customer Persona y usan señales de comportamiento digital e IA para construir perfiles relevantes.",
+      "learningGoals": [
+        "Identificar la diferencia entre audiencia, segmento, público objetivo y customer persona",
+        "Entender la importancia de saber a quién se está comunicando y cuál es su entorno digital",
+        "Generar perfiles de usuario a partir de comportamientos y señales digitales usando IA como apoyo"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué evidencia de comportamiento respalda el perfil y qué parte es una suposición?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 24,
+      "classTitle": "Customer Journey Map",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Fundamentos del Marketing",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Customer Journey Map",
+        "Touch Points",
+        "Pain Points"
+      ],
+      "skills": [
+        "Pensamiento estratégico",
+        "IA generativa"
+      ],
+      "finalProduct": "Elaboran un Customer Journey Map con etapas, emociones, puntos de contacto y fricciones, usando IA como apoyo y revisando oportunidades de mejora.",
+      "learningGoals": [
+        "Entender por qué es importante definir un Customer Journey Map",
+        "Obtener un primer borrador de un Customer Journey Map con etapas, motivaciones y puntos de dolor mediante IA"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿En qué punto del recorrido aparece una fricción y qué oportunidad ofrece?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 25,
+      "classTitle": "Territorios y Humanización de la Marca",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marca y personalidad de marca",
+        "Territorio y sub-territorio de contenido"
+      ],
+      "skills": [
+        "Identidad de marca",
+        "IA generativa"
+      ],
+      "finalProduct": "Definen identidad, personalidad, tono y territorios de contenido y prueban variantes de voz con IA para evaluar su coherencia con los valores de marca.",
+      "learningGoals": [
+        "Entender la diferencia entre la marca y la personalidad",
+        "Comprender el concepto de territorio y subterritorio para una mejor gestión del contenido",
+        "Explorar personalidades, tonos y estilos de marca generados por IA y analizar su coherencia con el posicionamiento buscado"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿El tono y los territorios de contenido expresan los valores definidos para la marca?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 26,
+      "classTitle": "Marketing de Contenido",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Marketing de contenido",
+        "Storytelling"
+      ],
+      "skills": [
+        "Marketing de contenido",
+        "IA generativa"
+      ],
+      "finalProduct": "Redactan guiones, titulares y ganchos con técnicas de storytelling y apoyo de IA y revisan las piezas según su objetivo de comunicación.",
+      "learningGoals": [
+        "Identificar qué es el marketing de contenido y los puntos clave para desarrollar material interesante",
+        "Generar borradores de storytelling, titulares y variaciones de contenido para distintos objetivos comunicacionales con IA"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué historia cuenta la pieza y cómo conecta su gancho con el objetivo?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 27,
+      "classTitle": "Cuadrícula de Contenido",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Cuadrícula de contenido: estructura, frecuencia, formatos y CTAs"
+      ],
+      "skills": [
+        "Marketing de contenido",
+        "IA generativa"
+      ],
+      "finalProduct": "Construyen una cuadrícula editorial con temas, formatos, frecuencias, canales y llamadas a la acción y revisan las sugerencias generadas por IA.",
+      "learningGoals": [
+        "Comprender qué es y cómo se crea una cuadrícula de contenido",
+        "Crear una cuadrícula básica de contenido con frecuencia, formatos y CTAs sugeridos por IA"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿La planificación semanal relaciona cada contenido con un canal y una acción esperada?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 28,
+      "classTitle": "Presentación del Proyecto",
+      "sourceCourse": "MARKETING DIGITAL",
+      "sourceModule": "Estrategias de Contenido",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación de la estrategia de marketing digital creada"
+      ],
+      "skills": [
+        "Comunicación efectiva"
+      ],
+      "finalProduct": "Presentan la estrategia integral de marketing digital del equipo, justifican sus decisiones y reciben una devolución formativa sobre el proyecto.",
+      "learningGoals": [
+        "Compartir entre todos los proyectos finales, identificando cada etapa de la estrategia creada"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Cómo se conectan los objetivos, la audiencia y la cuadrícula en la estrategia presentada?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Una estrategia de marketing con objetivos, audiencia, recorrido del cliente y cuadrícula de contenidos."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 29,
+      "classTitle": "¿Qué es Diseñar?",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Diseño: concepto y metodología",
+        "Herramientas de IA aplicadas al análisis visual"
+      ],
+      "skills": [
+        "Design Thinking",
+        "Alfabetización en IA"
+      ],
+      "finalProduct": "Analizan ejemplos visuales y procesos de diseño, usan modelos generativos para detectar patrones y sintetizan los principios identificados.",
+      "learningGoals": [
+        "Comprender el concepto de diseño y su metodología de trabajo",
+        "Analizar cómo los modelos generativos pueden apoyar la observación de patrones de diseño y el análisis de ejemplos visuales"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué problema resuelve este diseño y qué patrón permite reconocer su solución?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 30,
+      "classTitle": "User Centricity",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Diseño de experiencia de usuario (UX)",
+        "Experiencia y usuario desde la perspectiva del diseño UX",
+        "Diseño centrado en el usuario (User Centricity)"
+      ],
+      "skills": [
+        "Experiencia de Usuario (UX)",
+        "Pensamiento crítico"
+      ],
+      "finalProduct": "Comparan diseño tradicional y centrado en usuarios y revisan perfiles generados por IA para detectar sesgos y reconstruir escenarios más inclusivos.",
+      "learningGoals": [
+        "Comprender el significado del diseño UX y su importancia",
+        "Detectar diferencias principales con el diseño convencional",
+        "Comprender cómo los sistemas de IA tienden a generalizar perfiles y aprender a utilizarlos para explorar perspectivas diversas",
+        "Analizar descripciones generadas por IA para detectar sesgos y reconstruir escenarios más inclusivos"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué necesidad del usuario se pierde por un supuesto o sesgo del perfil?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 31,
+      "classTitle": "Modelo de Pensamiento de Diseño",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Introducción al Diseño UX",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Design Thinking: definición y etapas",
+        "IA aplicada al proceso de diseño: prompt chains"
+      ],
+      "skills": [
+        "Design Thinking",
+        "Prompting"
+      ],
+      "finalProduct": "Recorren las etapas de Design Thinking y diseñan cadenas de prompts para definir, idear y evaluar un problema manteniendo el criterio humano.",
+      "learningGoals": [
+        "Comprender qué es el Design Thinking y conocer cada una de sus etapas",
+        "Diseñar una cadena de prompts que acompañe las etapas centrales del pensamiento de diseño (definir, idear, evaluar)",
+        "Aplicar una prompt chain básica para organizar la reflexión en cada etapa sin delegar la toma de decisiones"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué decisión debe tomar el equipo en cada etapa aunque use una cadena de prompts?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 32,
+      "classTitle": "Empatía y Análisis de Contexto",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Design Thinking",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Empatía y contexto desde la perspectiva de UX",
+        "IA aplicada a la generación de personas y escenarios empáticos"
+      ],
+      "skills": [
+        "Design Thinking",
+        "Empatía"
+      ],
+      "finalProduct": "Construyen arquetipos y escenarios empáticos con apoyo de IA a partir de datos cualitativos y los contrastan con situaciones reales de uso.",
+      "learningGoals": [
+        "Profundizar en el significado e importancia de la empatía cuando diseñamos para usuarios",
+        "Comprender el significado de contexto y analizar diferentes contextos de uso",
+        "Explorar cómo la IA puede generar personas y escenarios empáticos a partir de datos reales"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué dato cualitativo respalda el escenario y cómo lo validarías en el contexto real?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 33,
+      "classTitle": "Ideación y Definición de la Solución",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Design Thinking",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Ideación: proceso y técnicas",
+        "IA aplicada a la ideación guiada"
+      ],
+      "skills": [
+        "Design Thinking",
+        "Prompting"
+      ],
+      "finalProduct": "Generan alternativas mediante técnicas de ideación y apoyo de IA bajo restricciones de diseño y seleccionan las ideas que continuarán desarrollando.",
+      "learningGoals": [
+        "Abordar la etapa de ideación del Design Thinking",
+        "Utilizar IA para realizar ejercicios de ideación guiada bajo condiciones específicas, manteniendo variedad sin perder foco"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué criterio permite elegir una idea que responda al problema y respete las restricciones?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 34,
+      "classTitle": "Prototipado 01",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Design Thinking",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Prototipo y sus diferentes tipos",
+        "IA aplicada al prototipado: generación y refinamiento de wireframes"
+      ],
+      "skills": [
+        "Prototipado",
+        "IA generativa"
+      ],
+      "finalProduct": "Crean wireframes iniciales con apoyo de IA y refinan la jerarquía y los flujos con criterio humano para comunicar con claridad la solución.",
+      "learningGoals": [
+        "Comprender la importancia del prototipo como herramienta de comunicación en el diseño",
+        "Comprender cómo herramientas de IA pueden acelerar la creación de wireframes o prototipos iniciales",
+        "Generar un primer wireframe con IA y refinarlo a partir de decisiones humanas de jerarquía, navegación y claridad visual"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿El wireframe permite entender la propuesta y el recorrido sin explicaciones adicionales?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 35,
+      "classTitle": "Prototipado 02",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Design Thinking",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Finalización del prototipo en media o wireframe"
+      ],
+      "skills": [
+        "Prototipado"
+      ],
+      "finalProduct": "Completan la estructura visual y navegable del prototipo en fidelidad media o esquemática y verifican los pendientes antes de su presentación.",
+      "learningGoals": [
+        "Continuar con el desarrollo y finalización del prototipo iniciado en la clase anterior"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué pantalla o conexión falta para demostrar el recorrido completo del prototipo?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    },
+    {
+      "classNumber": 36,
+      "classTitle": "Presentación del Proyecto",
+      "sourceCourse": "DESIGN THINKING",
+      "sourceModule": "Design Thinking",
+      "condition": "Opcional",
+      "sourceContents": [
+        "Presentación del proyecto",
+        "IA aplicada a la comunicación de proyectos de diseño"
+      ],
+      "skills": [
+        "Comunicación efectiva",
+        "IA generativa"
+      ],
+      "finalProduct": "Demuestran sus prototipos, preparan pitches e historias de usuario con apoyo de IA y reflexionan sobre posibles iteraciones del producto.",
+      "learningGoals": [
+        "Compartir y reflexionar acerca de los prototipos desarrollados e identificar posibles iteraciones",
+        "Utilizar IA para redactar pitches, historias de usuario o presentaciones sin perder autenticidad ni voz propia"
+      ],
+      "theory": [],
+      "materials": [
+        "Computadora por estudiante o pareja, navegador y entorno para ejecutar Python.",
+        "Hojas de cálculo y datasets ficticios o públicos adecuados al proyecto.",
+        "Pandas y Matplotlib para los cursos de procesamiento y visualización de datos.",
+        "Acceso institucional a Looker Studio y las fuentes de datos para Business Intelligence.",
+        "Herramientas de aprendizaje automático y recursos de YOLO según el tramo elegido.",
+        "Tablero de tareas y herramientas de prototipado como Trello y Figma para los cursos opcionales.",
+        "Portafolio para guardar código, gráficos, pruebas, prototipos y conclusiones."
+      ],
+      "teacherPrep": [
+        "Comprobar el entorno de Python, las librerías, las cuentas y los datasets antes de cada etapa.",
+        "Preparar ejemplos de datos y criterios de revisión de cálculos, gráficos y conclusiones.",
+        "Acordar un portafolio que registre predicciones, pruebas, errores y mejoras.",
+        "Elegir los cursos opcionales según los intereses del grupo y sus conocimientos previos."
+      ],
+      "guidingQuestions": [
+        "¿Qué evidencia del prototipo sostiene tu pitch y qué mejorarías en la siguiente iteración?",
+        "¿Cómo comprobamos que los datos y los cálculos son consistentes?",
+        "¿Qué gráfico o métrica ayuda a explicar el hallazgo?",
+        "¿Qué evidencia sostiene la conclusión y cuáles son sus límites?",
+        "¿Qué cambió después de probar el programa, el modelo o el prototipo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El análisis parte de datos incompletos o inconsistentes.",
+          "intervention": "Revisar tipos, valores faltantes, duplicados y procedencia antes de calcular o entrenar modelos."
+        },
+        {
+          "problem": "Una combinación de tablas multiplica o pierde registros.",
+          "intervention": "Comprobar claves, relaciones y cantidad de filas antes y después de la unión."
+        },
+        {
+          "problem": "El programa no produce el resultado esperado.",
+          "intervention": "Probar entradas pequeñas, revisar tipos y recorrer funciones, condiciones y bucles paso a paso."
+        },
+        {
+          "problem": "El gráfico o indicador no responde a la pregunta.",
+          "intervention": "Relacionar cada visualización con una pregunta y justificar la elección de dimensiones y métricas."
+        },
+        {
+          "problem": "Se interpreta una correlación como una explicación causal.",
+          "intervention": "Comparar hipótesis, considerar otras variables y distinguir asociación de causalidad."
+        },
+        {
+          "problem": "Se acepta el resultado de un modelo o una IA sin revisarlo.",
+          "intervention": "Contrastar con evidencia, evaluar métricas y sesgos, y documentar las limitaciones."
+        }
+      ],
+      "evidence": [
+        "Un prototipo centrado en usuarios, con contexto, ideación y decisiones de diseño justificadas."
+      ],
+      "differentiation": [
+        "Ofrecer datasets pequeños, código incompleto y ejemplos de lectura de gráficos para quienes necesitan apoyo.",
+        "Alternar roles de programación, análisis y revisión en parejas o equipos.",
+        "Permitir explicar el procedimiento antes de implementarlo y comparar varias soluciones.",
+        "Profundizar mediante proyectos opcionales de datos, diseño, marketing o aprendizaje automático."
+      ],
+      "extension": "Aplicar el análisis o prototipo a un nuevo conjunto de datos o contexto y justificar qué se conserva, qué cambia y cómo se verifica.",
+      "careNote": "Usar datos ficticios o públicos autorizados. El chatbot bancario simula operaciones y no utiliza cuentas ni credenciales reales. Revisar privacidad, sesgos y límites de los modelos antes de compartir resultados. Mantener la revisión humana de contenidos generados y conclusiones."
+    }
+  ],
+  "program": {
+    "id": "senior-tracks",
+    "name": "Senior Tracks Mixtos",
+    "levels": [
+      {
+        "id": "senior-tracks-1",
+        "label": "Senior Track 1",
+        "title": "Datos, Python y Gestión de Proyectos"
+      },
+      {
+        "id": "senior-tracks-2",
+        "label": "Senior Track 2",
+        "title": "Marketing, Diseño y Modelado de Datos"
+      },
+      {
+        "id": "senior-tracks-3",
+        "label": "Senior Track 3",
+        "title": "Interfaz, Aprendizaje Automático y BI"
+      }
+    ]
+  },
+  "summary": "36 clases en 5 cursos: 20 obligatorias y 16 complementarias. El certificado detalla los cursos completados al 100% en la plataforma."
+}

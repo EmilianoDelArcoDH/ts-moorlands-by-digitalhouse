@@ -1,0 +1,3818 @@
+{
+  "id": "circuitos",
+  "name": "CircuITos",
+  "theme": "",
+  "purpose": "Desarrollar pensamiento científico y técnico mediante la construcción, medición y diagnóstico de circuitos. El curso conecta fundamentos eléctricos con problemas de iluminación, control y reparación.",
+  "outcome": "Un portafolio de circuitos, mediciones y diagnósticos que permita explicar cómo funciona un sistema y justificar su puesta en marcha.",
+  "stages": [
+    "Bases del circuito",
+    "Medición y control",
+    "Casos de uso reales",
+    "Diagnóstico y reparación"
+  ],
+  "boundaries": [
+    0,
+    5,
+    10,
+    15,
+    19
+  ],
+  "stageLabel": "Módulo",
+  "summary": "19 clases obligatorias de 40 minutos, organizadas en 4 módulos. El certificado requiere completar al 100% los recursos obligatorios del curso en la plataforma.",
+  "units": [
+    {
+      "exerciseId": "led-esencial",
+      "classNumber": 1,
+      "classTitle": "Enciende un LED sin quemarlo",
+      "drivingQuestion": "¿Cómo hacemos para que un LED reciba la energía justa?",
+      "whyThisProject": "Un LED aparece en carteles, juguetes, computadoras y semáforos. Para usarlo bien no alcanza con conectarlo: hay que respetar su sentido y controlar cuánta corriente recibe.",
+      "finalProduct": "Un circuito con batería de 9 V, resistencia y LED que enciende de forma segura y permite comparar dos niveles de brillo.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital para anotar la predicción y dos mediciones.",
+        "Lápiz y calculadora simple. La calculadora del celular también sirve."
+      ],
+      "optionalDemoMaterials": [
+        "1 LED rojo.",
+        "1 resistencia de 330 Ω y 1 resistencia de 1 kΩ.",
+        "1 batería de 9 V con conector y cables."
+      ],
+      "safetyNote": "Si haces una demostración física, no conectes el LED directamente a la batería. Usa siempre una resistencia en serie.",
+      "learningGoals": [
+        "Cerrar un recorrido eléctrico completo",
+        "Conectar el LED respetando su polaridad: ánodo (A) hacia el positivo y cátodo (K) hacia el negativo",
+        "Explicar con palabras simples para qué sirve la resistencia",
+        "Usar una medición para relacionar resistencia, corriente y brillo"
+      ],
+      "theory": [
+        {
+          "title": "Tres ideas para empezar",
+          "explanation": "El voltaje es el empuje de la batería. La corriente es la electricidad que circula. La resistencia funciona como un freno.",
+          "example": "Si el camino está cortado, la corriente es 0 mA aunque la batería siga teniendo 9 V."
+        },
+        {
+          "title": "El LED tiene un sentido",
+          "explanation": "La corriente entra por A, el ánodo, y sale por K, el cátodo. Si el LED está al revés, no enciende.",
+          "example": "A se conecta hacia el positivo de la batería y K hacia el negativo."
+        },
+        {
+          "title": "La resistencia protege",
+          "explanation": "El LED usa cerca de 2 V. La resistencia recibe los 7 V restantes y evita que pase demasiada corriente.",
+          "example": "Con 330 Ω: 7 V ÷ 330 Ω ≈ 0,021 A, es decir, 21 mA."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Circuito cerrado",
+          "meaning": "Camino completo por el que puede circular corriente."
+        },
+        {
+          "term": "Corriente",
+          "meaning": "Cantidad de electricidad que circula. En esta clase se mide en mA."
+        },
+        {
+          "term": "Resistencia",
+          "meaning": "Componente que limita la corriente. Se mide en ohmios: Ω."
+        },
+        {
+          "term": "Polaridad",
+          "meaning": "El sentido correcto para conectar un componente."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Inicio y pregunta",
+          "students": "Observan el desafío y predicen qué necesita un LED para no quemarse.",
+          "teacher": "Presenta un LED o una imagen y pregunta qué podría pasar si se conecta sin protección."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Teoría breve",
+          "students": "Reconocen voltaje, corriente, resistencia y el sentido A–K.",
+          "teacher": "Explica con la idea de empuje, circulación y freno. Resuelve el cálculo de 21 mA."
+        },
+        {
+          "time": "12–24 min",
+          "minutes": 12,
+          "title": "Construcción",
+          "students": "Agregan batería, resistencia y LED; luego realizan los tres cables.",
+          "teacher": "Observa sin resolver el circuito. Pregunta por A y K antes de dar una pista."
+        },
+        {
+          "time": "24–31 min",
+          "minutes": 7,
+          "title": "Simulación y lectura",
+          "students": "Simulan, leen los valores y explican por qué aparecen cerca de 21 mA.",
+          "teacher": "Pide que señalen en pantalla los 9 V, los 330 Ω y los mA."
+        },
+        {
+          "time": "31–37 min",
+          "minutes": 6,
+          "title": "Desafío",
+          "students": "Comparan 330 Ω y 1 kΩ y registran corriente y brillo.",
+          "teacher": "Ayuda a comparar datos sin adelantar la conclusión."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Responden el ticket de salida y leen la moraleja.",
+          "teacher": "Recupera una explicación correcta y una confusión útil del grupo."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        3
+      ],
+      "teacherPrep": [
+        "Abrir el ejercicio y comprobar que la simulación funciona en los dispositivos del aula.",
+        "Decidir si el trabajo será individual o en parejas. En parejas, alternar quién arma y quién registra.",
+        "Tener visible la fórmula 7 V ÷ resistencia, pero no el circuito ya resuelto.",
+        "Si habrá demostración física, revisar batería, cables y resistencias antes de la clase."
+      ],
+      "guidingQuestions": [
+        "¿Cómo hacemos para que un LED reciba la energía justa?",
+        "¿Por dónde sale la corriente de la batería y por dónde vuelve?",
+        "¿Qué letra del LED debe mirar hacia el positivo?",
+        "¿Qué número del panel cambió cuando cambiaste la resistencia?",
+        "¿Qué dato usarías para demostrar que el LED está más protegido?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "El LED está invertido.",
+          "intervention": "Pide que sigan el recorrido desde el positivo y nombren A y K en voz alta."
+        },
+        {
+          "problem": "Queda un terminal sin cable.",
+          "intervention": "Pide que recorran el circuito con el dedo hasta volver a la batería."
+        },
+        {
+          "problem": "Confunden voltaje con corriente.",
+          "intervention": "Vuelve a la comparación: voltaje es empuje; corriente es lo que circula."
+        },
+        {
+          "problem": "Cambian la resistencia pero no miran los datos.",
+          "intervention": "Pide una captura o una anotación antes de realizar el segundo cambio."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Evidencias: circuito cerrado con el LED bien orientado, dos mediciones con resistencias distintas y explicación de la función protectora de la resistencia",
+        "Circuito correctamente cerrado y LED orientado.",
+        "Dos mediciones con resistencias diferentes.",
+        "Respuesta que relaciona mayor resistencia con menor corriente y brillo.",
+        "Explicación oral o escrita sobre la función protectora de la resistencia."
+      ],
+      "differentiation": [
+        "Apoyo: entregar el orden de conexión con flechas y los símbolos A y K destacados.",
+        "Trabajo en parejas: una persona conecta y la otra verifica cada terminal.",
+        "Profundización: pedir que calculen la corriente esperada para 470 Ω antes de probarla."
+      ],
+      "extension": "Diseñar una recomendación: elegir entre 220 Ω, 330 Ω y 1 kΩ para una luz indicadora que no debe encandilar, y justificarla con datos.",
+      "exitTicket": [
+        "¿Para qué sirve la resistencia en este circuito?",
+        "¿Qué pasó con la corriente cuando aumentaste la resistencia?",
+        "Escribe una regla que usarías la próxima vez que conectes un LED."
+      ],
+      "worksheet": {
+        "prediction": "Creo que con 1 kΩ el LED va a brillar __________ porque __________.",
+        "tableHeaders": [
+          "Resistencia",
+          "Corriente medida",
+          "Brillo observado"
+        ],
+        "tableRows": [
+          [
+            "330 Ω",
+            "",
+            ""
+          ],
+          [
+            "1 kΩ",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Cuando la resistencia aumenta, la corriente __________ y el LED __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Bases del circuito",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Voltaje, corriente y resistencia",
+        "Circuito cerrado",
+        "Polaridad del LED",
+        "Resistencia limitadora y cálculo de corriente"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Medición e interpretación de datos",
+        "Pensamiento científico"
+      ],
+      "studentActivity": "Arman y simulan un circuito de batería, resistencia y LED; comparan 330 Ω y 1 kΩ y registran corriente y brillo."
+    },
+    {
+      "exerciseId": "control-interruptor",
+      "classNumber": 2,
+      "classTitle": "Controla una luz con un interruptor",
+      "drivingQuestion": "¿Cómo encendemos y apagamos una luz sin sacar ningún cable?",
+      "whyThisProject": "Los sistemas eléctricos necesitan una forma simple de control. Un interruptor permite cambiar el estado de todo el circuito con una sola acción.",
+      "finalProduct": "Un circuito con batería, interruptor, resistencia y LED que muestra 0 mA abierto y cerca de 21 mA cerrado.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar los estados abierto y cerrado.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "1 interruptor simple.",
+        "1 LED rojo, 1 resistencia de 330 Ω y 1 batería de 9 V.",
+        "Cables y conector para la batería."
+      ],
+      "safetyNote": "En una demostración física, cortar la alimentación antes de cambiar conexiones y mantener la resistencia en serie con el LED.",
+      "learningGoals": [
+        "Incorporar un interruptor para abrir y cerrar el circuito",
+        "Reconocer la diferencia entre circuito abierto y cerrado a partir de las mediciones"
+      ],
+      "theory": [
+        {
+          "title": "Abierto significa camino cortado",
+          "explanation": "Cuando el interruptor está abierto, una parte del recorrido no se toca con la otra. La corriente no puede completar la vuelta.",
+          "example": "Interruptor abierto: 0 mA y LED apagado."
+        },
+        {
+          "title": "Cerrado significa camino completo",
+          "explanation": "Cuando los contactos se unen, la corriente puede recorrer todos los componentes y volver a la batería.",
+          "example": "Interruptor cerrado con 330 Ω: cerca de 21 mA y LED encendido."
+        },
+        {
+          "title": "La batería no desaparece",
+          "explanation": "Abrir el interruptor no cambia los 9 V escritos en la batería. Lo que cambia es la posibilidad de que circule corriente.",
+          "example": "Puede haber voltaje disponible y, al mismo tiempo, una corriente de 0 mA."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Interruptor",
+          "meaning": "Componente que abre o cierra el camino de la corriente."
+        },
+        {
+          "term": "Circuito abierto",
+          "meaning": "Recorrido cortado: no circula corriente."
+        },
+        {
+          "term": "Circuito cerrado",
+          "meaning": "Recorrido completo: puede circular corriente."
+        },
+        {
+          "term": "Estado",
+          "meaning": "Condición del sistema en un momento, por ejemplo encendido o apagado."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Inicio y recuperación",
+          "students": "Recuerdan qué necesita el LED y predicen qué marcará el panel con el interruptor abierto.",
+          "teacher": "Conecta la clase con el proyecto anterior y muestra un interruptor cotidiano."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Teoría breve",
+          "students": "Representan con las manos un camino abierto y uno cerrado.",
+          "teacher": "Diferencia con claridad voltaje disponible y corriente que circula."
+        },
+        {
+          "time": "11–23 min",
+          "minutes": 12,
+          "title": "Construcción",
+          "students": "Agregan cuatro componentes y realizan cuatro cables.",
+          "teacher": "Pide que expliquen dónde conviene ubicar el interruptor y por qué el LED mantiene su sentido."
+        },
+        {
+          "time": "23–29 min",
+          "minutes": 6,
+          "title": "Primera medición",
+          "students": "Simulan con el interruptor abierto y registran 0 mA.",
+          "teacher": "Pregunta qué permanece igual aunque no circule corriente."
+        },
+        {
+          "time": "29–37 min",
+          "minutes": 8,
+          "title": "Comparación",
+          "students": "Cierran, abren y vuelven a cerrar el interruptor; comparan los datos.",
+          "teacher": "Solicita una explicación con las palabras camino y corriente."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Responden el ticket de salida y leen la moraleja.",
+          "teacher": "Conecta el aprendizaje con una lámpara, una alarma o una puerta."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        5,
+        3,
+        5,
+        3,
+        2,
+        2
+      ],
+      "teacherPrep": [
+        "Verificar que el proyecto 1 esté disponible como referencia, aunque no es obligatorio haberlo completado.",
+        "Preparar dos dibujos simples: un camino cortado y un camino completo.",
+        "Definir parejas con roles: operador/a del circuito y observador/a de datos.",
+        "Si habrá demostración, comprobar el interruptor antes de la clase."
+      ],
+      "guidingQuestions": [
+        "¿Cómo encendemos y apagamos una luz sin sacar ningún cable?",
+        "¿Qué parte del recorrido cambia cuando tocas la palanca?",
+        "¿Qué valor permanece igual cuando el interruptor está abierto?",
+        "¿Puede haber voltaje aunque la corriente sea 0 mA?",
+        "¿Qué evidencia muestra que el interruptor controla el circuito?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Creen que el interruptor consume la corriente.",
+          "intervention": "Pide que identifiquen si agrega una carga o solamente separa y une contactos."
+        },
+        {
+          "problem": "Inician la comparación con el interruptor cerrado.",
+          "intervention": "Volver a abierto, registrar 0 mA y recién después cerrar."
+        },
+        {
+          "problem": "Dicen que la batería se apaga.",
+          "intervention": "Señalar los 9 V de la fuente y comparar ese dato con los mA."
+        },
+        {
+          "problem": "El LED no enciende al cerrar.",
+          "intervention": "Revisar primero A–K y luego seguir los cuatro cables en orden."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Circuito con los cuatro componentes correctamente conectados.",
+        "Registro de los dos estados del interruptor.",
+        "Explicación que distingue voltaje de corriente.",
+        "Uso de causa y efecto: al abrir se corta el camino, por eso la corriente es 0 mA."
+      ],
+      "differentiation": [
+        "Apoyo: usar tarjetas con las palabras abierto, cerrado, 0 mA y 21 mA para formar pares.",
+        "Trabajo corporal: representar el circuito con estudiantes tomados de las manos y cortar el recorrido.",
+        "Profundización: ubicar un segundo interruptor en serie y predecir qué combinaciones encienden el LED."
+      ],
+      "extension": "Diseñar una señal de seguridad que quede encendida solamente cuando una puerta esté cerrada y explicar qué estado tendría el interruptor.",
+      "exitTicket": [
+        "¿Qué cambia dentro del circuito cuando abres el interruptor?",
+        "¿Por qué el panel marca 0 mA aunque la batería siga teniendo 9 V?",
+        "Nombra un objeto cotidiano que use el mismo principio."
+      ],
+      "worksheet": {
+        "prediction": "Con el interruptor abierto espero medir __________ mA porque __________.",
+        "tableHeaders": [
+          "Estado",
+          "Corriente medida",
+          "Estado del LED"
+        ],
+        "tableRows": [
+          [
+            "Abierto",
+            "",
+            ""
+          ],
+          [
+            "Cerrado",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El interruptor controla __________. La batería mantiene __________ V."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Bases del circuito",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Interruptor",
+        "Circuito abierto y cerrado",
+        "Control de una carga"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Pensamiento científico"
+      ],
+      "studentActivity": "Agregan un interruptor, predicen la corriente en sus dos posiciones y simulan por qué cae a cero al abrir el recorrido."
+    },
+    {
+      "exerciseId": "sensor-luz",
+      "classNumber": 3,
+      "classTitle": "Haz un circuito sensible a la luz",
+      "drivingQuestion": "¿Cómo puede un circuito notar un cambio en el ambiente?",
+      "whyThisProject": "Los sensores conectan un sistema con el mundo real. Un sensor de luz permite medir el ambiente y es el primer paso para crear luces automáticas, alarmas o dispositivos que reaccionan.",
+      "finalProduct": "Un circuito con sensor de luz que permite comparar cómo cambian la resistencia, la corriente y el brillo entre sombra y luz intensa.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar al menos dos niveles de luz.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "1 fotoresistor o LDR.",
+        "1 LED, 1 resistencia de 330 Ω y 1 batería de 9 V.",
+        "Linterna o luz del celular para iluminar el sensor."
+      ],
+      "safetyNote": "La demostración física simplificada sirve para observar cambios, pero una luz automática real necesita componentes de control adicionales.",
+      "learningGoals": [
+        "Incorporar una fotorresistencia y reconocer que su resistencia cambia según la luz",
+        "Relacionar la luz ambiente con la corriente y el brillo del LED"
+      ],
+      "theory": [
+        {
+          "title": "Un sensor transforma un cambio",
+          "explanation": "El LDR recibe luz y responde cambiando su resistencia. No piensa ni decide: produce un valor que el circuito puede usar.",
+          "example": "Más luz sobre el LDR produce una resistencia menor."
+        },
+        {
+          "title": "Las resistencias se suman",
+          "explanation": "En este recorrido, la resistencia fija y el LDR están una después de la otra. La corriente encuentra las dos.",
+          "example": "Si el LDR vale 500 Ω: 330 Ω + 500 Ω = 830 Ω en total."
+        },
+        {
+          "title": "Una cadena de cambios",
+          "explanation": "Cuando aumenta la luz, baja la resistencia del LDR. Al bajar la resistencia total, aumenta la corriente y cambia el brillo.",
+          "example": "Luz ↑ → resistencia del LDR ↓ → corriente ↑ → brillo ↑."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Sensor",
+          "meaning": "Componente que convierte un cambio del ambiente en un valor que podemos medir."
+        },
+        {
+          "term": "LDR",
+          "meaning": "Resistencia que cambia según la cantidad de luz."
+        },
+        {
+          "term": "Variable",
+          "meaning": "Dato que puede cambiar, como la luz, la resistencia o la corriente."
+        },
+        {
+          "term": "Relación",
+          "meaning": "Forma en la que el cambio de un dato afecta a otro."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Inicio y situación",
+          "students": "Nombran objetos que reaccionan a la luz y hacen una predicción.",
+          "teacher": "Presenta el caso de una luz automática y pregunta qué debería medir primero."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Teoría breve",
+          "students": "Leen la cadena de cambios y suman dos resistencias sencillas.",
+          "teacher": "Diferencia sensor de decisión automática y modela un ejemplo numérico."
+        },
+        {
+          "time": "12–24 min",
+          "minutes": 12,
+          "title": "Construcción",
+          "students": "Agregan batería, LDR, resistencia y LED; realizan los cuatro cables.",
+          "teacher": "Verifica el orden del recorrido y la orientación del LED."
+        },
+        {
+          "time": "24–30 min",
+          "minutes": 6,
+          "title": "Primera observación",
+          "students": "Simulan y localizan resistencia del LDR, resistencia total y corriente.",
+          "teacher": "Pide que nombren cada número antes de interpretarlo."
+        },
+        {
+          "time": "30–37 min",
+          "minutes": 7,
+          "title": "Experimento",
+          "students": "Miden cerca de 20% y 80% de luz y comparan los datos.",
+          "teacher": "Insiste en cambiar una sola variable: el nivel de luz."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Completan la cadena causal y el ticket de salida.",
+          "teacher": "Aclara qué faltaría para que el circuito decidiera encenderse solo."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        5,
+        3,
+        5,
+        3,
+        3,
+        2
+      ],
+      "teacherPrep": [
+        "Abrir el control de luz de la simulación y probar que modifica los valores del LDR.",
+        "Preparar un ejemplo visible con 330 Ω + 500 Ω = 830 Ω.",
+        "Elegir dos niveles comunes para toda la clase, por ejemplo 20% y 80%.",
+        "Si habrá demostración, disponer de una linterna y comprobar el LDR previamente."
+      ],
+      "guidingQuestions": [
+        "¿Cómo puede un circuito notar un cambio en el ambiente?",
+        "¿Qué dato cambia directamente cuando mueves el control de luz?",
+        "¿Qué pasa con la resistencia del LDR cuando hay más luz?",
+        "¿Por qué sumamos 330 Ω y la resistencia del sensor?",
+        "¿El sensor decide encender el LED o solamente entrega un valor?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Esperan que el sensor encienda y apague completamente.",
+          "intervention": "Aclarar que este circuito muestra un cambio gradual de brillo, no una decisión automática."
+        },
+        {
+          "problem": "Invierten la relación entre luz y resistencia.",
+          "intervention": "Volver a la cadena de flechas y leerla de izquierda a derecha."
+        },
+        {
+          "problem": "Olvidan sumar la resistencia fija.",
+          "intervention": "Seguir el recorrido y anotar cada resistencia que encuentra la corriente."
+        },
+        {
+          "problem": "Comparan niveles de luz muy cercanos.",
+          "intervention": "Acordar 20% y 80% para que la diferencia sea visible."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Circuito sensor correctamente conectado.",
+        "Dos mediciones con una diferencia amplia de luz.",
+        "Cálculo correcto de resistencia total.",
+        "Explicación de la cadena entre luz, resistencia y corriente."
+      ],
+      "differentiation": [
+        "Apoyo: entregar la cadena con un espacio para completar cada flecha: ↑ o ↓.",
+        "Trabajo en parejas: una persona mueve la luz y la otra registra los tres datos.",
+        "Profundización: registrar tres niveles y dibujar un gráfico simple de luz y corriente."
+      ],
+      "extension": "Proponer una luz nocturna automática: decidir qué debería pasar cuando baja la luz y explicar qué componente de control faltaría agregar.",
+      "exitTicket": [
+        "Completa: cuando aumenta la luz, la resistencia del LDR __________.",
+        "¿Qué pasó con la corriente entre 20% y 80% de luz?",
+        "¿Cuál es la diferencia entre medir la luz y decidir encender una lámpara?"
+      ],
+      "worksheet": {
+        "prediction": "Cuando aumente la luz, creo que la resistencia __________ y la corriente __________.",
+        "tableHeaders": [
+          "Nivel de luz",
+          "R del LDR",
+          "Corriente"
+        ],
+        "tableRows": [
+          [
+            "20%",
+            "",
+            ""
+          ],
+          [
+            "50%",
+            "",
+            ""
+          ],
+          [
+            "80%",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Más luz produjo __________ resistencia y __________ corriente."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Bases del circuito",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Fotorresistencia (LDR)",
+        "Resistencia variable",
+        "Sensores"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Medición e interpretación de datos"
+      ],
+      "studentActivity": "Incorporan una LDR, varían la iluminación y registran resistencia y corriente para relacionar luz, resistencia y brillo del LED."
+    },
+    {
+      "exerciseId": "corriente-objetivo",
+      "classNumber": 4,
+      "classTitle": "Diseña una luz de lectura suave",
+      "drivingQuestion": "¿Cómo elegimos un componente para lograr un resultado específico?",
+      "whyThisProject": "Hasta ahora los valores estaban indicados. En este proyecto el estudiante recibe un objetivo —una corriente entre 10 mA y 18 mA— y debe elegir la resistencia. Es el paso de seguir instrucciones a tomar una decisión de diseño.",
+      "finalProduct": "Una luz con LED cuya corriente queda entre 10 mA y 18 mA, acompañada por un cálculo y una justificación basada en la medición.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital para calcular y comparar valores.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "1 LED rojo y 1 batería de 9 V con conector.",
+        "Resistencias de 220 Ω, 330 Ω, 470 Ω y 1 kΩ.",
+        "Multímetro para mostrar una medición real de corriente."
+      ],
+      "safetyNote": "Para la demostración física, realizar los cambios con la batería desconectada y no probar el LED sin resistencia.",
+      "learningGoals": [
+        "Elegir una resistencia para lograr un brillo adecuado para un uso concreto",
+        "Justificar una decisión de diseño con cálculos y mediciones"
+      ],
+      "theory": [
+        {
+          "title": "Empezar por el objetivo",
+          "explanation": "Diseñar no es probar al azar. Primero definimos el resultado: en esta misión buscamos una corriente cercana a 15 mA.",
+          "example": "Rango aceptado: desde 10 mA hasta 18 mA."
+        },
+        {
+          "title": "Despejar la resistencia",
+          "explanation": "La ley de Ohm también puede usarse para buscar R. Dividimos el voltaje disponible por la corriente que queremos.",
+          "example": "R = 7 V ÷ 0,015 A ≈ 467 Ω."
+        },
+        {
+          "title": "Elegir un valor real",
+          "explanation": "No todas las resistencias existen con cualquier número. Elegimos el valor comercial más cercano y lo comprobamos.",
+          "example": "El valor disponible más cercano a 467 Ω es 470 Ω."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Valor objetivo",
+          "meaning": "Resultado que queremos alcanzar antes de construir."
+        },
+        {
+          "term": "Despejar",
+          "meaning": "Reordenar una fórmula para encontrar el dato que falta."
+        },
+        {
+          "term": "Valor comercial",
+          "meaning": "Medida de componente que se fabrica y se consigue en la práctica."
+        },
+        {
+          "term": "Rango",
+          "meaning": "Intervalo entre un valor mínimo y uno máximo aceptables."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar la necesidad",
+          "students": "Comparan una luz intensa con una luz suave y conocen el rango objetivo.",
+          "teacher": "Pregunta si el valor más brillante siempre es el mejor para cualquier uso."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Cálculo guiado",
+          "students": "Despejan R y obtienen aproximadamente 467 Ω.",
+          "teacher": "Modela las unidades y conecta el resultado con el valor comercial de 470 Ω."
+        },
+        {
+          "time": "12–24 min",
+          "minutes": 12,
+          "title": "Construcción",
+          "students": "Arman el circuito base y realizan la primera medición con 330 Ω.",
+          "teacher": "Verifica conexiones y pide anotar el dato antes de cambiar valores."
+        },
+        {
+          "time": "24–30 min",
+          "minutes": 6,
+          "title": "Ajuste al objetivo",
+          "students": "Prueban resistencias hasta lograr entre 10 mA y 18 mA.",
+          "teacher": "Pregunta qué cambio aumenta o reduce la corriente sin nombrar la respuesta."
+        },
+        {
+          "time": "30–37 min",
+          "minutes": 7,
+          "title": "Justificación",
+          "students": "Relacionan el cálculo de 467 Ω, la elección de 470 Ω y la medición cercana a 15 mA.",
+          "teacher": "Exige una explicación que incluya al menos un número."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Completan el ticket de salida y leen la moraleja.",
+          "teacher": "Destaca la secuencia objetivo, cálculo, prueba y decisión."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        4,
+        3,
+        3,
+        6,
+        4,
+        4
+      ],
+      "teacherPrep": [
+        "Dejar visible la conversión 15 mA = 0,015 A.",
+        "Comprobar que el selector ofrece 220 Ω, 330 Ω, 470 Ω y 1 kΩ.",
+        "Preparar una recta numérica sencilla para ubicar el rango de 10 a 18 mA.",
+        "Si se usa multímetro, preparar previamente la conexión en serie para medir corriente."
+      ],
+      "guidingQuestions": [
+        "¿Cómo elegimos un componente para lograr un resultado específico?",
+        "¿Qué dato conocemos y cuál necesitamos encontrar?",
+        "¿Por qué usamos 7 V en el cálculo y no los 9 V completos?",
+        "¿Qué valor disponible queda más cerca de 467 Ω?",
+        "¿Qué número del panel demuestra que cumpliste la misión?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Usan 15 en lugar de 0,015 A.",
+          "intervention": "Mostrar que 1000 mA equivalen a 1 A y realizar juntos la conversión."
+        },
+        {
+          "problem": "Eligen 220 Ω porque el LED brilla más.",
+          "intervention": "Volver al criterio de la misión: el objetivo no es brillo máximo, sino el rango pedido."
+        },
+        {
+          "problem": "Calculan 467 Ω y creen que no hay solución.",
+          "intervention": "Explicar que se selecciona un valor comercial cercano y luego se mide."
+        },
+        {
+          "problem": "Cambian valores sin registrar.",
+          "intervention": "Pedir una anotación o captura antes de habilitar la siguiente prueba."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Cálculo que aproxima una resistencia de 467 Ω.",
+        "Elección y prueba de 470 Ω.",
+        "Corriente medida dentro del rango de 10 a 18 mA.",
+        "Justificación que conecta objetivo, resistencia y corriente."
+      ],
+      "differentiation": [
+        "Apoyo: entregar la fórmula con casilleros para reemplazar 7 V y 0,015 A.",
+        "Representación visual: ubicar las cuatro resistencias de menor a mayor y anticipar la corriente.",
+        "Profundización: proponer un nuevo objetivo de 7 mA y pedir qué valor elegirían."
+      ],
+      "extension": "Comparar 470 Ω y 1 kΩ para elegir una luz nocturna que consuma menos energía. La respuesta debe incluir corriente y brillo.",
+      "exitTicket": [
+        "¿Qué resistencia elegiste y qué corriente obtuviste?",
+        "¿Por qué el cálculo dio 467 Ω pero usamos 470 Ω?",
+        "Ordena estos pasos: medir, definir el objetivo, elegir, calcular."
+      ],
+      "worksheet": {
+        "prediction": "Para lograr cerca de 15 mA elegiría __________ Ω porque __________.",
+        "tableHeaders": [
+          "Resistencia",
+          "Corriente",
+          "¿Está entre 10 y 18 mA?"
+        ],
+        "tableRows": [
+          [
+            "330 Ω",
+            "",
+            ""
+          ],
+          [
+            "470 Ω",
+            "",
+            ""
+          ],
+          [
+            "1 kΩ",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Elige __________ Ω. El cálculo indicaba __________ Ω y mide __________ mA."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Bases del circuito",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Cálculo de corriente con la ley de Ohm",
+        "Criterios de diseño: brillo, consumo y seguridad"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Medición e interpretación de datos",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Calculan y prueban distintas resistencias para una luz de lectura y recomiendan una opción con mediciones que respalden el brillo elegido."
+    },
+    {
+      "exerciseId": "dos-leds-serie",
+      "classNumber": 5,
+      "classTitle": "Enciende dos LED en serie",
+      "drivingQuestion": "¿Qué cambia cuando agregamos otro componente al mismo recorrido?",
+      "whyThisProject": "El proyecto incorpora un segundo receptor de energía. Obliga a dejar de pensar cada pieza por separado y a analizar cómo cambia el circuito completo cuando varios componentes comparten un único camino.",
+      "finalProduct": "Un circuito en serie con una batería, una resistencia y dos LED orientados correctamente, con mediciones para 330 Ω y 1 kΩ.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital para dibujar el recorrido y registrar dos mediciones.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "2 LED rojos del mismo tipo.",
+        "1 resistencia de 330 Ω y 1 resistencia de 1 kΩ.",
+        "1 batería de 9 V con conector y cables."
+      ],
+      "safetyNote": "Los dos LED deben conservar la misma orientación y trabajar siempre con una resistencia en serie.",
+      "learningGoals": [
+        "Conectar dos LED en serie y reconocer que comparten la misma corriente",
+        "Analizar cómo se reparte el voltaje entre los componentes"
+      ],
+      "theory": [
+        {
+          "title": "Un solo camino",
+          "explanation": "En serie no hay desvíos. La corriente que atraviesa el primer LED también atraviesa el segundo.",
+          "example": "Los dos LED comparten aproximadamente 15 mA con 330 Ω."
+        },
+        {
+          "title": "Los voltajes se reparten",
+          "explanation": "Cada LED usa cerca de 2 V. Dos LED usan aproximadamente 4 V de los 9 V disponibles.",
+          "example": "Sobre la resistencia quedan cerca de 5 V."
+        },
+        {
+          "title": "Volvemos a calcular",
+          "explanation": "La resistencia sigue siendo 330 Ω, pero ahora recibe menos voltaje. Por eso la corriente es menor que con un solo LED.",
+          "example": "5 V ÷ 330 Ω ≈ 0,015 A = 15 mA."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Serie",
+          "meaning": "Conexión en la que todos los componentes están sobre un único recorrido."
+        },
+        {
+          "term": "Caída de voltaje",
+          "meaning": "Parte del voltaje que usa un componente al funcionar."
+        },
+        {
+          "term": "Corriente común",
+          "meaning": "La misma corriente que pasa por todos los elementos de un circuito en serie."
+        },
+        {
+          "term": "Sistema",
+          "meaning": "Conjunto de partes que se afectan entre sí."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Recuperar y predecir",
+          "students": "Recuerdan la corriente del proyecto 1 y predicen qué pasará al agregar otro LED.",
+          "teacher": "Dibuja un único recorrido con dos puntos de luz."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Teoría y cálculo",
+          "students": "Suman 2 V + 2 V y calculan 5 V ÷ 330 Ω.",
+          "teacher": "Separa la idea de corriente común de la suma de caídas de voltaje."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construcción",
+          "students": "Agregan cuatro componentes y conectan ambos LED de A hacia K.",
+          "teacher": "Supervisa especialmente el cable entre K del primero y A del segundo."
+        },
+        {
+          "time": "25–30 min",
+          "minutes": 5,
+          "title": "Medición",
+          "students": "Simulan y comparan los 15 mA aproximados con los 21 mA del primer proyecto.",
+          "teacher": "Pide explicar por qué la misma batería produce otro valor."
+        },
+        {
+          "time": "30–37 min",
+          "minutes": 7,
+          "title": "Cambio y conclusión",
+          "students": "Prueban 1 kΩ, regresan a 330 Ω y responden sobre el circuito en serie.",
+          "teacher": "Recupera la relación entre resistencia y corriente sin perder de vista los dos LED."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Completan el ticket y la moraleja.",
+          "teacher": "Sintetiza: una modificación en una parte cambia el resultado del sistema."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        5,
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "teacherPrep": [
+        "Tener disponibles los datos del proyecto 1: cerca de 21 mA con un LED y 330 Ω.",
+        "Preparar un esquema grande con positivo → R → LED 1 → LED 2 → negativo.",
+        "Recordar que el simulador aproxima cada caída de LED a 2 V.",
+        "Si habrá demostración, verificar que ambos LED sean del mismo color y tipo."
+      ],
+      "guidingQuestions": [
+        "¿Qué cambia cuando agregamos otro componente al mismo recorrido?",
+        "¿Cuántos caminos posibles tiene la corriente?",
+        "¿Qué terminal del primer LED se conecta con cuál del segundo?",
+        "¿Cuántos voltios usan aproximadamente los dos LED juntos?",
+        "¿Por qué bajó la corriente si no cambiamos la batería ni la resistencia?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Conectan K con K o A con A entre los LED.",
+          "intervention": "Recorrer desde el positivo y repetir en voz alta: entra por A, sale por K."
+        },
+        {
+          "problem": "Esperan el doble de corriente por tener dos LED.",
+          "intervention": "Recordar que hay un solo camino y que los LED usan más voltaje en conjunto."
+        },
+        {
+          "problem": "Restan solamente 2 V en el cálculo.",
+          "intervention": "Pedir que cuenten cuántos LED atraviesa la corriente antes de llegar al negativo."
+        },
+        {
+          "problem": "Confunden serie con cercanía visual.",
+          "intervention": "Aclarar que serie describe el recorrido de los cables, no la posición en la mesa."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Dos LED incluidos en el recorrido y orientados correctamente.",
+        "Cálculo (9 V − 4 V) ÷ 330 Ω.",
+        "Medición cercana a 15 mA con 330 Ω.",
+        "Explicación de que la misma corriente atraviesa ambos LED."
+      ],
+      "differentiation": [
+        "Apoyo: entregar una tira con A → K dos veces para ubicar entre los LED.",
+        "Representación corporal: formar una fila y pasar el mismo objeto por cada estudiante.",
+        "Profundización: preguntar cuántos LED rojos podrían agregarse antes de usar los 9 V completos."
+      ],
+      "extension": "Predecir qué ocurriría con tres LED rojos en serie y calcular cuánto voltaje quedaría sobre la resistencia.",
+      "exitTicket": [
+        "¿Qué magnitud es igual en los dos LED?",
+        "¿Cuánto voltaje usan aproximadamente los dos LED juntos?",
+        "¿Por qué la corriente fue menor que con un solo LED?"
+      ],
+      "worksheet": {
+        "prediction": "Al agregar el segundo LED, creo que la corriente __________ porque __________.",
+        "tableHeaders": [
+          "Configuración",
+          "Voltaje sobre R",
+          "Corriente"
+        ],
+        "tableRows": [
+          [
+            "1 LED + 330 Ω",
+            "7 V",
+            "≈ 21 mA"
+          ],
+          [
+            "2 LED + 330 Ω",
+            "",
+            ""
+          ],
+          [
+            "2 LED + 1 kΩ",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "En serie, los dos LED comparten __________ y sus caídas de voltaje se __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Bases del circuito",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Conexión en serie",
+        "Corriente en un circuito en serie",
+        "Caída de tensión en cada LED"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Pensamiento científico"
+      ],
+      "studentActivity": "Conectan dos LED en serie, comparan corriente y brillo con un solo LED y explican el efecto de desconectar uno."
+    },
+    {
+      "exerciseId": "sistema-luz-seguro",
+      "classNumber": 6,
+      "classTitle": "Construye una luz con sensor y control",
+      "drivingQuestion": "¿Cómo coordinamos cinco componentes para que cumplan funciones diferentes?",
+      "whyThisProject": "Esta clase integra todo lo aprendido: alimentación, protección, sentido, control y medición del ambiente. El desafío ya no consiste en entender una sola relación, sino en explicar un sistema completo.",
+      "finalProduct": "Un circuito con batería, interruptor, LDR, resistencia y LED que permite comparar dos estados del interruptor y dos niveles de luz.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por cada estudiante o pareja.",
+        "Cuaderno o espacio digital dividido en cuatro condiciones de prueba.",
+        "Lápiz, calculadora simple y dos colores para marcar control y sensor."
+      ],
+      "optionalDemoMaterials": [
+        "1 batería de 9 V, 1 interruptor, 1 LDR y 1 LED.",
+        "1 resistencia de 330 Ω, cables y conector.",
+        "Linterna o luz del celular."
+      ],
+      "safetyNote": "Este montaje permite observar cambios, pero no es todavía una luz automática: para tomar decisiones sin una persona hace falta una etapa de control adicional.",
+      "learningGoals": [
+        "Integrar un sensor de luz y un interruptor en un mismo circuito",
+        "Explicar qué parte del circuito detecta y cuál controla"
+      ],
+      "theory": [
+        {
+          "title": "Cinco funciones",
+          "explanation": "La batería alimenta, el interruptor habilita, el LDR mide, la resistencia protege y el LED muestra.",
+          "example": "Cada componente responde una pregunta diferente dentro del sistema."
+        },
+        {
+          "title": "Dos condiciones",
+          "explanation": "Para que circule corriente, el interruptor debe estar cerrado. Dentro de ese estado, la luz modifica la resistencia del LDR.",
+          "example": "Interruptor abierto: 0 mA, sin importar cuánta luz recibe el sensor."
+        },
+        {
+          "title": "Medir no es decidir",
+          "explanation": "El LDR cambia un valor según la luz, pero no toma una decisión. Un producto automático necesita además una etapa de control.",
+          "example": "Una lámpara automática compara la medición con un límite y decide encender o apagar."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Sistema",
+          "meaning": "Conjunto de componentes que cumplen funciones relacionadas."
+        },
+        {
+          "term": "Condición",
+          "meaning": "Estado que debe cumplirse para que ocurra algo."
+        },
+        {
+          "term": "Variable de control",
+          "meaning": "Dato que mantenemos o cambiamos de forma intencional durante una prueba."
+        },
+        {
+          "term": "Automático",
+          "meaning": "Sistema que toma una decisión sin que una persona accione cada cambio."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar el sistema",
+          "students": "Asignan una función a cada uno de los cinco componentes y predicen la condición de mayor corriente.",
+          "teacher": "Presenta el caso de una luz de inspección con habilitación de seguridad."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Teoría integrada",
+          "students": "Construyen la cadena de condiciones y diferencian medir de decidir.",
+          "teacher": "Usa dos preguntas: ¿está habilitado? y ¿cuánta luz hay?"
+        },
+        {
+          "time": "11–24 min",
+          "minutes": 13,
+          "title": "Construcción",
+          "students": "Agregan y conectan los cinco componentes.",
+          "teacher": "Pide anticipar el siguiente componente antes de cada cable."
+        },
+        {
+          "time": "24–29 min",
+          "minutes": 5,
+          "title": "Prueba del interruptor",
+          "students": "Comparan abierto y cerrado manteniendo el nivel de luz.",
+          "teacher": "Insiste en cambiar una sola condición y registrar los datos."
+        },
+        {
+          "time": "29–37 min",
+          "minutes": 8,
+          "title": "Prueba del sensor",
+          "students": "Dejan cerrado el interruptor y comparan 20% y 80% de luz.",
+          "teacher": "Pide explicar la cadena completa usando resistencia y corriente."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre del sistema",
+          "students": "Nombran las cinco funciones y completan el ticket.",
+          "teacher": "Señala qué parte faltaría para lograr automatización real."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "teacherPrep": [
+        "Comprobar que los cinco componentes aparecen en la bandeja.",
+        "Preparar una tabla de cuatro casos: abierto/cerrado y poca/mucha luz.",
+        "Definir roles de pareja: construcción, control de variables y registro; rotarlos a mitad de clase.",
+        "Tener un ejemplo cotidiano de sistema automático para el cierre."
+      ],
+      "guidingQuestions": [
+        "¿Cómo coordinamos cinco componentes para que cumplan funciones diferentes?",
+        "¿Qué componente hace posible o imposible que circule corriente?",
+        "¿Qué componente cambia su valor con el ambiente?",
+        "¿Qué debemos mantener igual para comparar dos niveles de luz?",
+        "¿Qué parte todavía no puede hacer este circuito por sí solo?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian interruptor y luz al mismo tiempo.",
+          "intervention": "Volver a la tabla y cambiar una sola variable por prueba."
+        },
+        {
+          "problem": "Confunden la resistencia fija con el LDR.",
+          "intervention": "Asignar verbos: la fija protege; el LDR mide la luz cambiando su resistencia."
+        },
+        {
+          "problem": "Esperan corriente con el interruptor abierto y mucha luz.",
+          "intervention": "Recordar que la primera condición es tener un camino completo."
+        },
+        {
+          "problem": "Llaman automático al circuito construido.",
+          "intervention": "Preguntar qué componente está tomando la decisión de encender sin ayuda humana."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Los cinco componentes forman un recorrido válido.",
+        "Registro de interruptor abierto y cerrado.",
+        "Registro de dos niveles de luz con el interruptor cerrado.",
+        "Explicación que distingue las cinco funciones y reconoce la falta de control automático."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tarjetas de componente y función para formar pares antes de construir.",
+        "Organización: usar dos colores en el registro, uno para el interruptor y otro para la luz.",
+        "Profundización: diseñar en papel un diagrama de decisiones para una luz nocturna automática."
+      ],
+      "extension": "Escribir una regla de automatización con la forma “si… entonces…”, incluyendo un nivel de luz elegido y el estado deseado del LED.",
+      "exitTicket": [
+        "Escribe el trabajo de dos componentes diferentes.",
+        "¿Por qué la luz no produce corriente si el interruptor está abierto?",
+        "¿Qué necesitaría el sistema para decidir por sí solo?"
+      ],
+      "worksheet": {
+        "prediction": "La mayor corriente aparecerá cuando el interruptor esté __________ y haya __________ luz.",
+        "tableHeaders": [
+          "Interruptor",
+          "Luz",
+          "R del LDR",
+          "Corriente"
+        ],
+        "tableRows": [
+          [
+            "Abierto",
+            "20%",
+            "",
+            ""
+          ],
+          [
+            "Abierto",
+            "80%",
+            "",
+            ""
+          ],
+          [
+            "Cerrado",
+            "20%",
+            "",
+            ""
+          ],
+          [
+            "Cerrado",
+            "80%",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "El interruptor controla __________. El LDR cambia __________. Para automatizar faltaría __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Medición y control",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Integración de sensor e interruptor",
+        "Detección, control y salida en un circuito"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Integran sensor e interruptor en una luz, prueban condiciones de iluminación y control manual y explican la función de cada componente."
+    },
+    {
+      "exerciseId": "resistencias-en-equipo",
+      "classNumber": 7,
+      "classTitle": "Combina dos resistencias",
+      "drivingQuestion": "¿Cómo logramos una corriente segura cuando una sola resistencia no alcanza?",
+      "whyThisProject": "En un proyecto real no siempre tenemos el componente exacto. Aprender a combinar resistencias permite construir el valor necesario con las piezas disponibles y comprobar si el resultado cumple una condición concreta.",
+      "finalProduct": "Una luz con interruptor, dos resistencias de 470 Ω en serie y un LED, con una corriente medida entre 6 mA y 10 mA.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por estudiante o pareja.",
+        "Cuaderno o espacio digital para anotar cálculo, predicción y corriente medida.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "1 batería de 9 V y 1 interruptor.",
+        "1 LED, 2 resistencias de 470 Ω y cables.",
+        "1 multímetro para medir corriente, solamente si el docente conoce su conexión segura."
+      ],
+      "safetyNote": "En el montaje físico, abre el interruptor antes de cambiar conexiones. Para medir corriente, el multímetro debe ir en serie; nunca se conecta directamente entre los bornes de la batería.",
+      "learningGoals": [
+        "Calcular la resistencia equivalente de dos resistencias en serie y en paralelo",
+        "Comprobar con mediciones cómo cambia la corriente en cada caso"
+      ],
+      "theory": [
+        {
+          "title": "En serie se suman",
+          "explanation": "Si la corriente atraviesa una resistencia y después otra, encuentra las dos. Por eso la resistencia total es R1 + R2.",
+          "example": "470 Ω + 470 Ω = 940 Ω, un valor cercano a 1 kΩ."
+        },
+        {
+          "title": "Primero restamos el LED",
+          "explanation": "La batería entrega 9 V y el LED usa cerca de 2 V. Quedan aproximadamente 7 V sobre las resistencias.",
+          "example": "Corriente ≈ 7 V ÷ 940 Ω = 0,0074 A, es decir, 7,4 mA."
+        },
+        {
+          "title": "Una especificación es una meta medible",
+          "explanation": "No alcanza con que el LED encienda. El proyecto pide además que la corriente se mantenga entre 6 mA y 10 mA.",
+          "example": "7,4 mA está dentro del rango, por eso la solución cumple."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Serie",
+          "meaning": "Conexión en la que la corriente pasa por un componente y después por el siguiente."
+        },
+        {
+          "term": "Resistencia total",
+          "meaning": "Suma de todas las resistencias que están en el recorrido."
+        },
+        {
+          "term": "Rango",
+          "meaning": "Zona comprendida entre un valor mínimo y uno máximo."
+        },
+        {
+          "term": "Especificación",
+          "meaning": "Condición concreta que el diseño debe cumplir."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Presentar la meta",
+          "students": "Leen el rango de corriente y eligen una combinación posible.",
+          "teacher": "Explica que hoy no se busca solamente encender, sino cumplir una medida."
+        },
+        {
+          "time": "5–11 min",
+          "minutes": 6,
+          "title": "Teoría y cálculo",
+          "students": "Suman dos resistencias y estiman la corriente.",
+          "teacher": "Modela 470 + 470 y convierte amperios a miliamperios."
+        },
+        {
+          "time": "11–24 min",
+          "minutes": 13,
+          "title": "Construcción",
+          "students": "Agregan cinco componentes y cierran el recorrido.",
+          "teacher": "Pide verificar cada bloque antes de pasar al siguiente."
+        },
+        {
+          "time": "24–29 min",
+          "minutes": 5,
+          "title": "Primera medición",
+          "students": "Simulan abierto, cierran y comparan cálculo con medición.",
+          "teacher": "Señala resistencia total, voltaje disponible y corriente."
+        },
+        {
+          "time": "29–37 min",
+          "minutes": 8,
+          "title": "Ajuste y defensa",
+          "students": "Corrigen valores hasta entrar en el rango y justifican la combinación.",
+          "teacher": "Pregunta qué cambiarían si la corriente fuera demasiado alta."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Completan la conclusión y el ticket de salida.",
+          "teacher": "Recupera la idea de combinar piezas para cumplir una meta."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        5,
+        4
+      ],
+      "teacherPrep": [
+        "Comprobar que se puedan agregar dos resistencias y cambiar cada una a 470 Ω.",
+        "Escribir en el pizarrón: 7 V ÷ R total, sin resolver el resultado.",
+        "Preparar tres tarjetas: 440 Ω, 660 Ω y 940 Ω para comparar combinaciones.",
+        "Definir roles de pareja: constructor/a, calculista y verificador/a; si son dos, rotar el tercer rol."
+      ],
+      "guidingQuestions": [
+        "¿Cómo logramos una corriente segura cuando una sola resistencia no alcanza?",
+        "¿Qué valores debemos sumar y cuáles no?",
+        "¿Por qué usamos cerca de 7 V y no los 9 V completos en el cálculo?",
+        "¿Cómo sabes que 7,4 mA cumple la consigna?",
+        "Si la corriente fuera alta, ¿aumentarías o bajarías la resistencia total?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Dividen por una sola resistencia.",
+          "intervention": "Pide que sigan el recorrido y anoten cada freno que encuentra la corriente."
+        },
+        {
+          "problem": "Suman 470 + 470 como 840.",
+          "intervention": "Separar centenas y decenas: 400 + 400 y 70 + 70."
+        },
+        {
+          "problem": "Creen que cualquier corriente que enciende sirve.",
+          "intervention": "Volver al rango y pedir que marquen mínimo, máximo y medición."
+        },
+        {
+          "problem": "Una resistencia quedó con otro valor.",
+          "intervention": "Seleccionar cada componente y contrastarlo con la lista de requisitos."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Circuito válido con dos resistencias de 470 Ω.",
+        "Cálculo correcto de 940 Ω y corriente aproximada.",
+        "Medición final dentro del rango de 6 mA a 10 mA.",
+        "Explicación que relaciona resistencia total y corriente."
+      ],
+      "differentiation": [
+        "Apoyo: entregar una tabla con R1, R2 y una columna para R total.",
+        "Apoyo visual: marcar las dos resistencias con el mismo color para mostrar que se suman.",
+        "Profundización: buscar otra combinación disponible que se acerque al rango y comparar el error."
+      ],
+      "extension": "Diseñar una segunda solución con dos valores distintos. Calcular la corriente esperada y decidir si cumple el mismo rango.",
+      "exitTicket": [
+        "¿Cuánto suman dos resistencias de 470 Ω en serie?",
+        "¿Por qué el proyecto se considera aprobado con 7,4 mA?",
+        "¿Qué aprendiste hoy que sirve cuando no tienes el componente exacto?"
+      ],
+      "worksheet": {
+        "prediction": "Elijo __________ Ω + __________ Ω. Creo que la corriente será de __________ mA.",
+        "tableHeaders": [
+          "R1",
+          "R2",
+          "R total",
+          "Corriente calculada",
+          "Corriente medida"
+        ],
+        "tableRows": [
+          [
+            "470 Ω",
+            "470 Ω",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La combinación cumple / no cumple porque la corriente medida __________ dentro del rango de 6 mA a 10 mA."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Medición y control",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Resistencias en serie",
+        "Resistencias en paralelo",
+        "Resistencia equivalente"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Medición e interpretación de datos"
+      ],
+      "studentActivity": "Combinan resistencias en serie y paralelo, calculan valores equivalentes y comparan las corrientes medidas para formular una regla de cada conexión."
+    },
+    {
+      "exerciseId": "divisor-tension",
+      "classNumber": 8,
+      "classTitle": "Reparte el voltaje",
+      "drivingQuestion": "¿Cómo obtenemos una parte del voltaje de una batería?",
+      "whyThisProject": "Muchos sensores y controles no usan todo el voltaje de la fuente. Un divisor de tensión permite obtener una parte conocida usando dos resistencias y razonamiento proporcional.",
+      "finalProduct": "Un divisor con batería de 9 V y dos resistencias de 470 Ω que muestra una caída cercana a 4,5 V en cada una.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar tres repartos de voltaje.",
+        "Lápiz y calculadora simple."
+      ],
+      "optionalDemoMaterials": [
+        "1 batería de 9 V y cables.",
+        "2 resistencias de 470 Ω y 1 resistencia de 1 kΩ.",
+        "1 multímetro configurado para medir voltaje continuo."
+      ],
+      "safetyNote": "Si realizas la experiencia física, no unas directamente positivo y negativo. Para medir voltaje, apoya el multímetro en paralelo sobre una resistencia.",
+      "learningGoals": [
+        "Comprender cómo un divisor de tensión reparte el voltaje entre dos resistencias",
+        "Calcular y medir el voltaje en un punto del circuito"
+      ],
+      "theory": [
+        {
+          "title": "La corriente es la misma",
+          "explanation": "En un único recorrido, la misma corriente atraviesa R1 y R2.",
+          "example": "Con 470 Ω + 470 Ω circulan aproximadamente 9,6 mA."
+        },
+        {
+          "title": "La caída depende del tamaño",
+          "explanation": "Cada caída se calcula como corriente por resistencia. Si las resistencias son iguales, las caídas también.",
+          "example": "9,6 mA × 470 Ω ≈ 4,5 V."
+        },
+        {
+          "title": "El total se conserva",
+          "explanation": "Una resistencia puede recibir una parte mayor y la otra una parte menor, pero las dos caídas juntas siguen sumando cerca de 9 V.",
+          "example": "Si R2 aumenta, su caída aumenta y la de R1 disminuye."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Divisor de tensión",
+          "meaning": "Dos resistencias que reparten el voltaje de una fuente."
+        },
+        {
+          "term": "Caída de voltaje",
+          "meaning": "Parte del voltaje que recibe un componente."
+        },
+        {
+          "term": "Proporción",
+          "meaning": "Relación entre una parte y el total."
+        },
+        {
+          "term": "Punto medio",
+          "meaning": "Unión entre las dos resistencias, donde puede tomarse el voltaje dividido."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Problema inicial",
+          "students": "Predicen cómo obtener 4,5 V a partir de 9 V.",
+          "teacher": "Presenta la idea de repartir sin decir todavía la fórmula."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Teoría proporcional",
+          "students": "Relacionan partes iguales con caídas iguales.",
+          "teacher": "Dibuja una barra de 9 V dividida en dos mitades."
+        },
+        {
+          "time": "12–22 min",
+          "minutes": 10,
+          "title": "Construcción",
+          "students": "Arman la batería y las dos resistencias en serie.",
+          "teacher": "Verifica que ambas estén en 470 Ω antes de simular."
+        },
+        {
+          "time": "22–29 min",
+          "minutes": 7,
+          "title": "Medición",
+          "students": "Leen las caídas R1 y R2 y comprueban la suma.",
+          "teacher": "Pide señalar qué dato muestra la igualdad."
+        },
+        {
+          "time": "29–37 min",
+          "minutes": 8,
+          "title": "Cambio de proporción",
+          "students": "Cambian una resistencia a 1 kΩ, comparan y vuelven a 470 Ω.",
+          "teacher": "Guía con la pregunta “¿quién recibe una parte mayor?”."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Escriben la regla del divisor y completan el ticket.",
+          "teacher": "Conecta el divisor con la próxima clase de sensor."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        4,
+        3,
+        5,
+        3,
+        4,
+        2,
+        3
+      ],
+      "teacherPrep": [
+        "Comprobar que el panel muestre una caída individual para cada resistencia.",
+        "Preparar un dibujo de 9 V como una barra entera y dos mitades de 4,5 V.",
+        "Tener lista una comparación entre 470 Ω + 470 Ω y 470 Ω + 1 kΩ.",
+        "Recordar que esta clase no necesita LED: el objetivo es mirar voltajes."
+      ],
+      "guidingQuestions": [
+        "¿Cómo obtenemos una parte del voltaje de una batería?",
+        "¿Qué tienen de igual las dos partes del primer divisor?",
+        "¿Qué dos valores del panel debemos sumar?",
+        "¿Por qué R2 recibe más voltaje cuando vale 1 kΩ?",
+        "¿Dónde aparece la mitad del voltaje de la batería?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Esperan que cada resistencia tenga 9 V.",
+          "intervention": "Pedir que sumen las dos lecturas y comparen el resultado con la batería."
+        },
+        {
+          "problem": "Confunden corriente con caída de voltaje.",
+          "intervention": "Marcar unidades: mA para lo que circula y V para lo que se reparte."
+        },
+        {
+          "problem": "Cambian las dos resistencias a la vez.",
+          "intervention": "Volver a 470 Ω + 470 Ω y modificar solamente R2."
+        },
+        {
+          "problem": "No regresan al reparto igual.",
+          "intervention": "Usar la lista de requisitos como control final antes de aprobar."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Divisor válido con dos resistencias de 470 Ω.",
+        "Registro cercano a 4,5 V en cada resistencia.",
+        "Comprobación de que las dos caídas suman cerca de 9 V.",
+        "Explicación correcta del reparto desigual con 1 kΩ."
+      ],
+      "differentiation": [
+        "Apoyo: representar los 9 V con nueve fichas y repartirlas entre dos bloques iguales.",
+        "Apoyo numérico: entregar la corriente ya calculada y concentrarse en V = I × R.",
+        "Profundización: estimar las caídas para 330 Ω + 1 kΩ antes de probar."
+      ],
+      "extension": "Elegir dos valores que produzcan una salida cercana a 6 V sobre R2. Probarlos y explicar el error entre predicción y medición.",
+      "exitTicket": [
+        "¿Por qué dos resistencias iguales reciben cerca de 4,5 V cada una?",
+        "¿Qué pasa con la caída de una resistencia cuando su valor aumenta?",
+        "¿Qué dato demuestra que el voltaje total se conserva?"
+      ],
+      "worksheet": {
+        "prediction": "Si R1 y R2 son iguales, espero medir __________ V en cada una porque __________.",
+        "tableHeaders": [
+          "R1",
+          "R2",
+          "Caída R1",
+          "Caída R2",
+          "Suma"
+        ],
+        "tableRows": [
+          [
+            "470 Ω",
+            "470 Ω",
+            "",
+            "",
+            ""
+          ],
+          [
+            "470 Ω",
+            "1 kΩ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "470 Ω",
+            "470 Ω",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "La resistencia de mayor valor recibe una parte __________ del voltaje. Las dos caídas suman cerca de __________ V."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Medición y control",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Divisor de tensión",
+        "Medición de voltaje"
+      ],
+      "skills": [
+        "Electrónica básica",
+        "Medición e interpretación de datos"
+      ],
+      "studentActivity": "Construyen un divisor con dos resistencias, calculan y miden el voltaje intermedio y modifican valores para alcanzar una tensión objetivo."
+    },
+    {
+      "exerciseId": "sensor-calibrado",
+      "classNumber": 9,
+      "classTitle": "Calibra un sensor de luz",
+      "drivingQuestion": "¿Cómo convertimos la luz del ambiente en un voltaje útil?",
+      "whyThisProject": "Un sensor es útil cuando su cambio puede convertirse en un número que otro sistema entienda. Esta clase une el LDR con el divisor de tensión y muestra cómo encontrar un rango de trabajo.",
+      "finalProduct": "Un divisor con LDR y resistencia fija de 1 kΩ, calibrado para entregar entre 3 V y 5 V con una condición de luz identificada.",
+      "materials": [
+        "Una computadora o tablet con acceso a CircuITos por estudiante o pareja.",
+        "Cuaderno o espacio digital para registrar luz, resistencia y voltaje.",
+        "Lápiz, calculadora simple y regla para marcar un rango."
+      ],
+      "optionalDemoMaterials": [
+        "1 batería de 9 V, 1 LDR, 1 resistencia de 1 kΩ y cables.",
+        "1 multímetro configurado para voltaje continuo.",
+        "Linterna o luz del celular y un material para hacer sombra."
+      ],
+      "safetyNote": "No mires directamente una linterna potente ni uses fuentes de calor sobre el LDR. En la demostración, mide el voltaje sobre la resistencia fija sin cortocircuitar la batería.",
+      "learningGoals": [
+        "Ajustar un circuito con sensor para que responda a un nivel de luz determinado",
+        "Usar mediciones para decidir el valor de calibración"
+      ],
+      "theory": [
+        {
+          "title": "El LDR cambia con la luz",
+          "explanation": "Con más luz, la resistencia del LDR disminuye. Con menos luz, aumenta.",
+          "example": "Al mover el control, el valor del LDR cambia aunque los cables sigan iguales."
+        },
+        {
+          "title": "El divisor crea una salida",
+          "explanation": "El LDR y la resistencia fija reparten los 9 V. Medimos la parte que cae sobre la resistencia fija.",
+          "example": "V salida = corriente × 1 kΩ."
+        },
+        {
+          "title": "Calibrar es relacionar",
+          "explanation": "Calibrar significa encontrar qué lectura corresponde a una condición del mundo real.",
+          "example": "En este modelo, una luz cercana al 90% puede producir una salida entre 3 V y 5 V."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Señal",
+          "meaning": "Valor que transporta información, por ejemplo un voltaje que cambia con la luz."
+        },
+        {
+          "term": "Salida",
+          "meaning": "Valor que el circuito entrega para que otro sistema lo use."
+        },
+        {
+          "term": "Calibración",
+          "meaning": "Relación entre una condición conocida y el valor medido."
+        },
+        {
+          "term": "Umbral",
+          "meaning": "Límite elegido para decidir si una señal está por encima o por debajo."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–5 min",
+          "minutes": 5,
+          "title": "Situación inicial",
+          "students": "Predicen cómo cambiará el voltaje de salida con la luz.",
+          "teacher": "Presenta el caso de una luz automática que necesita reconocer el ambiente."
+        },
+        {
+          "time": "5–12 min",
+          "minutes": 7,
+          "title": "Teoría del sensor",
+          "students": "Ordenan la cadena luz → resistencia → corriente → voltaje.",
+          "teacher": "Conecta la clase con el divisor de tensión anterior."
+        },
+        {
+          "time": "12–22 min",
+          "minutes": 10,
+          "title": "Construcción",
+          "students": "Arman batería, LDR y resistencia fija de 1 kΩ.",
+          "teacher": "Comprueba el valor fijo y el orden antes de simular."
+        },
+        {
+          "time": "22–28 min",
+          "minutes": 6,
+          "title": "Dos mediciones",
+          "students": "Registran aproximadamente 20% y 90% de luz.",
+          "teacher": "Insiste en cambiar solamente la luz."
+        },
+        {
+          "time": "28–37 min",
+          "minutes": 9,
+          "title": "Calibración",
+          "students": "Buscan una salida entre 3 V y 5 V y explican la cadena causal.",
+          "teacher": "Pide movimientos pequeños y registros antes de aceptar el rango."
+        },
+        {
+          "time": "37–40 min",
+          "minutes": 3,
+          "title": "Cierre",
+          "students": "Definen su punto de calibración y completan el ticket.",
+          "teacher": "Aclara que el sensor informa; un controlador decidiría."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        4,
+        3,
+        4,
+        6,
+        3,
+        2,
+        2
+      ],
+      "teacherPrep": [
+        "Comprobar que el panel muestre salida sobre R fija y caída en el LDR.",
+        "Preparar en el pizarrón la cadena luz → R del LDR → corriente → salida.",
+        "Dibujar un eje de 0 V a 9 V y marcar el rango pedido de 3 V a 5 V.",
+        "Definir cómo repartir roles de operación, registro y explicación."
+      ],
+      "guidingQuestions": [
+        "¿Cómo convertimos la luz del ambiente en un voltaje útil?",
+        "¿Qué único dato estamos cambiando durante la prueba?",
+        "¿Qué le pasa a la resistencia del LDR cuando aumenta la luz?",
+        "¿Cómo llega ese cambio hasta el voltaje de salida?",
+        "¿Qué nivel de luz elegiste como punto de calibración y por qué?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Usan 330 Ω en vez de 1 kΩ.",
+          "intervention": "Volver a la especificación y seleccionar la resistencia fija para revisar su valor."
+        },
+        {
+          "problem": "Mueven la luz demasiado rápido.",
+          "intervention": "Pedir avances de cinco puntos y una pausa para leer cada voltaje."
+        },
+        {
+          "problem": "Dicen que el LDR produce electricidad.",
+          "intervention": "Recordar que la batería alimenta; el LDR modifica su resistencia."
+        },
+        {
+          "problem": "Confunden detectar con decidir.",
+          "intervention": "Preguntar qué componente compararía la señal con un límite."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Divisor válido con LDR y resistencia fija de 1 kΩ.",
+        "Tabla con dos niveles de luz suficientemente separados.",
+        "Punto de calibración con salida entre 3 V y 5 V.",
+        "Explicación completa desde la luz hasta la señal de salida."
+      ],
+      "differentiation": [
+        "Apoyo: entregar la cadena causal desordenada para que la organicen antes de construir.",
+        "Apoyo de registro: usar una tabla con flechas ↑ y ↓ además de números.",
+        "Profundización: elegir un umbral de 4 V y escribir una regla “si… entonces…”."
+      ],
+      "extension": "Diseñar en papel una alarma de claridad: elegir un umbral y escribir qué debería hacer el sistema por encima y por debajo de ese valor.",
+      "exitTicket": [
+        "¿Qué cambia dentro del LDR cuando cambia la luz?",
+        "¿Qué significa que el sensor quedó calibrado?",
+        "¿Qué necesitaría el circuito para tomar una decisión automática?"
+      ],
+      "worksheet": {
+        "prediction": "Cuando aumente la luz, la salida va a __________ porque la resistencia del LDR va a __________.",
+        "tableHeaders": [
+          "Luz",
+          "R del LDR",
+          "Salida sobre R fija",
+          "¿Está entre 3 y 5 V?"
+        ],
+        "tableRows": [
+          [
+            "20%",
+            "",
+            "",
+            ""
+          ],
+          [
+            "90%",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Punto elegido: ____%",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Mi punto de calibración fue __________% de luz y produjo __________ V. Ese dato podría significar __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Medición y control",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Sensor en un divisor de tensión",
+        "Umbral y calibración"
+      ],
+      "skills": [
+        "Medición e interpretación de datos",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Combinan una LDR con un divisor de tensión, registran distintas condiciones de luz y ajustan la respuesta al umbral elegido."
+    },
+    {
+      "exerciseId": "panel-salida-emergencia",
+      "classNumber": 10,
+      "classTitle": "Recupera un cartel de salida",
+      "drivingQuestion": "¿Cómo encuentras una falla sin cambiar piezas al azar?",
+      "whyThisProject": "Diagnostica por qué un cartel de salida dejó de encender y reconstruye su circuito de mando.",
+      "finalProduct": "El indicador debe encender con el control cerrado y quedar entre 10 mA y 25 mA. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Analizar un circuito que no funciona como se espera e identificar la falla",
+        "Aplicar lo aprendido en las dos primeras etapas para repararlo"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo encuentras una falla sin cambiar piezas al azar?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Medición y control",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Lectura de un circuito existente",
+        "Detección y reparación de fallas básicas"
+      ],
+      "skills": [
+        "Diagnóstico de fallas",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Inspeccionan un cartel de salida averiado, miden, formulan hipótesis y prueban una reparación documentando la falla y la solución."
+    },
+    {
+      "exerciseId": "tablero-camara-fria",
+      "classNumber": 11,
+      "classTitle": "Arma el tablero de una cámara fría",
+      "drivingQuestion": "¿Qué debe mostrar un tablero antes de poner un equipo en marcha?",
+      "whyThisProject": "Construye un indicador seguro para mostrar si una cámara quedó habilitada.",
+      "finalProduct": "Abierto debe medir 0 mA; cerrado debe encender sin superar 25 mA. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Diseñar un tablero de indicadores para un caso real de refrigeración",
+        "Elegir componentes y conexiones según la función de cada señal"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Qué debe mostrar un tablero antes de poner un equipo en marcha?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Casos de uso reales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Indicadores luminosos",
+        "Tableros de control",
+        "Circuitos en paralelo con varias señales"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Electrónica aplicada"
+      ],
+      "studentActivity": "Definen señales para una cámara fría, arman indicadores independientes y prueban en la simulación si el tablero comunica cada estado."
+    },
+    {
+      "exerciseId": "sensor-invernadero",
+      "classNumber": 12,
+      "classTitle": "Calibra un aviso para un invernadero",
+      "drivingQuestion": "¿Cómo decides si un sensor entrega un dato útil?",
+      "whyThisProject": "Convierte un cambio de luz en una señal medible y define un rango de operación.",
+      "finalProduct": "La salida sobre la resistencia fija debe quedar entre 3 V y 5 V en una condición elegida. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Configurar un aviso que se active ante un cambio en las condiciones ambientales",
+        "Calibrar el umbral de activación a partir de datos"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo decides si un sensor entrega un dato útil?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Casos de uso reales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Sensores en situaciones reales",
+        "Umbral de activación"
+      ],
+      "skills": [
+        "Medición e interpretación de datos",
+        "Electrónica aplicada"
+      ],
+      "studentActivity": "Definen cuándo debe activarse el aviso del invernadero, calibran el sensor y defienden el umbral con pruebas en distintas condiciones."
+    },
+    {
+      "exerciseId": "cinta-transportadora",
+      "classNumber": 13,
+      "classTitle": "Diseña el mando de una cinta",
+      "drivingQuestion": "¿Cómo pruebas un mando antes de conectarlo a una máquina?",
+      "whyThisProject": "Modela un circuito de habilitación y parada para una máquina sin trabajar con potencia real.",
+      "finalProduct": "La salida debe ser 0 mA en parada y visible en habilitación. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Diseñar el mando de una cinta transportadora con controles de puesta en marcha y detención",
+        "Considerar criterios de seguridad en el control de una máquina"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo pruebas un mando antes de conectarlo a una máquina?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Casos de uso reales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Mandos e interruptores",
+        "Indicadores de estado",
+        "Criterios de seguridad en el control"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Diseñan el mando de una cinta con interruptores e indicadores, prueban puesta en marcha y detención y revisan errores de uso."
+    },
+    {
+      "exerciseId": "perdida-en-cable",
+      "classNumber": 14,
+      "classTitle": "Encuentra dónde se pierde tensión",
+      "drivingQuestion": "¿Cómo puede una conexión “casi buena” hacer que un equipo funcione mal?",
+      "whyThisProject": "Representa una unión deteriorada y usa caídas de tensión para localizar el problema.",
+      "finalProduct": "Compara el sistema con una resistencia de contacto baja y otra alta. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Medir el voltaje en distintos puntos para localizar caídas de tensión inesperadas",
+        "Relacionar las caídas de tensión con resistencias y conexiones"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo puede una conexión “casi buena” hacer que un equipo funcione mal?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Casos de uso reales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Caída de tensión",
+        "Medición punto a punto"
+      ],
+      "skills": [
+        "Diagnóstico de fallas",
+        "Medición e interpretación de datos"
+      ],
+      "studentActivity": "Miden voltajes punto a punto, comparan cálculos y lecturas y localizan una pérdida de tensión antes de proponer la corrección."
+    },
+    {
+      "exerciseId": "baliza-de-obra",
+      "classNumber": 15,
+      "classTitle": "Construye una baliza de obra",
+      "drivingQuestion": "¿Cómo equilibras visibilidad, autonomía y seguridad?",
+      "whyThisProject": "Diseña una señal de bajo consumo que pueda verificarse antes de salir al terreno.",
+      "finalProduct": "Con dos LED, la corriente debe quedar entre 2 mA y 8 mA. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Construir una baliza que se encienda automáticamente con poca luz",
+        "Integrar sensor, calibración e indicadores en un sistema completo"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo equilibras visibilidad, autonomía y seguridad?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Casos de uso reales",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Sistemas automáticos con sensor",
+        "Integración de componentes"
+      ],
+      "skills": [
+        "Electrónica aplicada",
+        "Resolución de problemas"
+      ],
+      "studentActivity": "Integran sensor, calibración e indicadores para una baliza que señaliza al oscurecer y prueban y ajustan su respuesta."
+    },
+    {
+      "exerciseId": "alarma-deposito",
+      "classNumber": 16,
+      "classTitle": "Prueba una alarma de depósito",
+      "drivingQuestion": "¿Cómo evitas que una alarma responda por la razón equivocada?",
+      "whyThisProject": "Combina permiso manual y sensor para comprobar cuatro estados de operación.",
+      "finalProduct": "El corte manual debe dominar; con permiso, la luz debe modificar la lectura. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Planificar y ejecutar pruebas para verificar el funcionamiento de una alarma",
+        "Registrar resultados y detectar comportamientos fuera de lo esperado"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo evitas que una alarma responda por la razón equivocada?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Diagnóstico y reparación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Planes de prueba",
+        "Registro de resultados"
+      ],
+      "skills": [
+        "Diagnóstico de fallas",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Diseñan y ejecutan un plan de pruebas de una alarma, registran resultados e informan los comportamientos correctos y las fallas."
+    },
+    {
+      "exerciseId": "panel-mantenimiento",
+      "classNumber": 17,
+      "classTitle": "Crea un panel de mantenimiento",
+      "drivingQuestion": "¿Qué evidencia necesitas antes de tocar una instalación?",
+      "whyThisProject": "Construye un indicador de equipo intervenido y documenta una prueba de cero energía.",
+      "finalProduct": "Debe registrar 0 mA abierto y recuperar el estado normal al cerrar. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Diseñar un panel que permita revisar el estado de un sistema",
+        "Documentar su funcionamiento para que otra persona pueda usarlo"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Qué evidencia necesitas antes de tocar una instalación?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Diagnóstico y reparación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Puntos de medición y señalización de estado",
+        "Documentación técnica"
+      ],
+      "skills": [
+        "Diseño de soluciones",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Construyen un panel con indicadores y puntos de medición y prueban con otro equipo una guía breve de mantenimiento."
+    },
+    {
+      "exerciseId": "tablero-con-falla-intermitente",
+      "classNumber": 18,
+      "classTitle": "Diagnostica una falla intermitente",
+      "drivingQuestion": "¿Cómo investigas una falla que aparece y desaparece?",
+      "whyThisProject": "Diseña pruebas repetibles para distinguir una conexión inestable de un componente mal elegido.",
+      "finalProduct": "Repite una prueba base y después simula una resistencia de contacto mayor. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Investigar una falla que aparece y desaparece con un método sistemático",
+        "Justificar el diagnóstico con evidencias"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cómo investigas una falla que aparece y desaparece?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Diagnóstico y reparación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Fallas intermitentes",
+        "Método de diagnóstico: hipótesis, prueba y descarte"
+      ],
+      "skills": [
+        "Diagnóstico de fallas",
+        "Pensamiento crítico"
+      ],
+      "studentActivity": "Investigan una falla intermitente con hipótesis y pruebas de descarte y presentan un diagnóstico respaldado por los resultados registrados."
+    },
+    {
+      "exerciseId": "puesta-en-marcha",
+      "classNumber": 19,
+      "classTitle": "Haz la puesta en marcha de un tablero",
+      "drivingQuestion": "¿Cuándo un sistema está realmente listo para entregar?",
+      "whyThisProject": "Integra inspección, medición, prueba de estados y entrega técnica de un tablero de baja tensión.",
+      "finalProduct": "Debe responder al corte, cambiar con la luz y mantener una corriente controlada. acompañado por un registro de hipótesis, prueba, medición y conclusión.",
+      "materials": [
+        "Una computadora o tablet con CircuITos por estudiante o pareja.",
+        "Cuaderno o registro digital para hipótesis y mediciones.",
+        "Calculadora simple y tabla de prueba."
+      ],
+      "optionalDemoMaterials": [
+        "Componentes de baja tensión equivalentes, solamente para demostración docente.",
+        "Multímetro usado por una persona que conozca su conexión segura.",
+        "Diagrama impreso del sistema real que inspira el caso."
+      ],
+      "safetyNote": "La simulación representa circuitos de mando de baja tensión. No habilita a intervenir redes domiciliarias, tableros industriales ni máquinas reales. Esas tareas requieren personal calificado, bloqueo, instrumentos y normativa aplicable.",
+      "learningGoals": [
+        "Realizar la puesta en marcha de un tablero completo siguiendo una secuencia de verificación",
+        "Comunicar el estado final del sistema y las decisiones tomadas"
+      ],
+      "theory": [
+        {
+          "title": "Diagnóstico",
+          "explanation": "Localiza una causa posible mediante pruebas ordenadas, no mediante reemplazos al azar.",
+          "example": "Medir desde la fuente hacia la carga permite identificar dónde cambia el valor."
+        },
+        {
+          "title": "Línea base",
+          "explanation": "Es una medición inicial tomada bajo condiciones conocidas.",
+          "example": "Control abierto, luz al 50% y corriente registrada."
+        },
+        {
+          "title": "Circuito de mando",
+          "explanation": "Representa órdenes y estados; no alimenta directamente la potencia de una máquina.",
+          "example": "El LED puede representar la orden enviada a un contactor."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Síntoma",
+          "meaning": "Comportamiento observado que inicia el diagnóstico."
+        },
+        {
+          "term": "Hipótesis",
+          "meaning": "Explicación provisional que debe probarse."
+        },
+        {
+          "term": "Evidencia",
+          "meaning": "Dato obtenido bajo una condición registrada."
+        },
+        {
+          "term": "Puesta en marcha",
+          "meaning": "Secuencia de pruebas antes de aceptar un sistema."
+        }
+      ],
+      "timeline": [
+        {
+          "time": "0–6 min",
+          "minutes": 6,
+          "title": "Recibir la orden",
+          "students": "Separan síntoma, datos y preguntas.",
+          "teacher": "No anticipa la causa; exige precisar qué se sabe."
+        },
+        {
+          "time": "6–12 min",
+          "minutes": 6,
+          "title": "Proponer hipótesis",
+          "students": "Eligen una primera prueba y justifican el orden.",
+          "teacher": "Pregunta qué resultado confirmaría o descartaría la idea."
+        },
+        {
+          "time": "12–25 min",
+          "minutes": 13,
+          "title": "Construir el modelo",
+          "students": "Traducen la especificación a un circuito sin receta.",
+          "teacher": "Acompaña con preguntas de función, no con conexiones."
+        },
+        {
+          "time": "25–34 min",
+          "minutes": 9,
+          "title": "Medir y provocar",
+          "students": "Toman una línea base y cambian una variable.",
+          "teacher": "Controla que registren condición y valor."
+        },
+        {
+          "time": "34–38 min",
+          "minutes": 4,
+          "title": "Informar",
+          "students": "Redactan diagnóstico, límite y próximo paso.",
+          "teacher": "Distingue evidencia de opinión."
+        },
+        {
+          "time": "38–40 min",
+          "minutes": 2,
+          "title": "Cerrar",
+          "students": "Nombran una habilidad transferible.",
+          "teacher": "Conecta la práctica con mantenimiento, producción y seguridad."
+        }
+      ],
+      "stepMinutes": [
+        3,
+        4,
+        4,
+        13,
+        5,
+        5,
+        4,
+        2
+      ],
+      "teacherPrep": [
+        "Probar el caso sin memorizar una única solución.",
+        "Preparar una tabla condición–medición–interpretación.",
+        "Definir qué parte del caso es mando simulado y qué parte sería potencia real.",
+        "Evitar mostrar un circuito terminado al inicio."
+      ],
+      "guidingQuestions": [
+        "¿Cuándo un sistema está realmente listo para entregar?",
+        "¿Qué sabes y qué estás suponiendo?",
+        "¿Qué medirías primero y qué resultado esperas?",
+        "¿Qué variable cambiaste?",
+        "¿Qué parte del caso no representa el simulador?"
+      ],
+      "commonDifficulties": [
+        {
+          "problem": "Cambian varias cosas a la vez.",
+          "intervention": "Volver a la línea base y elegir una sola variable."
+        },
+        {
+          "problem": "Dicen “funciona” sin datos.",
+          "intervention": "Pedir condición, valor medido y rango esperado."
+        },
+        {
+          "problem": "Confunden mando con potencia.",
+          "intervention": "Marcar qué representa el LED y qué componentes reales faltan."
+        }
+      ],
+      "evidence": [
+        "Ticket de salida",
+        "Hipótesis previa a la modificación.",
+        "Circuito que cumple la especificación.",
+        "Al menos dos mediciones comparables.",
+        "Informe con límite y próximo paso seguro."
+      ],
+      "differentiation": [
+        "Apoyo: entregar tabla vacía, no circuito resuelto.",
+        "Apoyo oral: permitir defender la hipótesis antes de escribir.",
+        "Profundización: proponer una segunda causa compatible con el mismo síntoma."
+      ],
+      "extension": "Diseñar una prueba adicional que pueda distinguir entre dos causas posibles sin agregar componentes.",
+      "exitTicket": [
+        "¿Qué medición cambió tu hipótesis?",
+        "¿Qué parte del procedimiento usarías en otro problema?",
+        "¿Qué no deberías hacer en una instalación real?"
+      ],
+      "worksheet": {
+        "prediction": "El síntoma puede deberse a __________. Lo probaré midiendo __________ bajo la condición __________.",
+        "tableHeaders": [
+          "Condición",
+          "Medición esperada",
+          "Medición obtenida",
+          "Interpretación"
+        ],
+        "tableRows": [
+          [
+            "Línea base",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prueba crítica",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "conclusion": "Concluyo __________ porque mide __________. El límite del modelo es __________."
+      },
+      "sourceCourse": "CircuITos",
+      "sourceModule": "Diagnóstico y reparación",
+      "condition": "Obligatoria",
+      "sourceContents": [
+        "Lista de verificación para la puesta en marcha",
+        "Integración de lo aprendido en el trayecto"
+      ],
+      "skills": [
+        "Electrónica aplicada",
+        "Diagnóstico de fallas",
+        "Comunicación efectiva"
+      ],
+      "studentActivity": "Ponen en marcha un tablero con una lista de verificación, revisan conexiones, miden y encienden por etapas y comunican su estado final."
+    }
+  ]
+}
