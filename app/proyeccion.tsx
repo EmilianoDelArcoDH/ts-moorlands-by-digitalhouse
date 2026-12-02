@@ -43,11 +43,13 @@ type CourseView = {
 };
 export const courseViews: CourseView[] = [
   { id: 'scratch-ia', label: 'Scratch e IA', sourceId: 'kick-off-3', description: 'Programación con bloques, fundamentos de IA y modelos en Scratch.', stageNames: ['FUNDAMENTOS DE PROGRAMACIÓN E IA', 'MACHINE LEARNING EN SCRATCH'] },
-  { id: 'web-1', label: 'Web 01', sourceId: 'web-1', description: 'HTML, CSS, creación web, IA aplicada y accesibilidad.' },
-  { id: 'web-2', label: 'Web 02', sourceId: 'web-2', description: 'Grid, JavaScript, eventos, proyectos y trabajo con Git.' },
-  { id: 'git-basico', label: 'Git y trabajo en equipo', sourceId: 'web-2', description: 'Control de versiones, repositorios y entrega compartida.', stageNames: ['GIT BÁSICO Y TRABAJO EN EQUIPO'] },
-  { id: 'python-i', label: 'Python I', sourceId: 'senior-tracks-1', description: 'Primeros pasos, estructuras de datos y proyecto integrador.', stageNames: ['INTRODUCCIÓN A PYTHON', 'ESTRUCTURAS DE DATOS EN PYTHON', 'PROYECTO ESTRUCTURAS DE DATOS EN PYTHON'] },
-  { id: 'digital-mindset-i', label: 'Digital Mindset I', sourceId: 'digital-mindset', description: 'Mentalidad ágil, transformación digital y Scrum.', stageNames: ['Digital Mindset'] },
+  { id: 'web-1', label: 'Web 01', sourceId: 'web-1', description: 'Fundamentos de HTML y CSS para crear las primeras páginas web.', stageNames: ['HTML DESDE CERO', 'CSS BÁSICO'] },
+  { id: 'web-2', label: 'Web 02', sourceId: 'web-2', description: 'Diseños con Grid, fundamentos de JavaScript e interactividad.', stageNames: ['DISEÑOS CON GRID', 'PRIMEROS PASOS EN JAVASCRIPT', 'JAVASCRIPT: EVENTOS E INTERACCIÓN'] },
+  { id: 'git-basico', label: 'Git y trabajo en equipo', sourceId: 'herramientas-del-desarrollador', description: 'Control de versiones, publicación de un sitio y presentación de la demo.', stageNames: ['GIT BÁSICO Y TRABAJO EN EQUIPO', 'PUBLICACIÓN Y DEMO'] },
+  { id: 'python-i', label: 'Python I', sourceId: 'senior-tracks-1', description: 'Introducción a Python y estructuras de datos.', stageNames: ['INTRODUCCIÓN A PYTHON', 'ESTRUCTURAS DE DATOS EN PYTHON'] },
+  { id: 'python-intro', label: 'Introducción a Python', sourceId: 'senior-tracks-1', description: 'Fundamentos de programación con Python.', stageNames: ['INTRODUCCIÓN A PYTHON'] },
+  { id: 'python-estructuras', label: 'Estructuras de Datos en Python', sourceId: 'senior-tracks-1', description: 'Listas, diccionarios y organización de datos con Python.', stageNames: ['ESTRUCTURAS DE DATOS EN PYTHON'] },
+  { id: 'digital-mindset-i', label: 'Digital Mindset', sourceId: 'digital-mindset', description: 'Mentalidad ágil, transformación digital y Scrum.', stageNames: ['Digital Mindset'] },
   { id: 'digital-mindset', label: 'Digital Mindset', sourceId: 'digital-mindset', description: 'Mentalidad digital, diseño centrado en usuarios, interfaz y marketing.' },
   { id: 'design-thinking', label: 'Design Thinking', sourceId: 'digital-mindset', description: 'Investigación, definición del problema e ideación.', stageNames: ['Design Thinking'] },
   { id: 'interfaz-usabilidad', label: 'Interfaz y Usabilidad', sourceId: 'digital-mindset', description: 'Experiencia de usuario, interfaces y pruebas.', stageNames: ['Interfaz y Usabilidad'] },
@@ -58,6 +60,7 @@ export const courseViews: CourseView[] = [
   { id: 'senior-track-data-1', label: 'Senior Track Data · Datos y hojas de cálculo', sourceId: 'senior-tracks-1', description: 'Análisis de datos, hojas de cálculo y datatón.', stageNames: ['INTRODUCCIÓN A DATA ANALYTICS', 'HOJAS DE CÁLCULO', 'DATATÓN'] },
   { id: 'senior-track-data-2', label: 'Senior Track Data · Modelado y Pandas', sourceId: 'senior-tracks-2', description: 'Modelos de datos, estadística y manipulación con Pandas.', stageNames: ['MODELOS DE DATOS Y ESTADÍSTICA', 'FUNDAMENTOS DE PYTHON PANDAS', 'MANIPULACIÓN AVANZADA'] },
   { id: 'senior-track-data-3', label: 'Senior Track Data · Inteligencia de negocios', sourceId: 'senior-tracks-3', description: 'Análisis e inteligencia de negocios.', stageNames: ['BUSINESS INTELLIGENCE'] },
+  { id: 'senior-track-digital-mindset', label: 'Senior Track Digital Mindset', sourceId: 'digital-mindset', description: 'Mentalidad digital, diseño centrado en usuarios, interfaz y marketing.' },
   { id: 'senior-tracks-javascript-1', label: 'Senior Track 1 · JavaScript', sourceId: 'senior-tracks-javascript-1', description: 'Datos, JavaScript y gestión de proyectos.' },
   { id: 'senior-tracks-javascript-2', label: 'Senior Track 2 · JavaScript', sourceId: 'senior-tracks-javascript-2', description: 'Interfaces interactivas, marketing y datos.' },
   { id: 'senior-tracks-javascript-3', label: 'Senior Track 3 · JavaScript', sourceId: 'senior-tracks-javascript-3', description: 'Interfaces, APIs e inteligencia de negocios.' },
@@ -73,24 +76,34 @@ const seniorPython = ['senior-tracks-1', 'senior-tracks-2', 'senior-tracks-3'];
 const seniorData = ['senior-track-data-1', 'senior-track-data-2', 'senior-track-data-3'];
 const labor = ['circuitos', 'monedhas', 'ofimatica', 'primer-trabajo', 'modelos', 'automatia'];
 export const trajectoryViews = [
-  { id: 'bloques-ia', label: 'Bloques e Inteligencia Artificial', grade: '7.º grado', courses: ['scratch-ia'] },
-  { id: 'fundamentos-diseno', label: 'Fundamentos, Estructura y Diseño', grade: '7.º grado', courses: ['web-1'] },
-  { id: 'paginas-interactividad', label: 'Páginas Dinámicas e Interactividad', grade: '1.º año', courses: ['web-2'] },
-  { id: 'herramientas-desarrollador', label: 'Herramientas del Desarrollador', grade: '1.º año', courses: ['git-basico'] },
-  { id: 'senior-track-2', label: 'Senior Track', grade: '2.º año', courses: ['python-i', 'digital-mindset-i'] },
-  { id: 'senior-track-3', label: 'Senior Track', grade: '3.º año', courses: ['design-thinking', 'interfaz-usabilidad', 'marketing-digital'] },
-  { id: 'senior-track-python', label: 'Senior Track Python', grade: '4.º y 5.º año', courses: seniorPython },
-  { id: 'senior-track-data', label: 'Senior Track Data', grade: '4.º y 5.º año', courses: seniorData },
-  { id: 'preparacion-laboral', label: 'Serie Preparación Laboral', grade: '4.º y 5.º año', courses: labor },
+  { id: 'bloques-ia', label: 'Bloques e Inteligencia Artificial', level: 'Level 2', courses: ['scratch-ia'] },
+  { id: 'fundamentos-diseno', label: 'Fundamentos, Estructura y Diseño', level: 'Level 2', courses: ['web-1'] },
+  { id: 'paginas-interactividad', label: 'Páginas Dinámicas e Interactividad', level: 'Level 3', courses: ['web-2'] },
+  { id: 'herramientas-desarrollador', label: 'Herramientas del Desarrollador', level: 'Level 3', courses: ['git-basico'] },
+  { id: 'python-intro', label: 'Introducción a Python', level: 'Level 4', courses: ['python-intro'] },
+  { id: 'python-estructuras', label: 'Estructuras de Datos en Python', level: 'Level 4', courses: ['python-estructuras'] },
+  { id: 'digital-mindset-2', label: 'Digital Mindset', level: 'Level 4', courses: ['digital-mindset-i'] },
+  { id: 'design-thinking', label: 'Design Thinking', level: 'Level 5', courses: ['design-thinking'] },
+  { id: 'interfaz-usabilidad', label: 'Interfaz y Usabilidad', level: 'Level 5', courses: ['interfaz-usabilidad'] },
+  { id: 'marketing-digital', label: 'Marketing Digital', level: 'Level 5', courses: ['marketing-digital'] },
+  { id: 'senior-track-python', label: 'Senior Track Python', level: '4.º y 5.º año', courses: seniorPython },
+  { id: 'senior-track-data', label: 'Senior Track Data', level: '4.º y 5.º año', courses: seniorData },
+  { id: 'senior-track-digital-mindset', label: 'Senior Track Digital Mindset', level: '4.º y 5.º año', courses: ['senior-track-digital-mindset'] },
+  { id: 'preparacion-laboral', label: 'Serie Preparación Laboral', level: '4.º y 5.º año', courses: labor },
 ] as const;
 export const projection = [
-  { group: 'Primaria', grade: '7.º', trajectories: ['bloques-ia', 'fundamentos-diseno'] },
-  { group: 'Secundaria', grade: '1.º', trajectories: ['paginas-interactividad', 'herramientas-desarrollador'] },
-  { group: 'Secundaria', grade: '2.º', trajectories: ['senior-track-2'] },
-  { group: 'Secundaria', grade: '3.º', trajectories: ['senior-track-3'] },
-  { group: 'Secundaria', grade: '4.º', trajectories: ['senior-track-python', 'senior-track-data', 'preparacion-laboral'] },
-  { group: 'Secundaria', grade: '5.º', trajectories: ['senior-track-python', 'senior-track-data', 'preparacion-laboral'] },
+  { group: 'Primaria', grade: '7.º', level: 'Level 2', trajectories: ['bloques-ia', 'fundamentos-diseno'] },
+  { group: 'Secundaria', grade: '1.º', level: 'Level 3', trajectories: ['paginas-interactividad', 'herramientas-desarrollador'] },
+  { group: 'Secundaria', grade: '2.º', level: 'Level 4', trajectories: ['python-intro', 'python-estructuras', 'digital-mindset-2'] },
+  { group: 'Secundaria', grade: '3.º', level: 'Level 5', trajectories: ['design-thinking', 'interfaz-usabilidad', 'marketing-digital'] },
+  { group: 'Secundaria', grade: '4.º', level: '4.º', trajectories: ['preparacion-laboral', 'senior-track-python', 'senior-track-data', 'senior-track-digital-mindset'] },
+  { group: 'Secundaria', grade: '5.º', level: '5.º', trajectories: ['preparacion-laboral', 'senior-track-python', 'senior-track-data', 'senior-track-digital-mindset'] },
 ] as const;
+
+const levelWithYear = (level: string) => {
+  const year = projection.find(row => row.level === level)?.grade;
+  return year ? `${level} · ${year}${year === '7.º' ? '' : ' año'}` : level;
+};
 
 const coursePath = (id: string) => `#/curso/${id}`;
 const viewById = (id: string) => courseViews.find((view) => view.id === id);
@@ -112,7 +125,7 @@ function TrajectoryLink({ id }: { id: string }) {
 }
 
 function ProjectionCard({ row }: { row: (typeof projection)[number] }) {
-  return <article className="projection-card" id={`proyeccion-${row.group === 'Primaria' ? 'primaria' : 'secundaria'}-${row.grade[0]}`}><header><span>{row.grade} {row.group === 'Primaria' ? 'grado' : 'año'}</span><h3>{row.trajectories.length === 1 ? 'Trayecto' : 'Trayectos'} de {row.grade}</h3></header>
+  return <article className="projection-card" id={`proyeccion-${row.group === 'Primaria' ? 'primaria' : 'secundaria'}-${row.grade[0]}`}><header className="projection-card-header"><strong>{row.grade}{row.group === 'Secundaria' ? ' año' : ''}</strong>{row.level.startsWith('Level') && <span>{row.level}</span>}</header>
       {(row.grade === '4.º' || row.grade === '5.º') && <p className="projection-clarification">Trayectos opcionales disponibles para este año.</p>}
       <div className="projection-links">{row.trajectories.map(id=><TrajectoryLink key={id} id={id}/>)}</div>
     </article>;
@@ -143,9 +156,9 @@ export function TrajectoryDetail({ id }: { id: string }) {
   }, [id]);
   if (!view) return null;
   return <main className="teacher-site course-teacher-site"><header className="teacher-header no-print"><a className="teacher-brand" href="#proyeccion"><div className="pai-brand"><img src="./digital-house-logo.svg" alt="Digital House"/><img className="pai-scms" src="./scms-logo.svg" alt="SCMS"/></div></a><div className="teacher-header-actions"><span>ST. Catherine's Moorlands</span><a className="pai-back" href="#proyeccion"><ArrowLeft size={16}/> Volver a la proyección</a></div></header>
-    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del trayecto</p><h1>{view.label}</h1><p>{view.grade}</p><div className="teacher-roadmap-note"><BookOpen/><strong>Composición del trayecto</strong><p>Explorá los cursos, módulos y clases de este recorrido.</p></div></aside>
-      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · {view.grade}</span><h1>{view.label}</h1><p>Cursos y módulos que componen el trayecto.</p></div><div className="teacher-duration"><BookOpen/><strong>{view.courses.length}</strong><span>{view.courses.length === 1 ? 'curso' : 'cursos'}</span></div></section>
-        <section className="teacher-section"><div className="teacher-section-title"><Layers3/><div><span>{view.grade}</span><h2>Composición del trayecto</h2></div></div><div className="trajectory-course-list">{view.courses.map(courseId => {
+    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del trayecto</p><h1>{view.label}</h1><p>{levelWithYear(view.level)}</p><div className="teacher-roadmap-note"><BookOpen/><strong>Composición del trayecto</strong><p>Explorá los cursos, módulos y clases de este recorrido.</p></div></aside>
+      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · {levelWithYear(view.level)}</span><h1>{view.label}</h1><p>Cursos y módulos que componen el trayecto.</p></div><div className="teacher-duration"><BookOpen/><strong>{view.courses.length}</strong><span>{view.courses.length === 1 ? 'curso' : 'cursos'}</span></div></section>
+        <section className="teacher-section"><div className="teacher-section-title"><Layers3/><div><span>{levelWithYear(view.level)}</span><h2>Composición del trayecto</h2></div></div><div className="trajectory-course-list">{view.courses.map(courseId => {
           const course = viewById(courseId)!;
           const source = sources[courseId];
           const modules = course.stageNames || source?.stages || [];
@@ -178,12 +191,14 @@ export function CourseDetail({ id }: { id: string }) {
   const unspecified = units.length - mandatory - optional;
   const purpose = view.stageNames ? view.description : source.purpose;
   const outcome = view.stageNames ? units.at(-1)?.finalProduct || source.outcome : source.outcome;
+  const trajectory = trajectoryViews.find(item => item.courses.some(courseId => courseId === id));
+  const levelYear = trajectory ? levelWithYear(trajectory.level) : null;
   return <main className="teacher-site course-teacher-site"><header className="teacher-header no-print"><a className="teacher-brand" href="#proyeccion"><div className="pai-brand"><img src="./digital-house-logo.svg" alt="Digital House"/><img className="pai-scms" src="./scms-logo.svg" alt="SCMS"/></div></a><div className="teacher-header-actions"><span>ST. Catherine's Moorlands</span><a className="pai-back" href="#proyeccion"><ArrowLeft size={16}/> Volver a la proyección</a><button className="pai-print" onClick={() => window.print()}>Imprimir</button></div></header>
-    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del curso</p><h1>{view.label}</h1><p>{view.description}</p><nav aria-label="Secciones del curso"><button type="button" onClick={() => document.getElementById("curso-resumen")?.scrollIntoView({behavior:"smooth"})} className="pai-rail-link"><span>1</span><div><strong>Descripción</strong><small>Propósito y resultado</small></div></button><button type="button" onClick={() => document.getElementById("curso-modulos")?.scrollIntoView({behavior:"smooth"})} className="pai-rail-link"><span>2</span><div><strong>Módulos y clases</strong><small>{units.length} clases</small></div></button></nav><div className="teacher-roadmap-note"><BookOpen/><strong>Recorrido del curso</strong><p>Objetivos, clases y recursos de {view.label} reunidos en un solo lugar.</p></div></aside>
-      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · detalle del curso</span><h1>{view.label}</h1><p>{view.description}</p></div><div className="teacher-duration"><BookOpen/><strong>{units.length}</strong><span>clases</span></div></section>
+    <div className="teacher-layout"><aside className="teacher-rail no-print"><p className="eyebrow">Detalle del curso</p><h1>{view.label}</h1>{levelYear && <p className="course-context">{levelYear}</p>}<p>{view.description}</p><nav aria-label="Secciones del curso"><button type="button" onClick={() => document.getElementById("curso-resumen")?.scrollIntoView({behavior:"smooth"})} className="pai-rail-link"><span>1</span><div><strong>Descripción</strong><small>Propósito y resultado</small></div></button><button type="button" onClick={() => document.getElementById("curso-modulos")?.scrollIntoView({behavior:"smooth"})} className="pai-rail-link"><span>2</span><div><strong>Módulos y clases</strong><small>{units.length} clases</small></div></button></nav><div className="teacher-roadmap-note"><BookOpen/><strong>Recorrido del curso</strong><p>Objetivos, clases y recursos de {view.label} reunidos en un solo lugar.</p></div></aside>
+      <article className="teacher-document"><section className="teacher-title-block"><div><span>Proyección académica · {levelYear || 'detalle del curso'}</span><h1>{view.label}</h1><p>{view.description}</p></div><div className="teacher-duration"><BookOpen/><strong>{units.length}</strong><span>clases</span></div></section>
         <section className="teacher-purpose-grid" id="curso-resumen"><div className="teacher-purpose-card why"><Target/><span>Propósito</span><p>{purpose}</p></div><div className="teacher-purpose-card result"><Check/><span>Resultado esperado</span><p>{outcome}</p></div></section>
         <section className="teacher-section"><div className="teacher-section-title"><ClipboardList/><div><span>Alcance del curso</span><h2>Recorrido de aprendizaje</h2></div></div><p className="course-scope">{mandatory} clases obligatorias · {optional} opcionales{unspecified > 0 ? ` · ${unspecified} sin condición indicada` : ''} · {groups.length} módulos.</p><div className="course-stage-chips">{groups.map(group=><button type="button" key={group} onClick={() => document.getElementById(`module-${groups.indexOf(group)}`)?.scrollIntoView({behavior:"smooth"})}>{group}</button>)}</div></section>
         <section className="teacher-section" id="curso-modulos"><div className="teacher-section-title"><Layers3/><div><span>Contenidos y actividades</span><h2>Detalle de cada clase</h2></div></div>{groups.map((group, groupIndex)=><div className="course-module" key={group} id={`module-${groupIndex}`}><h3>{group}</h3><div className="pai-levels">{units.filter(unit => groupFor(unit, source) === group).map(unit=><details key={unit.classNumber} className="course-content-group"><summary className="course-theory-unit-heading"><span className="course-class-number">{units.indexOf(unit)+1}</span><h4>{unit.classTitle}</h4><span className="course-condition">{unit.condition || 'Clase'}</span><ChevronDown/></summary><div className="course-theory-unit-content"><List title="Objetivos" items={unit.learningGoals}/><List title="Contenidos" items={unit.sourceContents}/><List title="Habilidades" items={unit.skills}/>{unit.finalProduct && <p><strong>Producto o evidencia:</strong> {unit.finalProduct}</p>}{unit.studentActivity && <p><strong>Actividad:</strong> {unit.studentActivity}</p>}<List title="Evidencias de evaluación" items={unit.evidence}/><List title="Materiales" items={unit.materials}/><List title="Preparación docente" items={unit.teacherPrep}/><List title="Preguntas para acompañar" items={unit.guidingQuestions}/><List title="Distintos ritmos" items={unit.differentiation}/>{unit.theory?.length ? <div className="course-unit-list"><h5>Fundamentos y ejemplos</h5>{unit.theory.map((item,index)=><div className="course-theory-detail" key={index}><strong>{item.title}</strong><p>{item.explanation}</p>{item.example&&<small>{item.example}</small>}</div>)}</div> : null}{unit.commonDifficulties?.length ? <div className="course-unit-list"><h5>Dificultades frecuentes</h5>{unit.commonDifficulties.map((item,index)=><p key={index}><strong>{item.problem}</strong> {item.intervention}</p>)}</div> : null}{unit.vocabulary?.length ? <div className="course-unit-list"><h5>Vocabulario</h5>{unit.vocabulary.map((item,index)=><p key={index}><strong>{item.term}:</strong> {item.meaning}</p>)}</div> : null}{unit.extension&&<p><strong>Profundización:</strong> {unit.extension}</p>}{(unit.safetyNote||unit.careNote)&&<p><strong>Cuidados:</strong> {unit.safetyNote||unit.careNote}</p>}</div></details>)}</div></div>)}</section>
-        <section className="teacher-section no-print"><div className="teacher-section-title"><ArrowLeft/><div><span>Recorrido institucional</span><h2>Volver a la proyección</h2></div></div><a className="projection-back-link" href="#proyeccion">Ver todos los grados y cursos <ArrowRight size={16}/></a></section>
+        <section className="teacher-section no-print"><div className="teacher-section-title"><ArrowLeft/><div><span>Recorrido institucional</span><h2>Volver a la proyección</h2></div></div><a className="projection-back-link" href="#proyeccion">Ver todos los niveles y cursos <ArrowRight size={16}/></a></section>
       </article></div></main>;
 }
