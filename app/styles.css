@@ -2307,6 +2307,7 @@ html[data-embed='true'] .office-shell { height: calc(100vh - 3.5rem); }
 .projection-card>.projection-clarification{margin:0 0 14px}
 .projection-card header{margin-bottom:18px}
 .projection-card-header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.projection-card-header strong{font-family:var(--font-plus-jakarta);font-size:24px;font-weight:900;letter-spacing:-.035em;color:#0f172a}.projection-card-header span{display:inline-flex;border-radius:999px;background:#ede9fe;padding:7px 11px;line-height:1;color:#6d28d9}
+.projection-guidance{margin:0 0 14px;color:#475569;font-size:13px;line-height:1.5}.projection-links-sequence{grid-template-columns:repeat(3,minmax(0,1fr))}.projection-course-link .projection-sequence-number{display:grid;place-items:center;flex:none;width:25px;height:25px;border-radius:8px;background:#ede9fe;color:#6d28d9;font-size:12px;font-weight:900}@media(max-width:900px){.projection-links-sequence{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.projection-links-sequence{grid-template-columns:1fr}}
 .teacher-rail .course-context{font-weight:900;color:#7c3aed}
 .pai-concept-map .flow-chart-svg{display:block;width:100%;min-width:0;max-width:1180px}
 .pai-map-optional-label{font-size:11px;font-weight:800;fill:#64748b}

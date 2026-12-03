@@ -113,15 +113,17 @@ const groupFor = (unit: Unit, source: SourceCourse) =>
     ? unit.sourceCourse
     : unit.sourceModule || unit.sourceCourse || 'Clases';
 
-function TrajectoryLink({ id }: { id: string }) {
+function TrajectoryLink({ id, order }: { id: string; order?: number }) {
   const view = trajectoryViews.find(item => item.id === id)!;
-  return <a className="projection-course-link" href={`#/trayecto/${id}`}><BookOpen size={16}/><span>{view.label}</span><ArrowRight size={15}/></a>;
+  return <a className="projection-course-link" href={`#/trayecto/${id}`}>{order ? <span className="projection-sequence-number">{order}</span> : <BookOpen size={16}/>}<span>{view.label}</span><ArrowRight size={15}/></a>;
 }
 
 function ProjectionCard({ row }: { row: (typeof projection)[number] }) {
+  const suggestedSequence = row.grade === '2.º' || row.grade === '3.º';
   return <article className="projection-card" id={`proyeccion-${row.group === 'Primaria' ? 'primaria' : 'secundaria'}-${row.grade[0]}`}><header className="projection-card-header"><strong>{row.grade}{row.group === 'Secundaria' ? ' año' : ''}</strong>{row.level.startsWith('Level') && <span>{row.level}</span>}</header>
       {(row.grade === '4.º' || row.grade === '5.º') && <p className="projection-clarification">Trayectos opcionales disponibles para este año.</p>}
-      <div className="projection-links">{row.trajectories.map(id=><TrajectoryLink key={id} id={id}/>)}</div>
+      {suggestedSequence && <p className="projection-guidance">{row.grade === '2.º' ? 'Secuencia sugerida para los tres cursos.' : 'Secuencia sugerida: Design Thinking inicia el recorrido; Interfaz y Usabilidad y Marketing Digital son opcionales.'}</p>}
+      <div className={`projection-links ${suggestedSequence ? 'projection-links-sequence' : ''}`}>{row.trajectories.map((id, index)=><TrajectoryLink key={id} id={id} order={suggestedSequence ? index + 1 : undefined}/>)}</div>
     </article>;
 }
 
